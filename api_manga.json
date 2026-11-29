@@ -234383,5 +234383,38 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 659,
+        "title": "Fun with Music",
+        "status": "En cours",
+        "coverUrl": "https://uploads.mangadex.org/covers/7da86238-28b9-43b1-b727-e31c80960447/347366f3-d3d9-414b-a675-c0da73494a93.jpg.512.jpg",
+        "volumes": [
+            {
+                "number": 1,
+                "chapters": [
+                    {
+                        "number": 1,
+                        "name": "Chapitre 1"
+                    },
+                    {
+                        "number": 2,
+                        "name": "Le mauvais genre de bruit"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Une pression douce"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Nouer une complicité dangereuse (partie 1)"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Nouer une complicité dangereuse (partie 2)"
+                    }
+                ]
+            }
+        ]
     }
 ]
