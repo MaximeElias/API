@@ -43510,8 +43510,7 @@
                     {
                         "number": 184,
                         "name": "Chapitre 184"
-                    }
-                ,
+                    },
                     {
                         "number": 185,
                         "name": "Chapitre 185"
@@ -43807,7 +43806,8 @@
                     {
                         "number": 258,
                         "name": "Chapitre 258"
-                    }]
+                    }
+                ]
             }
         ]
     },
@@ -80724,8 +80724,7 @@
                     {
                         "number": 248,
                         "name": "Chapitre 248"
-                    }
-                ,
+                    },
                     {
                         "number": 249,
                         "name": "Chapitre 249"
@@ -80933,7 +80932,8 @@
                     {
                         "number": 300,
                         "name": "Chapitre 300"
-                    }]
+                    }
+                ]
             }
         ]
     },
@@ -84189,8 +84189,7 @@
                     {
                         "number": 240,
                         "name": "Chapitre 240"
-                    }
-                ,
+                    },
                     {
                         "number": 241,
                         "name": "Chapitre 241"
@@ -84378,7 +84377,8 @@
                     {
                         "number": 287,
                         "name": "Chapitre 287"
-                    }]
+                    }
+                ]
             }
         ]
     },
@@ -214556,8 +214556,7 @@
                     {
                         "number": 205,
                         "name": "Notre première cérémonie d’ouverture"
-                    }
-                ,
+                    },
                     {
                         "number": 206,
                         "name": "Mon premier combo frère et sœur"
@@ -214573,7 +214572,8 @@
                     {
                         "number": 209,
                         "name": "Ma première interview"
-                    }]
+                    }
+                ]
             }
         ]
     },
@@ -234162,7 +234162,7 @@
     },
     {
         "id": 658,
-        "title": "My Crush\u0027s Crush",
+        "title": "My Crush's Crush",
         "status": "En cours",
         "coverUrl": "https://uploads.mangadex.org/covers/e31b62b8-68ec-4bb6-bf7e-33db5be5e0b0/b8f7a9f5-9961-4c8c-8a7f-aaa02a241a61.jpg.512.jpg",
         "volumes": [
@@ -234427,6 +234427,10 @@
                 "number": 1,
                 "chapters": [
                     {
+                        "number": 1,
+                        "name": "Chapitre 1"
+                    },
+                    {
                         "number": 2,
                         "name": "Chapitre 2"
                     },
@@ -234508,15 +234512,6 @@
                     {
                         "number": 18,
                         "name": "Chapitre 18"
-                    }
-                ]
-            },
-            {
-                "number": 5,
-                "chapters": [
-                    {
-                        "number": 1,
-                        "name": "Chapitre 1"
                     },
                     {
                         "number": 19,
@@ -234533,7 +234528,12 @@
                     {
                         "number": 22,
                         "name": "Chapitre 22"
-                    },
+                    }
+                ]
+            },
+            {
+                "number": 5,
+                "chapters": [
                     {
                         "number": 23,
                         "name": "Chapitre 23"
