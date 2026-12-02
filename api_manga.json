@@ -234427,6 +234427,10 @@
                 "number": 1,
                 "chapters": [
                     {
+                        "number": 1,
+                        "name": "Chapitre 1"
+                    },
+                    {
                         "number": 2,
                         "name": "Chapitre 2"
                     },
@@ -234508,15 +234512,6 @@
                     {
                         "number": 18,
                         "name": "Chapitre 18"
-                    }
-                ]
-            },
-            {
-                "number": 5,
-                "chapters": [
-                    {
-                        "number": 1,
-                        "name": "Chapitre 1"
                     },
                     {
                         "number": 19,
@@ -234525,7 +234520,12 @@
                     {
                         "number": 20,
                         "name": "Chapitre 20"
-                    },
+                    }
+                ]
+            },
+            {
+                "number": 5,
+                "chapters": [
                     {
                         "number": 21,
                         "name": "Chapitre 21"
