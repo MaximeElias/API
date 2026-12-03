@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-03 17:26 UTC**
+- Généré le : **2026-12-03 18:08 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `c8d875e62e7a33fd650ea384552dd213432f3a83`
-- Taille : `7460939` octets
+- SHA1 git blob : `b6a686c4b2fade445ffc2d21c14a261a95e666eb`
+- Taille : `7461239` octets
 - Entrées : **660**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 57 | 10754 | 27416 | 39,23% |
-| En cours | 261 | 35 | 7142 | 22440 | 31,83% |
+| En cours | 261 | 35 | 7144 | 22442 | 31,83% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -440,7 +440,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 5 | 525 | Vagabond | En cours | 327/327 | 100,00% |
 | 6 | 652 | Farming Life in Another World | En cours | 325/325 | 100,00% |
 | 7 | 18 | A Couple of Cuckoos | En cours | 292/292 | 100,00% |
-| 8 | 612 | Hajimete no Gal | En cours | 207/207 | 100,00% |
+| 8 | 612 | Hajimete no Gal | En cours | 209/209 | 100,00% |
 | 9 | 28 | Akane-Banashi | En cours | 202/202 | 100,00% |
 | 10 | 423 | Shangri-La Frontier | En cours | 185/185 | 100,00% |
 | 11 | 126 | Demon Slave | En cours | 160/160 | 100,00% |
