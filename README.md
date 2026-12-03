@@ -10,17 +10,17 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-03 19:22 UTC**
+- Généré le : **2026-12-03 19:34 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `b501a26d94d1ba1290add803b2b778346d73470b`
-- Taille : `7462405` octets
+- SHA1 git blob : `7e4028987d6ceb041fb08a4b5281191b95db78c8`
+- Taille : `7464143` octets
 - Entrées : **660**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 58 | 10955 | 27416 | 39,96% |
+| Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
 | En cours | 261 | 35 | 7173 | 22442 | 31,96% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -30,7 +30,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | # | id | Série | Statut | Nommés/Total | % |
 |---:|---:|---|---|---:|---:|
 | 1 | 3 | Naruto | Terminé | 700/700 | 100,00% |
-| 2 | 69 | Bleach | Terminé | 686/686 | 100,00% |
+| 2 | 69 | Bleach | Terminé | 698/698 | 100,00% |
 | 3 | 149 | Fairy Tail | Terminé | 545/545 | 100,00% |
 | 4 | 131 | Dragon Ball | Terminé | 519/519 | 100,00% |
 | 5 | 336 | My Hero Academia | Terminé | 431/431 | 100,00% |

@@ -32509,11 +32509,60 @@
             },
             {
                 "number": 36,
-                "chapters": []
+                "chapters": [
+                    {
+                        "number": -108,
+                        "name": "Turn Back the Pendulum"
+                    },
+                    {
+                        "number": -107,
+                        "name": "Turn Back the Pendulum 2"
+                    },
+                    {
+                        "number": -106,
+                        "name": "Turn Back the Pendulum 3"
+                    },
+                    {
+                        "number": -105,
+                        "name": "Turn Back the Pendulum 4"
+                    },
+                    {
+                        "number": -104,
+                        "name": "Turn Back the Pendulum 5"
+                    },
+                    {
+                        "number": -103,
+                        "name": "Turn Back the Pendulum 6"
+                    },
+                    {
+                        "number": -102,
+                        "name": "Turn Back the Pendulum 7"
+                    },
+                    {
+                        "number": -101,
+                        "name": "Turn Back the Pendulum 8"
+                    },
+                    {
+                        "number": -100,
+                        "name": "Turn Back the Pendulum 9"
+                    }
+                ]
             },
             {
                 "number": 37,
                 "chapters": [
+                    {
+                        "number": -99,
+                        "name": "Turn Back the Pendulum 10"
+                    },
+                    {
+                        "number": -98,
+                        "name": "Turn Back the Pendulum 11"
+                    },
+                    {
+                        "number": -97,
+                        "name": "Let Stop the Pendulum"
+                    },
                     {
                         "number": 316,
                         "name": "Swang The Edge Down"
