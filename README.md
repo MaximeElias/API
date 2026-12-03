@@ -10,18 +10,18 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-02 18:22 UTC**
+- Généré le : **2026-12-03 17:23 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `d1b2266bef48922c0979a943008dabf96579fb59`
-- Taille : `7447279` octets
-- Entrées : **659**
+- SHA1 git blob : `f44b6da35bc97829fdbd8aea740c2000f76f9742`
+- Taille : `7458831` octets
+- Entrées : **660**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 57 | 10754 | 27416 | 39,23% |
-| En cours | 260 | 34 | 7063 | 22361 | 31,59% |
+| En cours | 261 | 34 | 7066 | 22440 | 31,49% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -475,224 +475,225 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 40 | 613 | Alya Sometimes Hides Her Feelings in Russian | En cours | 33/64 | 51,56% |
 | 41 | 472 | The Bugle Call | En cours | 19/41 | 46,34% |
 | 42 | 187 | HUNTER × HUNTER | En cours | 63/400 | 15,75% |
-| 43 | 620 | Blue Box | En cours | 6/248 | 2,42% |
-| 44 | 362 | Lecteur Omniscient | En cours | 7/305 | 2,30% |
-| 45 | 112 | DanDaDan | En cours | 3/231 | 1,30% |
-| 46 | 471 | The Beginning After the End | En cours | 2/228 | 0,88% |
-| 47 | 297 | Les Chroniques du Disciple Dragon | En cours | 0/789 | 0,00% |
-| 48 | 513 | Tower of God | En cours | 0/653 | 0,00% |
-| 49 | 396 | Rent-a-Girlfriend | En cours | 0/426 | 0,00% |
-| 50 | 438 | UnOrdinary | En cours | 0/378 | 0,00% |
-| 51 | 194 | Hero Killer | En cours | 0/300 | 0,00% |
-| 52 | 209 | I'm the Max-Level Newbie | En cours | 0/287 | 0,00% |
-| 53 | 197 | High School Mercenary | En cours | 0/274 | 0,00% |
-| 54 | 93 | Catastrophic Necromancer | En cours | 0/258 | 0,00% |
-| 55 | 483 | The Greatest Estate Developer | En cours | 0/221 | 0,00% |
-| 56 | 531 | Villain to Kill | En cours | 0/214 | 0,00% |
-| 57 | 276 | La Nouvelle Cheffe de clan | En cours | 0/213 | 0,00% |
-| 58 | 25 | Académie Transcendance | En cours | 0/195 | 0,00% |
-| 59 | 411 | Sakamoto Days | En cours | 0/190 | 0,00% |
-| 60 | 391 | Reality Quest | En cours | 0/189 | 0,00% |
-| 61 | 76 | Bloom | En cours | 0/187 | 0,00% |
-| 62 | 228 | Jungle Juice | En cours | 0/185 | 0,00% |
-| 63 | 306 | Let's Play | En cours | 0/180 | 0,00% |
-| 64 | 176 | Fairy Tail - 100 Years Quest | En cours | 0/171 | 0,00% |
-| 65 | 495 | Return of the Demonic Master | En cours | 0/171 | 0,00% |
-| 66 | 650 | Level Up With The Gods | En cours | 0/169 | 0,00% |
-| 67 | 23 | A moi, l'item légendaire | En cours | 0/168 | 0,00% |
-| 68 | 363 | One Punch Man | En cours | 0/167 | 0,00% |
-| 69 | 342 | My Lovely Bodyguard | En cours | 0/165 | 0,00% |
-| 70 | 210 | I'm the only one with unfavorable skills, Isekai Summoning Rebellion | En cours | 0/164 | 0,00% |
-| 71 | 506 | The World After the Fall | En cours | 0/164 | 0,00% |
-| 72 | 544 | World's Strongest Troll | En cours | 0/160 | 0,00% |
-| 73 | 108 | Cursed Princess Club | En cours | 0/152 | 0,00% |
-| 74 | 232 | Une Romance Fantastique Typique | En cours | 0/152 | 0,00% |
-| 75 | 384 | Radiant | En cours | 0/148 | 0,00% |
-| 76 | 615 | The Brave Wish Revenging | En cours | 0/146 | 0,00% |
-| 77 | 291 | Les 100 petites amies qui t'aiiiment à en mourir | En cours | 0/140 | 0,00% |
-| 78 | 475 | The Dungeon Cleaning Life of a Once Genius Hunter | En cours | 0/140 | 0,00% |
-| 79 | 262 | Konosuba : Sois Béni Monde Merveilleux ! | En cours | 0/139 | 0,00% |
-| 80 | 365 | Operation : True Love | En cours | 0/139 | 0,00% |
-| 81 | 259 | Painter of the Night | En cours | 0/138 | 0,00% |
-| 82 | 538 | Wind Breaker | En cours | 0/129 | 0,00% |
-| 83 | 173 | SPY×FAMILY | En cours | 0/127 | 0,00% |
-| 84 | 647 | Forever Level One | En cours | 0/126 | 0,00% |
-| 85 | 177 | Toilet-Bound Hanako-kun | En cours | 0/122 | 0,00% |
-| 86 | 329 | Moi, quand je me reincarne en Slime | En cours | 0/120 | 0,00% |
-| 87 | 381 | Pumpkin Night | En cours | 0/120 | 0,00% |
-| 88 | 398 | Returned by the king | En cours | 0/117 | 0,00% |
-| 89 | 246 | Killer Peter | En cours | 0/116 | 0,00% |
-| 90 | 518 | Tune in to the Midnight Heart | En cours | 0/115 | 0,00% |
-| 91 | 122 | DEAD Tube | En cours | 0/112 | 0,00% |
-| 92 | 492 | The Reborn Young Lord is an Assassin | En cours | 0/110 | 0,00% |
-| 93 | 496 | The Rising of Shield Hero | En cours | 0/108 | 0,00% |
-| 94 | 645 | I tried to prove that the science fell in love | En cours | 0/107 | 0,00% |
-| 95 | 172 | Goblin Slayer | En cours | 0/106 | 0,00% |
-| 96 | 416 | Seraph of the End | En cours | 0/106 | 0,00% |
-| 97 | 552 | Mushoku Tensei | En cours | 0/106 | 0,00% |
-| 98 | 132 | Dragon Ball Super | En cours | 0/104 | 0,00% |
-| 99 | 86 | Bungô Stray Dogs | En cours | 0/99 | 0,00% |
-| 100 | 479 | Jinx | En cours | 0/98 | 0,00% |
-| 101 | 341 | My Love Story With Yamada-kun at LVL 999 | En cours | 0/96 | 0,00% |
-| 102 | 248 | Kindergarten Wars | En cours | 0/95 | 0,00% |
-| 103 | 332 | Monster Eater | En cours | 0/95 | 0,00% |
-| 104 | 635 | Online - The Comic | En cours | 0/95 | 0,00% |
-| 105 | 41 | Arifureta - De Zéro à Héros | En cours | 0/94 | 0,00% |
-| 106 | 527 | Valkyrie Apocalypse | En cours | 0/94 | 0,00% |
-| 107 | 445 | Steel-Eating Player | En cours | 0/91 | 0,00% |
-| 108 | 519 | Tôgen Anki - La Légende du Sang Maudit | En cours | 0/87 | 0,00% |
-| 109 | 229 | Kagurabachi | En cours | 0/85 | 0,00% |
-| 110 | 317 | Magical Girl Holy Shit | En cours | 0/85 | 0,00% |
-| 111 | 351 | Nine Peaks | En cours | 0/77 | 0,00% |
-| 112 | 40 | Archdemon's Dilemma | En cours | 0/76 | 0,00% |
-| 113 | 61 | Berserk of Gluttony | En cours | 0/75 | 0,00% |
-| 114 | 622 | Choujin X | En cours | 0/75 | 0,00% |
-| 115 | 433 | Sounds of Life | En cours | 0/74 | 0,00% |
-| 116 | 655 | Three Sisters in Love with You | En cours | 0/74 | 0,00% |
-| 117 | 540 | Witches' War | En cours | 0/73 | 0,00% |
-| 118 | 470 | The Apocalypse Death Knight Returns | En cours | 0/70 | 0,00% |
-| 119 | 85 | Bucket List of the Dead | En cours | 0/65 | 0,00% |
-| 120 | 241 | The Eminence in Shadow | En cours | 0/65 | 0,00% |
-| 121 | 430 | Solo Leveling : Ragnarok | En cours | 0/65 | 0,00% |
-| 122 | 333 | Monster Musume | En cours | 0/63 | 0,00% |
-| 123 | 261 | Trinity Seven | En cours | 0/62 | 0,00% |
-| 124 | 252 | Blue Period | En cours | 0/61 | 0,00% |
-| 125 | 147 | Everything is Fine | En cours | 0/60 | 0,00% |
-| 126 | 428 | So I'm a Spider, So What? | En cours | 0/58 | 0,00% |
-| 127 | 70 | Blitz | En cours | 0/57 | 0,00% |
-| 128 | 370 | Partners 2.0 | En cours | 0/57 | 0,00% |
-| 129 | 97 | Chillin' Life in a Different World | En cours | 0/55 | 0,00% |
-| 130 | 476 | The Executioner | En cours | 0/51 | 0,00% |
-| 131 | 207 | I'm Standing on a Million Lives | En cours | 0/49 | 0,00% |
-| 132 | 530 | Villageois LV999 | En cours | 0/48 | 0,00% |
-| 133 | 239 | Kamisama School | En cours | 0/46 | 0,00% |
-| 134 | 22 | A Warrior Exiled by the Hero and His Lover | En cours | 0/44 | 0,00% |
-| 135 | 658 | My Crush's Crush | En cours | 0/44 | 0,00% |
-| 136 | 465 | Sword Art Online - Re:Aincrad | En cours | 0/43 | 0,00% |
-| 137 | 81 | Boruto - Two Blue Vortex | En cours | 0/40 | 0,00% |
-| 138 | 308 | Leçons de vie avec Grand Frère Uramichi | En cours | 0/36 | 0,00% |
-| 139 | 67 | Black Shadow | En cours | 0/35 | 0,00% |
-| 140 | 219 | Interspecies Reviewers | En cours | 0/35 | 0,00% |
-| 141 | 358 | Ocean Rush | En cours | 0/34 | 0,00% |
-| 142 | 543 | World End Harem - Fantasy | En cours | 0/34 | 0,00% |
-| 143 | 286 | Le Palais des Assassins | En cours | 0/33 | 0,00% |
-| 144 | 143 | Elden Ring - Le Chemin vers l'Arbre-Monde | En cours | 0/31 | 0,00% |
-| 145 | 501 | The Summer Hikaru Died | En cours | 0/31 | 0,00% |
-| 146 | 95 | Centuria | En cours | 0/30 | 0,00% |
-| 147 | 394 | Reincarnated as a Sword | En cours | 0/27 | 0,00% |
-| 148 | 402 | Roll Over and Die | En cours | 0/27 | 0,00% |
-| 149 | 618 | Battle Game in 5 Seconds | En cours | 0/27 | 0,00% |
-| 150 | 84 | Bravest Journey | En cours | 0/26 | 0,00% |
-| 151 | 460 | Sword Art Online - Arc 7 - Unital Ring | En cours | 0/26 | 0,00% |
-| 152 | 660 | Did You Think You Could Live Normally Even in a World With a 1:5 Male-to-Female Ratio?: When Deeply Intense Feelings of the Girls are Toyed With by an Oblivious Boy | En cours | 0/26 | 0,00% |
-| 153 | 309 | Lili-Men | En cours | 0/25 | 0,00% |
-| 154 | 392 | Reborn to Master the Blade | En cours | 0/25 | 0,00% |
-| 155 | 426 | Skeleton Knight in Another World | En cours | 0/25 | 0,00% |
-| 156 | 504 | The Unwanted Undead Adventurer | En cours | 0/25 | 0,00% |
-| 157 | 408 | SIDH | En cours | 0/24 | 0,00% |
-| 158 | 509 | Tokyo Aliens | En cours | 0/23 | 0,00% |
-| 159 | 221 | Je suis un Assassin (et je surpasse le héros) | En cours | 0/22 | 0,00% |
-| 160 | 608 | La Fiancée du Maître des Portails | En cours | 0/19 | 0,00% |
-| 161 | 481 | The Godslaying Demon King | En cours | 0/17 | 0,00% |
-| 162 | 181 | Great Kaiju Gaea-Tima | En cours | 0/16 | 0,00% |
-| 163 | 289 | Le Royaume d'Orcsen | En cours | 0/15 | 0,00% |
-| 164 | 292 | Les 7 chevaliers du royaume des marronniers | En cours | 0/15 | 0,00% |
-| 165 | 299 | Les Nations du Soleil Sanglant | En cours | 0/15 | 0,00% |
-| 166 | 434 | Space Punch | En cours | 0/15 | 0,00% |
-| 167 | 43 | Ashes | En cours | 0/13 | 0,00% |
-| 168 | 400 | Ripper | En cours | 0/13 | 0,00% |
-| 169 | 373 | Phantom Busters | En cours | 0/12 | 0,00% |
-| 170 | 401 | Roasted | En cours | 0/12 | 0,00% |
-| 171 | 424 | Shelter of Love | En cours | 0/12 | 0,00% |
-| 172 | 611 | Le Yakuza des bains publics (et moi) | En cours | 0/12 | 0,00% |
-| 173 | 35 | Ane Naru Mono | En cours | 0/11 | 0,00% |
-| 174 | 160 | Forlorn Hope | En cours | 0/11 | 0,00% |
-| 175 | 274 | La Gardienne des concubines | En cours | 0/11 | 0,00% |
-| 176 | 404 | Run to Heaven | En cours | 0/11 | 0,00% |
-| 177 | 654 | Mitame to Urahara | En cours | 0/11 | 0,00% |
-| 178 | 135 | DreaMaker | En cours | 0/10 | 0,00% |
-| 179 | 344 | Mynoghra - Annonciateur de l'apocalypse | En cours | 0/10 | 0,00% |
-| 180 | 353 | No Game no Life - Saison 2 - Eastern Association | En cours | 0/10 | 0,00% |
-| 181 | 447 | Step by step Sara | En cours | 0/10 | 0,00% |
-| 182 | 533 | Wakfu - La Grande Vague | En cours | 0/10 | 0,00% |
-| 183 | 551 | Übel Blatt II - L'Ordre du Roi Défunt | En cours | 0/9 | 0,00% |
-| 184 | 47 | Assassin's Creed Shadows - Les légendes d'Iga | En cours | 0/8 | 0,00% |
-| 185 | 494 | The Reincarnation of The Strongest Exorcist in Another World | En cours | 0/8 | 0,00% |
-| 186 | 166 | Gaia Heroes | En cours | 0/7 | 0,00% |
-| 187 | 303 | Les Torches d'Arkylon | En cours | 0/7 | 0,00% |
-| 188 | 603 | Agents of the Four Seasons - La danse du printemps | En cours | 0/7 | 0,00% |
-| 189 | 629 | Zange | En cours | 0/7 | 0,00% |
-| 190 | 649 | I Couldn’t Draw It, so I Tried Doing It | En cours | 0/7 | 0,00% |
-| 191 | 78 | Bofuri : Je suis pas venue ici pour souffrir alors j'ai tout mis en défense | En cours | 0/6 | 0,00% |
-| 192 | 130 | Dragon & Caméléon | En cours | 0/6 | 0,00% |
-| 193 | 279 | La Voleuse de Lumière | En cours | 0/6 | 0,00% |
-| 194 | 285 | Le Pacte millénaire | En cours | 0/6 | 0,00% |
-| 195 | 320 | Mangass | En cours | 0/6 | 0,00% |
-| 196 | 379 | Profession Héros | En cours | 0/6 | 0,00% |
-| 197 | 395 | Rent-a-(really-Shy)-Girlfriend | En cours | 0/6 | 0,00% |
-| 198 | 414 | Sans Fond | En cours | 0/6 | 0,00% |
-| 199 | 490 | The Most Notorious Talker | En cours | 0/6 | 0,00% |
-| 200 | 118 | Dark Souls Redemption | En cours | 0/5 | 0,00% |
-| 201 | 213 | In Her World | En cours | 0/5 | 0,00% |
-| 202 | 300 | Les Prisonniers du Rêve | En cours | 0/5 | 0,00% |
-| 203 | 487 | The Legende of Kameron | En cours | 0/5 | 0,00% |
-| 204 | 609 | Ma Vie Tranquille de Forgeron dans un Autre Monde | En cours | 0/5 | 0,00% |
-| 205 | 111 | DOGA of the Great Arch | En cours | 0/4 | 0,00% |
-| 206 | 190 | Harem in the Fantasy World Dungeon | En cours | 0/4 | 0,00% |
-| 207 | 220 | Iwamoto Senpai | En cours | 0/4 | 0,00% |
-| 208 | 231 | Kaijû Girl Carameliser | En cours | 0/4 | 0,00% |
-| 209 | 399 | Rigel Afterlife | En cours | 0/4 | 0,00% |
-| 210 | 432 | Soul's Control | En cours | 0/4 | 0,00% |
-| 211 | 528 | Valkyrie Apocalypse - L'Affaire Jack l'Éventreur | En cours | 0/4 | 0,00% |
-| 212 | 534 | Welcome to Japan! Elfe de mes rêves… | En cours | 0/3 | 0,00% |
-| 213 | 623 | Classroom for Heroes | En cours | 0/3 | 0,00% |
-| 214 | 272 | La Farouche Femme des neiges et la bague maudite | En cours | 0/2 | 0,00% |
-| 215 | 29 | Akaru | En cours | 0/1 | 0,00% |
-| 216 | 33 | Allégoria | En cours | 0/1 | 0,00% |
-| 217 | 62 | Bienvenue sur Eflthernet | En cours | 0/1 | 0,00% |
-| 218 | 63 | Bienvenue sur Eflthernet Vice Side | En cours | 0/1 | 0,00% |
-| 219 | 73 | Les Carnets de l'Apothicaire : Enquêtes à la Cour | En cours | 0/1 | 0,00% |
-| 220 | 115 | DanMachi Arc II | En cours | 0/1 | 0,00% |
-| 221 | 134 | Dragon Hunt Tribe | En cours | 0/1 | 0,00% |
-| 222 | 141 | Egregor - Le Souffle de la Foi | En cours | 0/1 | 0,00% |
-| 223 | 184 | Guide | En cours | 0/1 | 0,00% |
-| 224 | 189 | Hacker | En cours | 0/1 | 0,00% |
-| 225 | 191 | Hell Awake | En cours | 0/1 | 0,00% |
-| 226 | 192 | Hell Mode | En cours | 0/1 | 0,00% |
-| 227 | 195 | Heureuse vengeance | En cours | 0/1 | 0,00% |
-| 228 | 201 | Hope You're Happy, Lemon! | En cours | 0/1 | 0,00% |
-| 229 | 202 | How NOT to Summon a Demon Lord | En cours | 0/1 | 0,00% |
-| 230 | 214 | In the Land of Leadale | En cours | 0/1 | 0,00% |
-| 231 | 218 | Insania | En cours | 0/1 | 0,00% |
-| 232 | 253 | Isekai Samurai | En cours | 0/1 | 0,00% |
-| 233 | 273 | La Fille du Feu | En cours | 0/1 | 0,00% |
-| 234 | 277 | La Planète Takoo | En cours | 0/1 | 0,00% |
-| 235 | 280 | La dresseuse sans étoiles parcourt le monde | En cours | 0/1 | 0,00% |
-| 236 | 282 | Le Cercle de l'Étrange | En cours | 0/1 | 0,00% |
-| 237 | 284 | Le Guérisseur de l'Ombre | En cours | 0/1 | 0,00% |
-| 238 | 290 | Le Septième Prince Démon | En cours | 0/1 | 0,00% |
-| 239 | 296 | Les Chroniques de Nomados | En cours | 0/1 | 0,00% |
-| 240 | 301 | Les Roses ne Saignent pas | En cours | 0/1 | 0,00% |
-| 241 | 304 | Les Torches d'Arkylon - Genesis | En cours | 0/1 | 0,00% |
-| 242 | 322 | Mechanical Buddy Universe 1.0 | En cours | 0/1 | 0,00% |
-| 243 | 349 | Never Surrender | En cours | 0/1 | 0,00% |
-| 244 | 355 | Nyaight of the Living Cat | En cours | 0/1 | 0,00% |
-| 245 | 356 | O.S.E - Overcome Survival Experience | En cours | 0/1 | 0,00% |
-| 246 | 357 | OMMORC | En cours | 0/1 | 0,00% |
-| 247 | 368 | Overlord - New World | En cours | 0/1 | 0,00% |
-| 248 | 371 | Païn | En cours | 0/1 | 0,00% |
-| 249 | 427 | Sleepy Boy | En cours | 0/1 | 0,00% |
-| 250 | 437 | Rosalie, princesse des morts | En cours | 0/1 | 0,00% |
-| 251 | 441 | The Last Elf | En cours | 0/1 | 0,00% |
-| 252 | 444 | Spice & Wolf : Wolf & Parchment | En cours | 0/1 | 0,00% |
-| 253 | 480 | Zombie Hide Sex | En cours | 0/1 | 0,00% |
-| 254 | 503 | The Unifier | En cours | 0/1 | 0,00% |
-| 255 | 505 | The Villainess and the Demon Knight | En cours | 0/1 | 0,00% |
-| 256 | 507 | This Monster Wants to Eat Me | En cours | 0/1 | 0,00% |
-| 257 | 516 | Tsukimichi - Moonlit Fantasy | En cours | 0/1 | 0,00% |
-| 258 | 523 | Une fleur venue d'ailleurs | En cours | 0/1 | 0,00% |
-| 259 | 524 | Urbance | En cours | 0/1 | 0,00% |
-| 260 | 575 | Dungeon Elf | En cours | 0/1 | 0,00% |
+| 43 | 661 | Can I Live With You? | En cours | 3/79 | 3,80% |
+| 44 | 620 | Blue Box | En cours | 6/248 | 2,42% |
+| 45 | 362 | Lecteur Omniscient | En cours | 7/305 | 2,30% |
+| 46 | 112 | DanDaDan | En cours | 3/231 | 1,30% |
+| 47 | 471 | The Beginning After the End | En cours | 2/228 | 0,88% |
+| 48 | 297 | Les Chroniques du Disciple Dragon | En cours | 0/789 | 0,00% |
+| 49 | 513 | Tower of God | En cours | 0/653 | 0,00% |
+| 50 | 396 | Rent-a-Girlfriend | En cours | 0/426 | 0,00% |
+| 51 | 438 | UnOrdinary | En cours | 0/378 | 0,00% |
+| 52 | 194 | Hero Killer | En cours | 0/300 | 0,00% |
+| 53 | 209 | I'm the Max-Level Newbie | En cours | 0/287 | 0,00% |
+| 54 | 197 | High School Mercenary | En cours | 0/274 | 0,00% |
+| 55 | 93 | Catastrophic Necromancer | En cours | 0/258 | 0,00% |
+| 56 | 483 | The Greatest Estate Developer | En cours | 0/221 | 0,00% |
+| 57 | 531 | Villain to Kill | En cours | 0/214 | 0,00% |
+| 58 | 276 | La Nouvelle Cheffe de clan | En cours | 0/213 | 0,00% |
+| 59 | 25 | Académie Transcendance | En cours | 0/195 | 0,00% |
+| 60 | 411 | Sakamoto Days | En cours | 0/190 | 0,00% |
+| 61 | 391 | Reality Quest | En cours | 0/189 | 0,00% |
+| 62 | 76 | Bloom | En cours | 0/187 | 0,00% |
+| 63 | 228 | Jungle Juice | En cours | 0/185 | 0,00% |
+| 64 | 306 | Let's Play | En cours | 0/180 | 0,00% |
+| 65 | 176 | Fairy Tail - 100 Years Quest | En cours | 0/171 | 0,00% |
+| 66 | 495 | Return of the Demonic Master | En cours | 0/171 | 0,00% |
+| 67 | 650 | Level Up With The Gods | En cours | 0/169 | 0,00% |
+| 68 | 23 | A moi, l'item légendaire | En cours | 0/168 | 0,00% |
+| 69 | 363 | One Punch Man | En cours | 0/167 | 0,00% |
+| 70 | 342 | My Lovely Bodyguard | En cours | 0/165 | 0,00% |
+| 71 | 210 | I'm the only one with unfavorable skills, Isekai Summoning Rebellion | En cours | 0/164 | 0,00% |
+| 72 | 506 | The World After the Fall | En cours | 0/164 | 0,00% |
+| 73 | 544 | World's Strongest Troll | En cours | 0/160 | 0,00% |
+| 74 | 108 | Cursed Princess Club | En cours | 0/152 | 0,00% |
+| 75 | 232 | Une Romance Fantastique Typique | En cours | 0/152 | 0,00% |
+| 76 | 384 | Radiant | En cours | 0/148 | 0,00% |
+| 77 | 615 | The Brave Wish Revenging | En cours | 0/146 | 0,00% |
+| 78 | 291 | Les 100 petites amies qui t'aiiiment à en mourir | En cours | 0/140 | 0,00% |
+| 79 | 475 | The Dungeon Cleaning Life of a Once Genius Hunter | En cours | 0/140 | 0,00% |
+| 80 | 262 | Konosuba : Sois Béni Monde Merveilleux ! | En cours | 0/139 | 0,00% |
+| 81 | 365 | Operation : True Love | En cours | 0/139 | 0,00% |
+| 82 | 259 | Painter of the Night | En cours | 0/138 | 0,00% |
+| 83 | 538 | Wind Breaker | En cours | 0/129 | 0,00% |
+| 84 | 173 | SPY×FAMILY | En cours | 0/127 | 0,00% |
+| 85 | 647 | Forever Level One | En cours | 0/126 | 0,00% |
+| 86 | 177 | Toilet-Bound Hanako-kun | En cours | 0/122 | 0,00% |
+| 87 | 329 | Moi, quand je me reincarne en Slime | En cours | 0/120 | 0,00% |
+| 88 | 381 | Pumpkin Night | En cours | 0/120 | 0,00% |
+| 89 | 398 | Returned by the king | En cours | 0/117 | 0,00% |
+| 90 | 246 | Killer Peter | En cours | 0/116 | 0,00% |
+| 91 | 518 | Tune in to the Midnight Heart | En cours | 0/115 | 0,00% |
+| 92 | 122 | DEAD Tube | En cours | 0/112 | 0,00% |
+| 93 | 492 | The Reborn Young Lord is an Assassin | En cours | 0/110 | 0,00% |
+| 94 | 496 | The Rising of Shield Hero | En cours | 0/108 | 0,00% |
+| 95 | 645 | I tried to prove that the science fell in love | En cours | 0/107 | 0,00% |
+| 96 | 172 | Goblin Slayer | En cours | 0/106 | 0,00% |
+| 97 | 416 | Seraph of the End | En cours | 0/106 | 0,00% |
+| 98 | 552 | Mushoku Tensei | En cours | 0/106 | 0,00% |
+| 99 | 132 | Dragon Ball Super | En cours | 0/104 | 0,00% |
+| 100 | 86 | Bungô Stray Dogs | En cours | 0/99 | 0,00% |
+| 101 | 479 | Jinx | En cours | 0/98 | 0,00% |
+| 102 | 341 | My Love Story With Yamada-kun at LVL 999 | En cours | 0/96 | 0,00% |
+| 103 | 248 | Kindergarten Wars | En cours | 0/95 | 0,00% |
+| 104 | 332 | Monster Eater | En cours | 0/95 | 0,00% |
+| 105 | 635 | Online - The Comic | En cours | 0/95 | 0,00% |
+| 106 | 41 | Arifureta - De Zéro à Héros | En cours | 0/94 | 0,00% |
+| 107 | 527 | Valkyrie Apocalypse | En cours | 0/94 | 0,00% |
+| 108 | 445 | Steel-Eating Player | En cours | 0/91 | 0,00% |
+| 109 | 519 | Tôgen Anki - La Légende du Sang Maudit | En cours | 0/87 | 0,00% |
+| 110 | 229 | Kagurabachi | En cours | 0/85 | 0,00% |
+| 111 | 317 | Magical Girl Holy Shit | En cours | 0/85 | 0,00% |
+| 112 | 351 | Nine Peaks | En cours | 0/77 | 0,00% |
+| 113 | 40 | Archdemon's Dilemma | En cours | 0/76 | 0,00% |
+| 114 | 61 | Berserk of Gluttony | En cours | 0/75 | 0,00% |
+| 115 | 622 | Choujin X | En cours | 0/75 | 0,00% |
+| 116 | 433 | Sounds of Life | En cours | 0/74 | 0,00% |
+| 117 | 655 | Three Sisters in Love with You | En cours | 0/74 | 0,00% |
+| 118 | 540 | Witches' War | En cours | 0/73 | 0,00% |
+| 119 | 470 | The Apocalypse Death Knight Returns | En cours | 0/70 | 0,00% |
+| 120 | 85 | Bucket List of the Dead | En cours | 0/65 | 0,00% |
+| 121 | 241 | The Eminence in Shadow | En cours | 0/65 | 0,00% |
+| 122 | 430 | Solo Leveling : Ragnarok | En cours | 0/65 | 0,00% |
+| 123 | 333 | Monster Musume | En cours | 0/63 | 0,00% |
+| 124 | 261 | Trinity Seven | En cours | 0/62 | 0,00% |
+| 125 | 252 | Blue Period | En cours | 0/61 | 0,00% |
+| 126 | 147 | Everything is Fine | En cours | 0/60 | 0,00% |
+| 127 | 428 | So I'm a Spider, So What? | En cours | 0/58 | 0,00% |
+| 128 | 70 | Blitz | En cours | 0/57 | 0,00% |
+| 129 | 370 | Partners 2.0 | En cours | 0/57 | 0,00% |
+| 130 | 97 | Chillin' Life in a Different World | En cours | 0/55 | 0,00% |
+| 131 | 476 | The Executioner | En cours | 0/51 | 0,00% |
+| 132 | 207 | I'm Standing on a Million Lives | En cours | 0/49 | 0,00% |
+| 133 | 530 | Villageois LV999 | En cours | 0/48 | 0,00% |
+| 134 | 239 | Kamisama School | En cours | 0/46 | 0,00% |
+| 135 | 22 | A Warrior Exiled by the Hero and His Lover | En cours | 0/44 | 0,00% |
+| 136 | 658 | My Crush's Crush | En cours | 0/44 | 0,00% |
+| 137 | 465 | Sword Art Online - Re:Aincrad | En cours | 0/43 | 0,00% |
+| 138 | 81 | Boruto - Two Blue Vortex | En cours | 0/40 | 0,00% |
+| 139 | 308 | Leçons de vie avec Grand Frère Uramichi | En cours | 0/36 | 0,00% |
+| 140 | 67 | Black Shadow | En cours | 0/35 | 0,00% |
+| 141 | 219 | Interspecies Reviewers | En cours | 0/35 | 0,00% |
+| 142 | 358 | Ocean Rush | En cours | 0/34 | 0,00% |
+| 143 | 543 | World End Harem - Fantasy | En cours | 0/34 | 0,00% |
+| 144 | 286 | Le Palais des Assassins | En cours | 0/33 | 0,00% |
+| 145 | 143 | Elden Ring - Le Chemin vers l'Arbre-Monde | En cours | 0/31 | 0,00% |
+| 146 | 501 | The Summer Hikaru Died | En cours | 0/31 | 0,00% |
+| 147 | 95 | Centuria | En cours | 0/30 | 0,00% |
+| 148 | 394 | Reincarnated as a Sword | En cours | 0/27 | 0,00% |
+| 149 | 402 | Roll Over and Die | En cours | 0/27 | 0,00% |
+| 150 | 618 | Battle Game in 5 Seconds | En cours | 0/27 | 0,00% |
+| 151 | 84 | Bravest Journey | En cours | 0/26 | 0,00% |
+| 152 | 460 | Sword Art Online - Arc 7 - Unital Ring | En cours | 0/26 | 0,00% |
+| 153 | 660 | Did You Think You Could Live Normally Even in a World With a 1:5 Male-to-Female Ratio?: When Deeply Intense Feelings of the Girls are Toyed With by an Oblivious Boy | En cours | 0/26 | 0,00% |
+| 154 | 309 | Lili-Men | En cours | 0/25 | 0,00% |
+| 155 | 392 | Reborn to Master the Blade | En cours | 0/25 | 0,00% |
+| 156 | 426 | Skeleton Knight in Another World | En cours | 0/25 | 0,00% |
+| 157 | 504 | The Unwanted Undead Adventurer | En cours | 0/25 | 0,00% |
+| 158 | 408 | SIDH | En cours | 0/24 | 0,00% |
+| 159 | 509 | Tokyo Aliens | En cours | 0/23 | 0,00% |
+| 160 | 221 | Je suis un Assassin (et je surpasse le héros) | En cours | 0/22 | 0,00% |
+| 161 | 608 | La Fiancée du Maître des Portails | En cours | 0/19 | 0,00% |
+| 162 | 481 | The Godslaying Demon King | En cours | 0/17 | 0,00% |
+| 163 | 181 | Great Kaiju Gaea-Tima | En cours | 0/16 | 0,00% |
+| 164 | 289 | Le Royaume d'Orcsen | En cours | 0/15 | 0,00% |
+| 165 | 292 | Les 7 chevaliers du royaume des marronniers | En cours | 0/15 | 0,00% |
+| 166 | 299 | Les Nations du Soleil Sanglant | En cours | 0/15 | 0,00% |
+| 167 | 434 | Space Punch | En cours | 0/15 | 0,00% |
+| 168 | 43 | Ashes | En cours | 0/13 | 0,00% |
+| 169 | 400 | Ripper | En cours | 0/13 | 0,00% |
+| 170 | 373 | Phantom Busters | En cours | 0/12 | 0,00% |
+| 171 | 401 | Roasted | En cours | 0/12 | 0,00% |
+| 172 | 424 | Shelter of Love | En cours | 0/12 | 0,00% |
+| 173 | 611 | Le Yakuza des bains publics (et moi) | En cours | 0/12 | 0,00% |
+| 174 | 35 | Ane Naru Mono | En cours | 0/11 | 0,00% |
+| 175 | 160 | Forlorn Hope | En cours | 0/11 | 0,00% |
+| 176 | 274 | La Gardienne des concubines | En cours | 0/11 | 0,00% |
+| 177 | 404 | Run to Heaven | En cours | 0/11 | 0,00% |
+| 178 | 654 | Mitame to Urahara | En cours | 0/11 | 0,00% |
+| 179 | 135 | DreaMaker | En cours | 0/10 | 0,00% |
+| 180 | 344 | Mynoghra - Annonciateur de l'apocalypse | En cours | 0/10 | 0,00% |
+| 181 | 353 | No Game no Life - Saison 2 - Eastern Association | En cours | 0/10 | 0,00% |
+| 182 | 447 | Step by step Sara | En cours | 0/10 | 0,00% |
+| 183 | 533 | Wakfu - La Grande Vague | En cours | 0/10 | 0,00% |
+| 184 | 551 | Übel Blatt II - L'Ordre du Roi Défunt | En cours | 0/9 | 0,00% |
+| 185 | 47 | Assassin's Creed Shadows - Les légendes d'Iga | En cours | 0/8 | 0,00% |
+| 186 | 494 | The Reincarnation of The Strongest Exorcist in Another World | En cours | 0/8 | 0,00% |
+| 187 | 166 | Gaia Heroes | En cours | 0/7 | 0,00% |
+| 188 | 303 | Les Torches d'Arkylon | En cours | 0/7 | 0,00% |
+| 189 | 603 | Agents of the Four Seasons - La danse du printemps | En cours | 0/7 | 0,00% |
+| 190 | 629 | Zange | En cours | 0/7 | 0,00% |
+| 191 | 649 | I Couldn’t Draw It, so I Tried Doing It | En cours | 0/7 | 0,00% |
+| 192 | 78 | Bofuri : Je suis pas venue ici pour souffrir alors j'ai tout mis en défense | En cours | 0/6 | 0,00% |
+| 193 | 130 | Dragon & Caméléon | En cours | 0/6 | 0,00% |
+| 194 | 279 | La Voleuse de Lumière | En cours | 0/6 | 0,00% |
+| 195 | 285 | Le Pacte millénaire | En cours | 0/6 | 0,00% |
+| 196 | 320 | Mangass | En cours | 0/6 | 0,00% |
+| 197 | 379 | Profession Héros | En cours | 0/6 | 0,00% |
+| 198 | 395 | Rent-a-(really-Shy)-Girlfriend | En cours | 0/6 | 0,00% |
+| 199 | 414 | Sans Fond | En cours | 0/6 | 0,00% |
+| 200 | 490 | The Most Notorious Talker | En cours | 0/6 | 0,00% |
+| 201 | 118 | Dark Souls Redemption | En cours | 0/5 | 0,00% |
+| 202 | 213 | In Her World | En cours | 0/5 | 0,00% |
+| 203 | 300 | Les Prisonniers du Rêve | En cours | 0/5 | 0,00% |
+| 204 | 487 | The Legende of Kameron | En cours | 0/5 | 0,00% |
+| 205 | 609 | Ma Vie Tranquille de Forgeron dans un Autre Monde | En cours | 0/5 | 0,00% |
+| 206 | 111 | DOGA of the Great Arch | En cours | 0/4 | 0,00% |
+| 207 | 190 | Harem in the Fantasy World Dungeon | En cours | 0/4 | 0,00% |
+| 208 | 220 | Iwamoto Senpai | En cours | 0/4 | 0,00% |
+| 209 | 231 | Kaijû Girl Carameliser | En cours | 0/4 | 0,00% |
+| 210 | 399 | Rigel Afterlife | En cours | 0/4 | 0,00% |
+| 211 | 432 | Soul's Control | En cours | 0/4 | 0,00% |
+| 212 | 528 | Valkyrie Apocalypse - L'Affaire Jack l'Éventreur | En cours | 0/4 | 0,00% |
+| 213 | 534 | Welcome to Japan! Elfe de mes rêves… | En cours | 0/3 | 0,00% |
+| 214 | 623 | Classroom for Heroes | En cours | 0/3 | 0,00% |
+| 215 | 272 | La Farouche Femme des neiges et la bague maudite | En cours | 0/2 | 0,00% |
+| 216 | 29 | Akaru | En cours | 0/1 | 0,00% |
+| 217 | 33 | Allégoria | En cours | 0/1 | 0,00% |
+| 218 | 62 | Bienvenue sur Eflthernet | En cours | 0/1 | 0,00% |
+| 219 | 63 | Bienvenue sur Eflthernet Vice Side | En cours | 0/1 | 0,00% |
+| 220 | 73 | Les Carnets de l'Apothicaire : Enquêtes à la Cour | En cours | 0/1 | 0,00% |
+| 221 | 115 | DanMachi Arc II | En cours | 0/1 | 0,00% |
+| 222 | 134 | Dragon Hunt Tribe | En cours | 0/1 | 0,00% |
+| 223 | 141 | Egregor - Le Souffle de la Foi | En cours | 0/1 | 0,00% |
+| 224 | 184 | Guide | En cours | 0/1 | 0,00% |
+| 225 | 189 | Hacker | En cours | 0/1 | 0,00% |
+| 226 | 191 | Hell Awake | En cours | 0/1 | 0,00% |
+| 227 | 192 | Hell Mode | En cours | 0/1 | 0,00% |
+| 228 | 195 | Heureuse vengeance | En cours | 0/1 | 0,00% |
+| 229 | 201 | Hope You're Happy, Lemon! | En cours | 0/1 | 0,00% |
+| 230 | 202 | How NOT to Summon a Demon Lord | En cours | 0/1 | 0,00% |
+| 231 | 214 | In the Land of Leadale | En cours | 0/1 | 0,00% |
+| 232 | 218 | Insania | En cours | 0/1 | 0,00% |
+| 233 | 253 | Isekai Samurai | En cours | 0/1 | 0,00% |
+| 234 | 273 | La Fille du Feu | En cours | 0/1 | 0,00% |
+| 235 | 277 | La Planète Takoo | En cours | 0/1 | 0,00% |
+| 236 | 280 | La dresseuse sans étoiles parcourt le monde | En cours | 0/1 | 0,00% |
+| 237 | 282 | Le Cercle de l'Étrange | En cours | 0/1 | 0,00% |
+| 238 | 284 | Le Guérisseur de l'Ombre | En cours | 0/1 | 0,00% |
+| 239 | 290 | Le Septième Prince Démon | En cours | 0/1 | 0,00% |
+| 240 | 296 | Les Chroniques de Nomados | En cours | 0/1 | 0,00% |
+| 241 | 301 | Les Roses ne Saignent pas | En cours | 0/1 | 0,00% |
+| 242 | 304 | Les Torches d'Arkylon - Genesis | En cours | 0/1 | 0,00% |
+| 243 | 322 | Mechanical Buddy Universe 1.0 | En cours | 0/1 | 0,00% |
+| 244 | 349 | Never Surrender | En cours | 0/1 | 0,00% |
+| 245 | 355 | Nyaight of the Living Cat | En cours | 0/1 | 0,00% |
+| 246 | 356 | O.S.E - Overcome Survival Experience | En cours | 0/1 | 0,00% |
+| 247 | 357 | OMMORC | En cours | 0/1 | 0,00% |
+| 248 | 368 | Overlord - New World | En cours | 0/1 | 0,00% |
+| 249 | 371 | Païn | En cours | 0/1 | 0,00% |
+| 250 | 427 | Sleepy Boy | En cours | 0/1 | 0,00% |
+| 251 | 437 | Rosalie, princesse des morts | En cours | 0/1 | 0,00% |
+| 252 | 441 | The Last Elf | En cours | 0/1 | 0,00% |
+| 253 | 444 | Spice & Wolf : Wolf & Parchment | En cours | 0/1 | 0,00% |
+| 254 | 480 | Zombie Hide Sex | En cours | 0/1 | 0,00% |
+| 255 | 503 | The Unifier | En cours | 0/1 | 0,00% |
+| 256 | 505 | The Villainess and the Demon Knight | En cours | 0/1 | 0,00% |
+| 257 | 507 | This Monster Wants to Eat Me | En cours | 0/1 | 0,00% |
+| 258 | 516 | Tsukimichi - Moonlit Fantasy | En cours | 0/1 | 0,00% |
+| 259 | 523 | Une fleur venue d'ailleurs | En cours | 0/1 | 0,00% |
+| 260 | 524 | Urbance | En cours | 0/1 | 0,00% |
+| 261 | 575 | Dungeon Elf | En cours | 0/1 | 0,00% |
 
 ---
 
