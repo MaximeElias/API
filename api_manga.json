@@ -234553,5 +234553,379 @@
                 ]
             }
         ]
+    },
+    {
+        "id": 661,
+        "title": "Can I Live With You?",
+        "status": "En cours",
+        "coverUrl": "https://uploads.mangadex.org/covers/4509fd84-c003-4c57-ab07-e207e6999dab/cb8846d6-1d41-4b2a-9adc-7e501055ff21.jpg.512.jpg",
+        "volumes": [
+            {
+                "number": 1,
+                "chapters": [
+                    {
+                        "number": 1,
+                        "name": "C'est quoi ton rêve ?"
+                    },
+                    {
+                        "number": 2,
+                        "name": "Une crémaillère ?"
+                    },
+                    {
+                        "number": 3,
+                        "name": "Qu'est-ce qu'une femme ?"
+                    },
+                    {
+                        "number": 4,
+                        "name": "Qu'est-ce qu'un sugar daddy ?"
+                    },
+                    {
+                        "number": 5,
+                        "name": "Qu'est-ce que la pole dance ?"
+                    },
+                    {
+                        "number": 6,
+                        "name": "Tu ne veux pas être libre ?"
+                    },
+                    {
+                        "number": 7,
+                        "name": "Qu'est-ce qui manque ?"
+                    }
+                ]
+            },
+            {
+                "number": 2,
+                "chapters": [
+                    {
+                        "number": 8,
+                        "name": "Es-tu porté par tes rêves ?"
+                    },
+                    {
+                        "number": 9,
+                        "name": "Le mariage n'est-il pas une bonne chose ?"
+                    },
+                    {
+                        "number": 10,
+                        "name": "N'y a-t-il donc aucun meuble dans ta vie ?"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Veux-tu venir à un \"rendez-vous\" avec moi ?"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Peux-tu faire semblant d'être mon fiancé ?"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Essaies-tu de vivre comme toi-même ?"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Es-tu aimé ?"
+                    }
+                ]
+            },
+            {
+                "number": 3,
+                "chapters": [
+                    {
+                        "number": 15,
+                        "name": "Veux-tu voir le travail d'une idole ?"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Pourrais-tu essayer de décatégoriser les gens ?"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Ne veux-tu pas essayer l'onsen ?"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Qu'est-ce que ce sentiment ?"
+                    },
+                    {
+                        "number": 19,
+                        "name": "Qu'est-ce que cette mélancolie ?"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Qu'est-ce qu'un conseil de vie ?"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Qu'est-ce qu'un nouveau travail ?"
+                    },
+                    {
+                        "number": 22,
+                        "name": "Qu'est-ce qu'une agence matrimoniale ?"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Qu'est-ce qu'un expert en rendez-vous ?"
+                    }
+                ]
+            },
+            {
+                "number": 4,
+                "chapters": [
+                    {
+                        "number": 24,
+                        "name": "Qu'est-ce qu'une ex-petite amie ?"
+                    },
+                    {
+                        "number": 25,
+                        "name": "Qu'est-ce que se remettre ensemble ?"
+                    },
+                    {
+                        "number": 26,
+                        "name": "Qu'est-ce que se marier ?"
+                    },
+                    {
+                        "number": 27,
+                        "name": "Qu'est-ce qu'un conjoint ?"
+                    },
+                    {
+                        "number": 28,
+                        "name": "Que signifie penser à toi ?"
+                    },
+                    {
+                        "number": 29,
+                        "name": "Qu'est-ce qu'apprécier quelqu'un ?"
+                    },
+                    {
+                        "number": 30,
+                        "name": "Qu'est-ce qu'un amour à sens unique mutuel ?"
+                    },
+                    {
+                        "number": 31,
+                        "name": "Qu'est-ce que les valeurs financières ?"
+                    },
+                    {
+                        "number": 32,
+                        "name": "Puis-je mettre mes sentiments au clair ?"
+                    }
+                ]
+            },
+            {
+                "number": 5,
+                "chapters": [
+                    {
+                        "number": 33,
+                        "name": "Puis-je avoir un rendez-vous rien qu'avec toi ?"
+                    },
+                    {
+                        "number": 34,
+                        "name": "Qu'est-ce qu'une discussion entre garçons ?"
+                    },
+                    {
+                        "number": 35,
+                        "name": "Est-ce lui, son ami ?"
+                    },
+                    {
+                        "number": 36,
+                        "name": "Quel genre d'ami ?"
+                    },
+                    {
+                        "number": 37,
+                        "name": "Te sens-tu exclu ?"
+                    },
+                    {
+                        "number": 38,
+                        "name": "Ne penses-tu pas que tu devrais essayer de sortir avec quelqu'un ?"
+                    },
+                    {
+                        "number": 39,
+                        "name": "Ne pouvons-nous pas mettre fin à cet amour à sens unique mutuel ?"
+                    },
+                    {
+                        "number": 40,
+                        "name": "Veux-tu boire un verre avec des gens de ta ville natale ?"
+                    }
+                ]
+            },
+            {
+                "number": 6,
+                "chapters": [
+                    {
+                        "number": 41,
+                        "name": "Veux-tu essayer de travailler dans une auberge ?"
+                    },
+                    {
+                        "number": 42,
+                        "name": "Quelle vie amoureuse as-tu ?"
+                    },
+                    {
+                        "number": 43,
+                        "name": "Que ressens-tu à propos de tes amours passées ?"
+                    },
+                    {
+                        "number": 44,
+                        "name": "Comment choisis-tu la personne que tu épouses ?"
+                    },
+                    {
+                        "number": 45,
+                        "name": "Veux-tu te remarier ?"
+                    },
+                    {
+                        "number": 46,
+                        "name": "Veux-tu essayer d'aller à l'hôtel ensemble ?"
+                    },
+                    {
+                        "number": 47,
+                        "name": "N'y a-t-il pas des moments où tu veux entendre sa voix ?"
+                    }
+                ]
+            },
+            {
+                "number": 7,
+                "chapters": [
+                    {
+                        "number": 48,
+                        "name": "Est-ce que tout le monde s'est finalement mis ensemble à Wakayama ?"
+                    },
+                    {
+                        "number": 49,
+                        "name": "Ne veux-tu pas me parler de toi ?"
+                    },
+                    {
+                        "number": 50,
+                        "name": "Veux-tu bien prendre soin de moi comme d'une colocataire ?"
+                    },
+                    {
+                        "number": 51,
+                        "name": "Ne t'arrive-t-il pas de te remémorer des souvenirs à des moments inattendus ?"
+                    },
+                    {
+                        "number": 52,
+                        "name": "Un rêve d'enfance peut-il se réaliser ?"
+                    },
+                    {
+                        "number": 53,
+                        "name": "Puis-je retourner à la colocation ?"
+                    },
+                    {
+                        "number": 54,
+                        "name": "Ne veux-tu pas au moins me laisser rester ici ?"
+                    }
+                ]
+            },
+            {
+                "number": 8,
+                "chapters": [
+                    {
+                        "number": 55,
+                        "name": "Ne veux-tu pas arrêter ?"
+                    },
+                    {
+                        "number": 56,
+                        "name": "Quelle est la raison de ton si bon jeu d'acteur ?"
+                    },
+                    {
+                        "number": 57,
+                        "name": "Quelles sont tes intentions ?"
+                    },
+                    {
+                        "number": 58,
+                        "name": "Ne veux-tu pas essayer de participer à une émission de rencontres ?"
+                    },
+                    {
+                        "number": 59,
+                        "name": "Pourquoi m'as-tu proposé de sortir ?"
+                    },
+                    {
+                        "number": 60,
+                        "name": "Est-ce parce que je suis une idole ?"
+                    },
+                    {
+                        "number": 61,
+                        "name": "Quelle version de moi préfères-tu ?"
+                    }
+                ]
+            },
+            {
+                "number": 9,
+                "chapters": [
+                    {
+                        "number": 62,
+                        "name": "Qu'est-ce que la douleur d'un chagrin d'amour ?"
+                    },
+                    {
+                        "number": 63,
+                        "name": "Et si nous choisissions une maison ensemble ?"
+                    },
+                    {
+                        "number": 64,
+                        "name": "Es-tu l'ex-petite amie de Hiromi ?"
+                    },
+                    {
+                        "number": 65,
+                        "name": "À qui dis-tu cela ?"
+                    },
+                    {
+                        "number": 66,
+                        "name": "Pourquoi ne suis-je pas assez bien ?"
+                    },
+                    {
+                        "number": 67,
+                        "name": "L'aimes-tu vraiment ?"
+                    },
+                    {
+                        "number": 68,
+                        "name": "Qu'y a-t-il au bout de l'obsession ?"
+                    }
+                ]
+            },
+            {
+                "number": 10,
+                "chapters": [
+                    {
+                        "number": 69,
+                        "name": "Où ta vie a-t-elle commencé ?"
+                    },
+                    {
+                        "number": 70,
+                        "name": "Que veux-tu dire à ta mère ?"
+                    },
+                    {
+                        "number": 71,
+                        "name": "Garder un enfant est-il vraiment si difficile ?"
+                    },
+                    {
+                        "number": 72,
+                        "name": "Garder un enfant est-il vraiment si difficile ? (2)"
+                    },
+                    {
+                        "number": 73,
+                        "name": "Devons-nous les saluer avant d'emménager ensemble ?"
+                    },
+                    {
+                        "number": 74,
+                        "name": "De quoi parle-t-on quand on rencontre les parents ?"
+                    },
+                    {
+                        "number": 75,
+                        "name": "Qu'est-ce qui doit être dit ?"
+                    },
+                    {
+                        "number": 76,
+                        "name": "Pourquoi ce changement d'avis ?"
+                    },
+                    {
+                        "number": 77,
+                        "name": "Quelle est la bonne réponse ?"
+                    },
+                    {
+                        "number": 78,
+                        "name": "Qu'est-ce qui prouve que tu as aimé quelqu'un ?"
+                    },
+                    {
+                        "number": 79,
+                        "name": "Et si nous buvions jusqu'au bout de la nuit ?"
+                    }
+                ]
+            }
+        ]
     }
 ]
