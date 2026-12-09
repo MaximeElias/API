@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-09 19:13 UTC**
+- Généré le : **2026-12-09 19:26 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `ac44cfc555d157983a44b8f6573df06b7f4df7b0`
-- Taille : `7464153` octets
+- SHA1 git blob : `00182d9344b771b58dd967c0f03977f879940413`
+- Taille : `7464092` octets
 - Entrées : **660**
 
 ## Résumé
