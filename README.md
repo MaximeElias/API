@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-03 19:34 UTC**
+- Généré le : **2026-12-09 19:13 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `7e4028987d6ceb041fb08a4b5281191b95db78c8`
-- Taille : `7464143` octets
+- SHA1 git blob : `ac44cfc555d157983a44b8f6573df06b7f4df7b0`
+- Taille : `7464153` octets
 - Entrées : **660**
 
 ## Résumé
@@ -447,7 +447,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 12 | 72 | Frieren | En cours | 147/147 | 100,00% |
 | 13 | 165 | Gachiakuta | En cours | 130/130 | 100,00% |
 | 14 | 294 | Les Carnets de l'Apothicaire | En cours | 81/81 | 100,00% |
-| 15 | 661 | Can I Live With You? | En cours | 79/79 | 100,00% |
+| 15 | 661 | Elles + moi sous le même toit | En cours | 79/79 | 100,00% |
 | 16 | 334 | Moriarty the Patriot | En cours | 76/76 | 100,00% |
 | 17 | 19 | A Journey beyond Heaven | En cours | 73/73 | 100,00% |
 | 18 | 614 | Now That We Draw | En cours | 62/62 | 100,00% |
