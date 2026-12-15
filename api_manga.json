@@ -132976,11 +132976,45 @@
             },
             {
                 "number": 8,
-                "chapters": []
+                "chapters": [
+                    {
+                        "number": 35,
+                        "name": "Chapitre 35"
+                    },
+                    {
+                        "number": 36,
+                        "name": "Chapitre 36"
+                    },
+                    {
+                        "number": 37,
+                        "name": "Chapitre 37"
+                    },
+                    {
+                        "number": 38,
+                        "name": "Chapitre 38"
+                    }
+                ]
             },
             {
                 "number": 9,
-                "chapters": []
+                "chapters": [
+                    {
+                        "number": 39,
+                        "name": "Chapitre 39"
+                    },
+                    {
+                        "number": 40,
+                        "name": "Chapitre 40"
+                    },
+                    {
+                        "number": 41,
+                        "name": "Chapitre 41"
+                    },
+                    {
+                        "number": 42,
+                        "name": "Chapitre 42"
+                    }
+                ]
             }
         ]
     },
