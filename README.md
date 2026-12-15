@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 21:43 UTC**
+- Généré le : **2026-12-15 21:45 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `4087ba2334c89ecbe1e4138c5f7214bf89596572`
-- Taille : `7473309` octets
+- SHA1 git blob : `f50b73b8d118ffa368b2fef5bb81d017989cb4e4`
+- Taille : `7474201` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 35 | 7173 | 22504 | 31,87% |
+| En cours | 262 | 35 | 7173 | 22510 | 31,87% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -507,9 +507,9 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 72 | 342 | My Lovely Bodyguard | En cours | 0/165 | 0,00% |
 | 73 | 506 | The World After the Fall | En cours | 0/164 | 0,00% |
 | 74 | 544 | World's Strongest Troll | En cours | 0/160 | 0,00% |
-| 75 | 108 | Cursed Princess Club | En cours | 0/152 | 0,00% |
-| 76 | 232 | Une Romance Fantastique Typique | En cours | 0/152 | 0,00% |
-| 77 | 384 | Radiant | En cours | 0/148 | 0,00% |
+| 75 | 384 | Radiant | En cours | 0/154 | 0,00% |
+| 76 | 108 | Cursed Princess Club | En cours | 0/152 | 0,00% |
+| 77 | 232 | Une Romance Fantastique Typique | En cours | 0/152 | 0,00% |
 | 78 | 615 | The Brave Wish Revenging | En cours | 0/146 | 0,00% |
 | 79 | 262 | Konosuba : Sois Béni Monde Merveilleux ! | En cours | 0/142 | 0,00% |
 | 80 | 291 | Les 100 petites amies qui t'aiiiment à en mourir | En cours | 0/140 | 0,00% |
