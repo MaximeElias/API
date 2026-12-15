@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 21:29 UTC**
+- Généré le : **2026-12-15 21:34 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `5293ec59c372b6f871e2fa4ebbb06a893b42f624`
-- Taille : `7470951` octets
+- SHA1 git blob : `d6f277b758a1303977bda78c41fd1349f5dc905c`
+- Taille : `7471344` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 35 | 7173 | 22486 | 31,90% |
+| En cours | 262 | 35 | 7173 | 22489 | 31,90% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -511,9 +511,9 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 76 | 232 | Une Romance Fantastique Typique | En cours | 0/152 | 0,00% |
 | 77 | 384 | Radiant | En cours | 0/148 | 0,00% |
 | 78 | 615 | The Brave Wish Revenging | En cours | 0/146 | 0,00% |
-| 79 | 291 | Les 100 petites amies qui t'aiiiment à en mourir | En cours | 0/140 | 0,00% |
-| 80 | 475 | The Dungeon Cleaning Life of a Once Genius Hunter | En cours | 0/140 | 0,00% |
-| 81 | 262 | Konosuba : Sois Béni Monde Merveilleux ! | En cours | 0/139 | 0,00% |
+| 79 | 262 | Konosuba : Sois Béni Monde Merveilleux ! | En cours | 0/142 | 0,00% |
+| 80 | 291 | Les 100 petites amies qui t'aiiiment à en mourir | En cours | 0/140 | 0,00% |
+| 81 | 475 | The Dungeon Cleaning Life of a Once Genius Hunter | En cours | 0/140 | 0,00% |
 | 82 | 365 | Operation : True Love | En cours | 0/139 | 0,00% |
 | 83 | 259 | Painter of the Night | En cours | 0/138 | 0,00% |
 | 84 | 538 | Wind Breaker | En cours | 0/129 | 0,00% |
