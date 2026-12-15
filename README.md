@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 20:08 UTC**
+- Généré le : **2026-12-15 20:59 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `d3003753229d1a5ff2002fdc03fd107e731c0b86`
-- Taille : `7467966` octets
+- SHA1 git blob : `b14dcb951e94bf29300887a5050b2c7e31d93b1f`
+- Taille : `7468347` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 35 | 7173 | 22463 | 31,93% |
+| En cours | 262 | 35 | 7173 | 22466 | 31,93% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -645,47 +645,47 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 210 | 231 | Kaijû Girl Carameliser | En cours | 0/4 | 0,00% |
 | 211 | 399 | Rigel Afterlife | En cours | 0/4 | 0,00% |
 | 212 | 432 | Soul's Control | En cours | 0/4 | 0,00% |
-| 213 | 528 | Valkyrie Apocalypse - L'Affaire Jack l'Éventreur | En cours | 0/4 | 0,00% |
-| 214 | 534 | Welcome to Japan! Elfe de mes rêves… | En cours | 0/3 | 0,00% |
-| 215 | 623 | Classroom for Heroes | En cours | 0/3 | 0,00% |
-| 216 | 272 | La Farouche Femme des neiges et la bague maudite | En cours | 0/2 | 0,00% |
-| 217 | 29 | Akaru | En cours | 0/1 | 0,00% |
-| 218 | 33 | Allégoria | En cours | 0/1 | 0,00% |
-| 219 | 62 | Bienvenue sur Eflthernet | En cours | 0/1 | 0,00% |
-| 220 | 63 | Bienvenue sur Eflthernet Vice Side | En cours | 0/1 | 0,00% |
-| 221 | 73 | Les Carnets de l'Apothicaire : Enquêtes à la Cour | En cours | 0/1 | 0,00% |
-| 222 | 115 | DanMachi Arc II | En cours | 0/1 | 0,00% |
-| 223 | 134 | Dragon Hunt Tribe | En cours | 0/1 | 0,00% |
-| 224 | 141 | Egregor - Le Souffle de la Foi | En cours | 0/1 | 0,00% |
-| 225 | 184 | Guide | En cours | 0/1 | 0,00% |
-| 226 | 189 | Hacker | En cours | 0/1 | 0,00% |
-| 227 | 191 | Hell Awake | En cours | 0/1 | 0,00% |
-| 228 | 192 | Hell Mode | En cours | 0/1 | 0,00% |
-| 229 | 195 | Heureuse vengeance | En cours | 0/1 | 0,00% |
-| 230 | 201 | Hope You're Happy, Lemon! | En cours | 0/1 | 0,00% |
-| 231 | 202 | How NOT to Summon a Demon Lord | En cours | 0/1 | 0,00% |
-| 232 | 214 | In the Land of Leadale | En cours | 0/1 | 0,00% |
-| 233 | 218 | Insania | En cours | 0/1 | 0,00% |
-| 234 | 253 | Isekai Samurai | En cours | 0/1 | 0,00% |
-| 235 | 273 | La Fille du Feu | En cours | 0/1 | 0,00% |
-| 236 | 277 | La Planète Takoo | En cours | 0/1 | 0,00% |
-| 237 | 280 | La dresseuse sans étoiles parcourt le monde | En cours | 0/1 | 0,00% |
-| 238 | 282 | Le Cercle de l'Étrange | En cours | 0/1 | 0,00% |
-| 239 | 284 | Le Guérisseur de l'Ombre | En cours | 0/1 | 0,00% |
-| 240 | 290 | Le Septième Prince Démon | En cours | 0/1 | 0,00% |
-| 241 | 296 | Les Chroniques de Nomados | En cours | 0/1 | 0,00% |
-| 242 | 301 | Les Roses ne Saignent pas | En cours | 0/1 | 0,00% |
-| 243 | 304 | Les Torches d'Arkylon - Genesis | En cours | 0/1 | 0,00% |
-| 244 | 322 | Mechanical Buddy Universe 1.0 | En cours | 0/1 | 0,00% |
-| 245 | 349 | Never Surrender | En cours | 0/1 | 0,00% |
-| 246 | 355 | Nyaight of the Living Cat | En cours | 0/1 | 0,00% |
-| 247 | 356 | O.S.E - Overcome Survival Experience | En cours | 0/1 | 0,00% |
-| 248 | 357 | OMMORC | En cours | 0/1 | 0,00% |
-| 249 | 368 | Overlord - New World | En cours | 0/1 | 0,00% |
-| 250 | 371 | Païn | En cours | 0/1 | 0,00% |
-| 251 | 427 | Sleepy Boy | En cours | 0/1 | 0,00% |
-| 252 | 437 | Rosalie, princesse des morts | En cours | 0/1 | 0,00% |
-| 253 | 441 | The Last Elf | En cours | 0/1 | 0,00% |
+| 213 | 441 | The Last Elf | En cours | 0/4 | 0,00% |
+| 214 | 528 | Valkyrie Apocalypse - L'Affaire Jack l'Éventreur | En cours | 0/4 | 0,00% |
+| 215 | 534 | Welcome to Japan! Elfe de mes rêves… | En cours | 0/3 | 0,00% |
+| 216 | 623 | Classroom for Heroes | En cours | 0/3 | 0,00% |
+| 217 | 272 | La Farouche Femme des neiges et la bague maudite | En cours | 0/2 | 0,00% |
+| 218 | 29 | Akaru | En cours | 0/1 | 0,00% |
+| 219 | 33 | Allégoria | En cours | 0/1 | 0,00% |
+| 220 | 62 | Bienvenue sur Eflthernet | En cours | 0/1 | 0,00% |
+| 221 | 63 | Bienvenue sur Eflthernet Vice Side | En cours | 0/1 | 0,00% |
+| 222 | 73 | Les Carnets de l'Apothicaire : Enquêtes à la Cour | En cours | 0/1 | 0,00% |
+| 223 | 115 | DanMachi Arc II | En cours | 0/1 | 0,00% |
+| 224 | 134 | Dragon Hunt Tribe | En cours | 0/1 | 0,00% |
+| 225 | 141 | Egregor - Le Souffle de la Foi | En cours | 0/1 | 0,00% |
+| 226 | 184 | Guide | En cours | 0/1 | 0,00% |
+| 227 | 189 | Hacker | En cours | 0/1 | 0,00% |
+| 228 | 191 | Hell Awake | En cours | 0/1 | 0,00% |
+| 229 | 192 | Hell Mode | En cours | 0/1 | 0,00% |
+| 230 | 195 | Heureuse vengeance | En cours | 0/1 | 0,00% |
+| 231 | 201 | Hope You're Happy, Lemon! | En cours | 0/1 | 0,00% |
+| 232 | 202 | How NOT to Summon a Demon Lord | En cours | 0/1 | 0,00% |
+| 233 | 214 | In the Land of Leadale | En cours | 0/1 | 0,00% |
+| 234 | 218 | Insania | En cours | 0/1 | 0,00% |
+| 235 | 253 | Isekai Samurai | En cours | 0/1 | 0,00% |
+| 236 | 273 | La Fille du Feu | En cours | 0/1 | 0,00% |
+| 237 | 277 | La Planète Takoo | En cours | 0/1 | 0,00% |
+| 238 | 280 | La dresseuse sans étoiles parcourt le monde | En cours | 0/1 | 0,00% |
+| 239 | 282 | Le Cercle de l'Étrange | En cours | 0/1 | 0,00% |
+| 240 | 284 | Le Guérisseur de l'Ombre | En cours | 0/1 | 0,00% |
+| 241 | 290 | Le Septième Prince Démon | En cours | 0/1 | 0,00% |
+| 242 | 296 | Les Chroniques de Nomados | En cours | 0/1 | 0,00% |
+| 243 | 301 | Les Roses ne Saignent pas | En cours | 0/1 | 0,00% |
+| 244 | 304 | Les Torches d'Arkylon - Genesis | En cours | 0/1 | 0,00% |
+| 245 | 322 | Mechanical Buddy Universe 1.0 | En cours | 0/1 | 0,00% |
+| 246 | 349 | Never Surrender | En cours | 0/1 | 0,00% |
+| 247 | 355 | Nyaight of the Living Cat | En cours | 0/1 | 0,00% |
+| 248 | 356 | O.S.E - Overcome Survival Experience | En cours | 0/1 | 0,00% |
+| 249 | 357 | OMMORC | En cours | 0/1 | 0,00% |
+| 250 | 368 | Overlord - New World | En cours | 0/1 | 0,00% |
+| 251 | 371 | Païn | En cours | 0/1 | 0,00% |
+| 252 | 427 | Sleepy Boy | En cours | 0/1 | 0,00% |
+| 253 | 437 | Rosalie, princesse des morts | En cours | 0/1 | 0,00% |
 | 254 | 444 | Spice & Wolf : Wolf & Parchment | En cours | 0/1 | 0,00% |
 | 255 | 480 | Zombie Hide Sex | En cours | 0/1 | 0,00% |
 | 256 | 503 | The Unifier | En cours | 0/1 | 0,00% |
