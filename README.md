@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 21:47 UTC**
+- Généré le : **2026-12-15 21:49 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `3802c80e79284cca35bfd8f8270df663ac98a626`
-- Taille : `7474846` octets
+- SHA1 git blob : `1a6afa7502d899e8917f97782f679bc256ffd3a9`
+- Taille : `7475104` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 34 | 7173 | 22515 | 31,86% |
+| En cours | 262 | 34 | 7173 | 22517 | 31,86% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -547,10 +547,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 112 | 317 | Magical Girl Holy Shit | En cours | 0/85 | 0,00% |
 | 113 | 351 | Nine Peaks | En cours | 0/77 | 0,00% |
 | 114 | 40 | Archdemon's Dilemma | En cours | 0/76 | 0,00% |
-| 115 | 61 | Berserk of Gluttony | En cours | 0/75 | 0,00% |
-| 116 | 622 | Choujin X | En cours | 0/75 | 0,00% |
-| 117 | 433 | Sounds of Life | En cours | 0/74 | 0,00% |
-| 118 | 655 | Three Sisters in Love with You | En cours | 0/74 | 0,00% |
+| 115 | 655 | Three Sisters in Love with You | En cours | 0/76 | 0,00% |
+| 116 | 61 | Berserk of Gluttony | En cours | 0/75 | 0,00% |
+| 117 | 622 | Choujin X | En cours | 0/75 | 0,00% |
+| 118 | 433 | Sounds of Life | En cours | 0/74 | 0,00% |
 | 119 | 540 | Witches' War | En cours | 0/73 | 0,00% |
 | 120 | 470 | The Apocalypse Death Knight Returns | En cours | 0/70 | 0,00% |
 | 121 | 85 | Bucket List of the Dead | En cours | 0/65 | 0,00% |
