@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 22:28 UTC**
+- Généré le : **2026-12-15 22:29 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `4387897304ec85882bf04f7f28d5ffd69fd0337f`
-- Taille : `7478044` octets
+- SHA1 git blob : `0d508fb08330249a3635254a94af42568a987fa8`
+- Taille : `7478175` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 33 | 7173 | 22538 | 31,83% |
+| En cours | 262 | 33 | 7173 | 22539 | 31,82% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -528,8 +528,8 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 93 | 518 | Tune in to the Midnight Heart | En cours | 0/115 | 0,00% |
 | 94 | 492 | The Reborn Young Lord is an Assassin | En cours | 0/110 | 0,00% |
 | 95 | 496 | The Rising of Shield Hero | En cours | 0/108 | 0,00% |
-| 96 | 645 | I tried to prove that the science fell in love | En cours | 0/107 | 0,00% |
-| 97 | 172 | Goblin Slayer | En cours | 0/106 | 0,00% |
+| 96 | 172 | Goblin Slayer | En cours | 0/107 | 0,00% |
+| 97 | 645 | I tried to prove that the science fell in love | En cours | 0/107 | 0,00% |
 | 98 | 416 | Seraph of the End | En cours | 0/106 | 0,00% |
 | 99 | 552 | Mushoku Tensei | En cours | 0/106 | 0,00% |
 | 100 | 132 | Dragon Ball Super | En cours | 0/104 | 0,00% |
