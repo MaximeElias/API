@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 21:24 UTC**
+- Généré le : **2026-12-15 21:27 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `7c4075bde20e145c3bcad1b5abe7a527c03c8042`
-- Taille : `7469776` octets
+- SHA1 git blob : `30c3d7d85b71456b9f44ffb5a3ac982c2e5e8dfd`
+- Taille : `7469903` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 35 | 7173 | 22477 | 31,91% |
+| En cours | 262 | 35 | 7173 | 22478 | 31,91% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -620,11 +620,11 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 185 | 551 | Übel Blatt II - L'Ordre du Roi Défunt | En cours | 0/9 | 0,00% |
 | 186 | 47 | Assassin's Creed Shadows - Les légendes d'Iga | En cours | 0/8 | 0,00% |
 | 187 | 494 | The Reincarnation of The Strongest Exorcist in Another World | En cours | 0/8 | 0,00% |
-| 188 | 166 | Gaia Heroes | En cours | 0/7 | 0,00% |
-| 189 | 303 | Les Torches d'Arkylon | En cours | 0/7 | 0,00% |
-| 190 | 603 | Agents of the Four Seasons - La danse du printemps | En cours | 0/7 | 0,00% |
-| 191 | 629 | Zange | En cours | 0/7 | 0,00% |
-| 192 | 649 | I Couldn’t Draw It, so I Tried Doing It | En cours | 0/7 | 0,00% |
+| 188 | 649 | I Couldn’t Draw It, so I Tried Doing It | En cours | 0/8 | 0,00% |
+| 189 | 166 | Gaia Heroes | En cours | 0/7 | 0,00% |
+| 190 | 303 | Les Torches d'Arkylon | En cours | 0/7 | 0,00% |
+| 191 | 603 | Agents of the Four Seasons - La danse du printemps | En cours | 0/7 | 0,00% |
+| 192 | 629 | Zange | En cours | 0/7 | 0,00% |
 | 193 | 78 | Bofuri : Je suis pas venue ici pour souffrir alors j'ai tout mis en défense | En cours | 0/6 | 0,00% |
 | 194 | 130 | Dragon & Caméléon | En cours | 0/6 | 0,00% |
 | 195 | 279 | La Voleuse de Lumière | En cours | 0/6 | 0,00% |
