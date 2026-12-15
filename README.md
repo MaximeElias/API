@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 22:05 UTC**
+- Généré le : **2026-12-15 22:09 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `f48a9162a117ae1b84055cca63a9f91c828642f9`
-- Taille : `7475865` octets
+- SHA1 git blob : `ab3837dbbeec3cf17076e000bcc27815c9936d31`
+- Taille : `7476722` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 34 | 7173 | 22523 | 31,85% |
+| En cours | 262 | 34 | 7173 | 22528 | 31,84% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -475,7 +475,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 40 | 207 | I'm Standing on a Million Lives | En cours | 29/49 | 59,18% |
 | 41 | 659 | Fun with Music | En cours | 4/7 | 57,14% |
 | 42 | 613 | Alya Sometimes Hides Her Feelings in Russian | En cours | 33/64 | 51,56% |
-| 43 | 472 | The Bugle Call | En cours | 19/41 | 46,34% |
+| 43 | 472 | The Bugle Call | En cours | 19/46 | 41,30% |
 | 44 | 187 | HUNTER × HUNTER | En cours | 63/400 | 15,75% |
 | 45 | 620 | Blue Box | En cours | 6/248 | 2,42% |
 | 46 | 362 | Lecteur Omniscient | En cours | 7/305 | 2,30% |
