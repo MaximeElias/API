@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 21:10 UTC**
+- Généré le : **2026-12-15 21:13 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `085a9304dc3c1013498cab13ef8f8467609c1bcb`
-- Taille : `7468877` octets
+- SHA1 git blob : `209da33988efce3e62b5b795d88145a49796967a`
+- Taille : `7469131` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 35 | 7173 | 22470 | 31,92% |
+| En cours | 262 | 35 | 7173 | 22472 | 31,92% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -469,11 +469,11 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 34 | 607 | Les Fiancés de l'Ère Taisho | En cours | 7/7 | 100,00% |
 | 35 | 604 | Undark | En cours | 5/5 | 100,00% |
 | 36 | 656 | Made in Abyss | En cours | 71/74 | 95,95% |
-| 37 | 659 | Fun with Music | En cours | 4/5 | 80,00% |
-| 38 | 1 | #DRCL Midnight Children | En cours | 49/62 | 79,03% |
-| 39 | 24 | AR/MS!! (Augmented Reality/Multiple Survive) | En cours | 10/14 | 71,43% |
-| 40 | 60 | Berserk | En cours | 256/386 | 66,32% |
-| 41 | 207 | I'm Standing on a Million Lives | En cours | 29/49 | 59,18% |
+| 37 | 1 | #DRCL Midnight Children | En cours | 49/62 | 79,03% |
+| 38 | 24 | AR/MS!! (Augmented Reality/Multiple Survive) | En cours | 10/14 | 71,43% |
+| 39 | 60 | Berserk | En cours | 256/386 | 66,32% |
+| 40 | 207 | I'm Standing on a Million Lives | En cours | 29/49 | 59,18% |
+| 41 | 659 | Fun with Music | En cours | 4/7 | 57,14% |
 | 42 | 613 | Alya Sometimes Hides Her Feelings in Russian | En cours | 33/64 | 51,56% |
 | 43 | 472 | The Bugle Call | En cours | 19/41 | 46,34% |
 | 44 | 187 | HUNTER × HUNTER | En cours | 63/400 | 15,75% |
