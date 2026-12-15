@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-14 12:05 UTC**
+- Généré le : **2026-12-15 19:46 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `d5997ff6280819272266f83dc5ab0040fd136c65`
-- Taille : `7466408` octets
+- SHA1 git blob : `f50aa47d820cb5556077c003487352101d265554`
+- Taille : `7467731` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 35 | 7173 | 22455 | 31,94% |
+| En cours | 262 | 35 | 7173 | 22462 | 31,93% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -594,24 +594,24 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 159 | 509 | Tokyo Aliens | En cours | 0/23 | 0,00% |
 | 160 | 221 | Je suis un Assassin (et je surpasse le héros) | En cours | 0/22 | 0,00% |
 | 161 | 608 | La Fiancée du Maître des Portails | En cours | 0/19 | 0,00% |
-| 162 | 481 | The Godslaying Demon King | En cours | 0/17 | 0,00% |
-| 163 | 181 | Great Kaiju Gaea-Tima | En cours | 0/16 | 0,00% |
-| 164 | 289 | Le Royaume d'Orcsen | En cours | 0/15 | 0,00% |
-| 165 | 292 | Les 7 chevaliers du royaume des marronniers | En cours | 0/15 | 0,00% |
-| 166 | 299 | Les Nations du Soleil Sanglant | En cours | 0/15 | 0,00% |
-| 167 | 434 | Space Punch | En cours | 0/15 | 0,00% |
-| 168 | 43 | Ashes | En cours | 0/13 | 0,00% |
-| 169 | 400 | Ripper | En cours | 0/13 | 0,00% |
-| 170 | 662 | No Taste for Gyaru and Vegetables | En cours | 0/13 | 0,00% |
-| 171 | 373 | Phantom Busters | En cours | 0/12 | 0,00% |
-| 172 | 401 | Roasted | En cours | 0/12 | 0,00% |
-| 173 | 424 | Shelter of Love | En cours | 0/12 | 0,00% |
-| 174 | 611 | Le Yakuza des bains publics (et moi) | En cours | 0/12 | 0,00% |
-| 175 | 35 | Ane Naru Mono | En cours | 0/11 | 0,00% |
-| 176 | 160 | Forlorn Hope | En cours | 0/11 | 0,00% |
-| 177 | 274 | La Gardienne des concubines | En cours | 0/11 | 0,00% |
-| 178 | 404 | Run to Heaven | En cours | 0/11 | 0,00% |
-| 179 | 654 | Mitame to Urahara | En cours | 0/11 | 0,00% |
+| 162 | 654 | Mitame to Urahara | En cours | 0/18 | 0,00% |
+| 163 | 481 | The Godslaying Demon King | En cours | 0/17 | 0,00% |
+| 164 | 181 | Great Kaiju Gaea-Tima | En cours | 0/16 | 0,00% |
+| 165 | 289 | Le Royaume d'Orcsen | En cours | 0/15 | 0,00% |
+| 166 | 292 | Les 7 chevaliers du royaume des marronniers | En cours | 0/15 | 0,00% |
+| 167 | 299 | Les Nations du Soleil Sanglant | En cours | 0/15 | 0,00% |
+| 168 | 434 | Space Punch | En cours | 0/15 | 0,00% |
+| 169 | 43 | Ashes | En cours | 0/13 | 0,00% |
+| 170 | 400 | Ripper | En cours | 0/13 | 0,00% |
+| 171 | 662 | No Taste for Gyaru and Vegetables | En cours | 0/13 | 0,00% |
+| 172 | 373 | Phantom Busters | En cours | 0/12 | 0,00% |
+| 173 | 401 | Roasted | En cours | 0/12 | 0,00% |
+| 174 | 424 | Shelter of Love | En cours | 0/12 | 0,00% |
+| 175 | 611 | Le Yakuza des bains publics (et moi) | En cours | 0/12 | 0,00% |
+| 176 | 35 | Ane Naru Mono | En cours | 0/11 | 0,00% |
+| 177 | 160 | Forlorn Hope | En cours | 0/11 | 0,00% |
+| 178 | 274 | La Gardienne des concubines | En cours | 0/11 | 0,00% |
+| 179 | 404 | Run to Heaven | En cours | 0/11 | 0,00% |
 | 180 | 135 | DreaMaker | En cours | 0/10 | 0,00% |
 | 181 | 344 | Mynoghra - Annonciateur de l'apocalypse | En cours | 0/10 | 0,00% |
 | 182 | 353 | No Game no Life - Saison 2 - Eastern Association | En cours | 0/10 | 0,00% |
