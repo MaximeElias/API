@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 21:39 UTC**
+- Généré le : **2026-12-15 21:41 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `856c2af2d33fd2312e0cf3e65e3fbec7e6d8cce4`
-- Taille : `7472130` octets
+- SHA1 git blob : `544d1fab39ecd4d82d81fe6df046eaf8e2520cd3`
+- Taille : `7473047` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 35 | 7173 | 22495 | 31,89% |
+| En cours | 262 | 35 | 7173 | 22502 | 31,88% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -499,12 +499,12 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 64 | 228 | Jungle Juice | En cours | 0/185 | 0,00% |
 | 65 | 306 | Let's Play | En cours | 0/180 | 0,00% |
 | 66 | 176 | Fairy Tail - 100 Years Quest | En cours | 0/171 | 0,00% |
-| 67 | 495 | Return of the Demonic Master | En cours | 0/171 | 0,00% |
-| 68 | 650 | Level Up With The Gods | En cours | 0/169 | 0,00% |
-| 69 | 23 | A moi, l'item légendaire | En cours | 0/168 | 0,00% |
-| 70 | 363 | One Punch Man | En cours | 0/167 | 0,00% |
-| 71 | 342 | My Lovely Bodyguard | En cours | 0/165 | 0,00% |
-| 72 | 210 | I'm the only one with unfavorable skills, Isekai Summoning Rebellion | En cours | 0/164 | 0,00% |
+| 67 | 210 | I'm the only one with unfavorable skills, Isekai Summoning Rebellion | En cours | 0/171 | 0,00% |
+| 68 | 495 | Return of the Demonic Master | En cours | 0/171 | 0,00% |
+| 69 | 650 | Level Up With The Gods | En cours | 0/169 | 0,00% |
+| 70 | 23 | A moi, l'item légendaire | En cours | 0/168 | 0,00% |
+| 71 | 363 | One Punch Man | En cours | 0/167 | 0,00% |
+| 72 | 342 | My Lovely Bodyguard | En cours | 0/165 | 0,00% |
 | 73 | 506 | The World After the Fall | En cours | 0/164 | 0,00% |
 | 74 | 544 | World's Strongest Troll | En cours | 0/160 | 0,00% |
 | 75 | 108 | Cursed Princess Club | En cours | 0/152 | 0,00% |
