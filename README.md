@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 22:12 UTC**
+- Généré le : **2026-12-15 22:28 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `a20c584066120066848b2910a9c029acc73f006d`
-- Taille : `7477786` octets
+- SHA1 git blob : `4387897304ec85882bf04f7f28d5ffd69fd0337f`
+- Taille : `7478044` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 34 | 7173 | 22536 | 31,83% |
+| En cours | 262 | 33 | 7173 | 22538 | 31,83% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -450,23 +450,23 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 15 | 661 | Elles + moi sous le même toit | En cours | 79/79 | 100,00% |
 | 16 | 334 | Moriarty the Patriot | En cours | 76/76 | 100,00% |
 | 17 | 19 | A Journey beyond Heaven | En cours | 73/73 | 100,00% |
-| 18 | 442 | Unnamed Memory | En cours | 56/56 | 100,00% |
-| 19 | 20 | A sign of affection | En cours | 55/55 | 100,00% |
-| 20 | 439 | TenPuru | En cours | 52/52 | 100,00% |
-| 21 | 405 | Ruridragon | En cours | 33/33 | 100,00% |
-| 22 | 576 | Les Noces des Lucioles | En cours | 32/32 | 100,00% |
-| 23 | 446 | Steins;Gate | En cours | 22/22 | 100,00% |
-| 24 | 34 | Almark | En cours | 20/20 | 100,00% |
-| 25 | 440 | Witch and Mercenary | En cours | 20/20 | 100,00% |
-| 26 | 157 | Fleurs & Dragons | En cours | 15/15 | 100,00% |
-| 27 | 452 | Sweet Psycho | En cours | 12/12 | 100,00% |
-| 28 | 545 | Yakuza Reincarnation | En cours | 12/12 | 100,00% |
-| 29 | 116 | Dark Gathering | En cours | 11/11 | 100,00% |
-| 30 | 610 | Les Premières Amours Difficiles d'Akira Momose | En cours | 10/10 | 100,00% |
-| 31 | 605 | Le Club des Flâneurs | En cours | 8/8 | 100,00% |
-| 32 | 606 | Love Bullet | En cours | 7/7 | 100,00% |
-| 33 | 607 | Les Fiancés de l'Ère Taisho | En cours | 7/7 | 100,00% |
-| 34 | 604 | Undark | En cours | 5/5 | 100,00% |
+| 18 | 20 | A sign of affection | En cours | 55/55 | 100,00% |
+| 19 | 439 | TenPuru | En cours | 52/52 | 100,00% |
+| 20 | 405 | Ruridragon | En cours | 33/33 | 100,00% |
+| 21 | 576 | Les Noces des Lucioles | En cours | 32/32 | 100,00% |
+| 22 | 446 | Steins;Gate | En cours | 22/22 | 100,00% |
+| 23 | 34 | Almark | En cours | 20/20 | 100,00% |
+| 24 | 440 | Witch and Mercenary | En cours | 20/20 | 100,00% |
+| 25 | 157 | Fleurs & Dragons | En cours | 15/15 | 100,00% |
+| 26 | 452 | Sweet Psycho | En cours | 12/12 | 100,00% |
+| 27 | 545 | Yakuza Reincarnation | En cours | 12/12 | 100,00% |
+| 28 | 116 | Dark Gathering | En cours | 11/11 | 100,00% |
+| 29 | 610 | Les Premières Amours Difficiles d'Akira Momose | En cours | 10/10 | 100,00% |
+| 30 | 605 | Le Club des Flâneurs | En cours | 8/8 | 100,00% |
+| 31 | 606 | Love Bullet | En cours | 7/7 | 100,00% |
+| 32 | 607 | Les Fiancés de l'Ère Taisho | En cours | 7/7 | 100,00% |
+| 33 | 604 | Undark | En cours | 5/5 | 100,00% |
+| 34 | 442 | Unnamed Memory | En cours | 56/58 | 96,55% |
 | 35 | 656 | Made in Abyss | En cours | 71/74 | 95,95% |
 | 36 | 614 | Now That We Draw | En cours | 62/67 | 92,54% |
 | 37 | 1 | #DRCL Midnight Children | En cours | 49/62 | 79,03% |
