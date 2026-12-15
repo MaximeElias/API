@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 19:46 UTC**
+- Généré le : **2026-12-15 20:08 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `f50aa47d820cb5556077c003487352101d265554`
-- Taille : `7467731` octets
+- SHA1 git blob : `d3003753229d1a5ff2002fdc03fd107e731c0b86`
+- Taille : `7467966` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 35 | 7173 | 22462 | 31,93% |
+| En cours | 262 | 35 | 7173 | 22463 | 31,93% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -560,9 +560,9 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 125 | 261 | Trinity Seven | En cours | 0/62 | 0,00% |
 | 126 | 252 | Blue Period | En cours | 0/61 | 0,00% |
 | 127 | 147 | Everything is Fine | En cours | 0/60 | 0,00% |
-| 128 | 428 | So I'm a Spider, So What? | En cours | 0/58 | 0,00% |
-| 129 | 70 | Blitz | En cours | 0/57 | 0,00% |
-| 130 | 370 | Partners 2.0 | En cours | 0/57 | 0,00% |
+| 128 | 370 | Partners 2.0 | En cours | 0/58 | 0,00% |
+| 129 | 428 | So I'm a Spider, So What? | En cours | 0/58 | 0,00% |
+| 130 | 70 | Blitz | En cours | 0/57 | 0,00% |
 | 131 | 97 | Chillin' Life in a Different World | En cours | 0/55 | 0,00% |
 | 132 | 476 | The Executioner | En cours | 0/51 | 0,00% |
 | 133 | 530 | Villageois LV999 | En cours | 0/48 | 0,00% |
