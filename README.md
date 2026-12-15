@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 21:27 UTC**
+- Généré le : **2026-12-15 21:29 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `30c3d7d85b71456b9f44ffb5a3ac982c2e5e8dfd`
-- Taille : `7469903` octets
+- SHA1 git blob : `5293ec59c372b6f871e2fa4ebbb06a893b42f624`
+- Taille : `7470951` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 35 | 7173 | 22478 | 31,91% |
+| En cours | 262 | 35 | 7173 | 22486 | 31,90% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -520,12 +520,12 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 85 | 173 | SPY×FAMILY | En cours | 0/127 | 0,00% |
 | 86 | 647 | Forever Level One | En cours | 0/126 | 0,00% |
 | 87 | 177 | Toilet-Bound Hanako-kun | En cours | 0/122 | 0,00% |
-| 88 | 329 | Moi, quand je me reincarne en Slime | En cours | 0/120 | 0,00% |
-| 89 | 381 | Pumpkin Night | En cours | 0/120 | 0,00% |
-| 90 | 398 | Returned by the king | En cours | 0/117 | 0,00% |
-| 91 | 246 | Killer Peter | En cours | 0/116 | 0,00% |
-| 92 | 518 | Tune in to the Midnight Heart | En cours | 0/115 | 0,00% |
-| 93 | 122 | DEAD Tube | En cours | 0/112 | 0,00% |
+| 88 | 122 | DEAD Tube | En cours | 0/120 | 0,00% |
+| 89 | 329 | Moi, quand je me reincarne en Slime | En cours | 0/120 | 0,00% |
+| 90 | 381 | Pumpkin Night | En cours | 0/120 | 0,00% |
+| 91 | 398 | Returned by the king | En cours | 0/117 | 0,00% |
+| 92 | 246 | Killer Peter | En cours | 0/116 | 0,00% |
+| 93 | 518 | Tune in to the Midnight Heart | En cours | 0/115 | 0,00% |
 | 94 | 492 | The Reborn Young Lord is an Assassin | En cours | 0/110 | 0,00% |
 | 95 | 496 | The Rising of Shield Hero | En cours | 0/108 | 0,00% |
 | 96 | 645 | I tried to prove that the science fell in love | En cours | 0/107 | 0,00% |
