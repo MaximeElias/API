@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 22:29 UTC**
+- Généré le : **2026-12-15 22:31 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `0d508fb08330249a3635254a94af42568a987fa8`
-- Taille : `7478175` octets
+- SHA1 git blob : `70622c26388b36f215f5ec3a82e712f11dbeba52`
+- Taille : `7478304` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 33 | 7173 | 22539 | 31,82% |
+| En cours | 262 | 33 | 7173 | 22540 | 31,82% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -547,9 +547,9 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 112 | 317 | Magical Girl Holy Shit | En cours | 0/85 | 0,00% |
 | 113 | 351 | Nine Peaks | En cours | 0/77 | 0,00% |
 | 114 | 40 | Archdemon's Dilemma | En cours | 0/76 | 0,00% |
-| 115 | 655 | Three Sisters in Love with You | En cours | 0/76 | 0,00% |
-| 116 | 61 | Berserk of Gluttony | En cours | 0/75 | 0,00% |
-| 117 | 622 | Choujin X | En cours | 0/75 | 0,00% |
+| 115 | 622 | Choujin X | En cours | 0/76 | 0,00% |
+| 116 | 655 | Three Sisters in Love with You | En cours | 0/76 | 0,00% |
+| 117 | 61 | Berserk of Gluttony | En cours | 0/75 | 0,00% |
 | 118 | 433 | Sounds of Life | En cours | 0/74 | 0,00% |
 | 119 | 540 | Witches' War | En cours | 0/73 | 0,00% |
 | 120 | 470 | The Apocalypse Death Knight Returns | En cours | 0/70 | 0,00% |
