@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 21:49 UTC**
+- Généré le : **2026-12-15 21:58 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `1a6afa7502d899e8917f97782f679bc256ffd3a9`
-- Taille : `7475104` octets
+- SHA1 git blob : `4092ae93d54b36de3ed3eaf9c1d6a17a78ebbc74`
+- Taille : `7475357` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 34 | 7173 | 22517 | 31,86% |
+| En cours | 262 | 34 | 7173 | 22519 | 31,85% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -568,7 +568,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 133 | 22 | A Warrior Exiled by the Hero and His Lover | En cours | 0/49 | 0,00% |
 | 134 | 530 | Villageois LV999 | En cours | 0/48 | 0,00% |
 | 135 | 239 | Kamisama School | En cours | 0/46 | 0,00% |
-| 136 | 658 | My Crush's Crush | En cours | 0/44 | 0,00% |
+| 136 | 658 | My Crush's Crush | En cours | 0/46 | 0,00% |
 | 137 | 465 | Sword Art Online - Re:Aincrad | En cours | 0/43 | 0,00% |
 | 138 | 81 | Boruto - Two Blue Vortex | En cours | 0/40 | 0,00% |
 | 139 | 308 | Leçons de vie avec Grand Frère Uramichi | En cours | 0/36 | 0,00% |
