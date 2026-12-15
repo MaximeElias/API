@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 21:02 UTC**
+- Généré le : **2026-12-15 21:10 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `2cb3651bfa0e4fd62a8ce05f088c33e63c0d67a2`
-- Taille : `7468474` octets
+- SHA1 git blob : `085a9304dc3c1013498cab13ef8f8467609c1bcb`
+- Taille : `7468877` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 35 | 7173 | 22467 | 31,93% |
+| En cours | 262 | 35 | 7173 | 22470 | 31,92% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -534,8 +534,8 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 99 | 552 | Mushoku Tensei | En cours | 0/106 | 0,00% |
 | 100 | 132 | Dragon Ball Super | En cours | 0/104 | 0,00% |
 | 101 | 86 | Bungô Stray Dogs | En cours | 0/99 | 0,00% |
-| 102 | 479 | Jinx | En cours | 0/98 | 0,00% |
-| 103 | 341 | My Love Story With Yamada-kun at LVL 999 | En cours | 0/96 | 0,00% |
+| 102 | 341 | My Love Story With Yamada-kun at LVL 999 | En cours | 0/99 | 0,00% |
+| 103 | 479 | Jinx | En cours | 0/98 | 0,00% |
 | 104 | 248 | Kindergarten Wars | En cours | 0/95 | 0,00% |
 | 105 | 332 | Monster Eater | En cours | 0/95 | 0,00% |
 | 106 | 635 | Online - The Comic | En cours | 0/95 | 0,00% |

@@ -130064,7 +130064,20 @@
             },
             {
                 "number": 10,
-                "chapters": []
+                "chapters": [
+                    {
+                        "number": 97,
+                        "name": "Chapitre 97"
+                    },
+                    {
+                        "number": 98,
+                        "name": "Chapitre 98"
+                    },
+                    {
+                        "number": 99,
+                        "name": "Chapitre 99"
+                    }
+                ]
             }
         ]
     },
