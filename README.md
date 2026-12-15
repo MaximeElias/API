@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 21:34 UTC**
+- Généré le : **2026-12-15 21:39 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `d6f277b758a1303977bda78c41fd1349f5dc905c`
-- Taille : `7471344` octets
+- SHA1 git blob : `856c2af2d33fd2312e0cf3e65e3fbec7e6d8cce4`
+- Taille : `7472130` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 35 | 7173 | 22489 | 31,90% |
+| En cours | 262 | 35 | 7173 | 22495 | 31,89% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -487,7 +487,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 52 | 438 | UnOrdinary | En cours | 0/378 | 0,00% |
 | 53 | 194 | Hero Killer | En cours | 0/300 | 0,00% |
 | 54 | 209 | I'm the Max-Level Newbie | En cours | 0/287 | 0,00% |
-| 55 | 197 | High School Mercenary | En cours | 0/274 | 0,00% |
+| 55 | 197 | High School Mercenary | En cours | 0/280 | 0,00% |
 | 56 | 93 | Catastrophic Necromancer | En cours | 0/258 | 0,00% |
 | 57 | 483 | The Greatest Estate Developer | En cours | 0/221 | 0,00% |
 | 58 | 531 | Villain to Kill | En cours | 0/214 | 0,00% |
