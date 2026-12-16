@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-15 22:31 UTC**
+- Généré le : **2026-12-16 17:53 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `70622c26388b36f215f5ec3a82e712f11dbeba52`
-- Taille : `7478304` octets
+- SHA1 git blob : `cff6973204df1a73f3c2057f92386ba01dc99466`
+- Taille : `7478433` octets
 - Entrées : **661**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 262 | 33 | 7173 | 22540 | 31,82% |
+| En cours | 262 | 33 | 7173 | 22541 | 31,82% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -567,8 +567,8 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 132 | 476 | The Executioner | En cours | 0/51 | 0,00% |
 | 133 | 22 | A Warrior Exiled by the Hero and His Lover | En cours | 0/49 | 0,00% |
 | 134 | 530 | Villageois LV999 | En cours | 0/48 | 0,00% |
-| 135 | 239 | Kamisama School | En cours | 0/46 | 0,00% |
-| 136 | 658 | My Crush's Crush | En cours | 0/46 | 0,00% |
+| 135 | 658 | My Crush's Crush | En cours | 0/47 | 0,00% |
+| 136 | 239 | Kamisama School | En cours | 0/46 | 0,00% |
 | 137 | 465 | Sword Art Online - Re:Aincrad | En cours | 0/43 | 0,00% |
 | 138 | 358 | Ocean Rush | En cours | 0/42 | 0,00% |
 | 139 | 81 | Boruto - Two Blue Vortex | En cours | 0/40 | 0,00% |
