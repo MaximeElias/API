@@ -10,17 +10,17 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-20 02:05 UTC**
+- Généré le : **2026-12-20 02:06 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `0fb66d21d47db0be9d6a77d17d370936d4f49d5e`
-- Taille : `7575460` octets
+- SHA1 git blob : `263d2c7758cdace10da57edeaf0aa1721517cbc7`
+- Taille : `7576379` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 56 | 10967 | 27994 | 39,18% |
+| Terminé / Abandonné | 399 | 56 | 10967 | 28001 | 39,17% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -276,35 +276,35 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 245 | 350 | NieR:Automata Opération Pearl Harbor | Terminé | 0/18 | 0,00% |
 | 246 | 364 | Oneira | Terminé | 0/18 | 0,00% |
 | 247 | 489 | The Most Heretical Last Boss Queen | Abandonné | 0/18 | 0,00% |
-| 248 | 287 | Le Péché Originel de Takopi | Terminé | 0/16 | 0,00% |
-| 249 | 319 | Magnum Opus | Terminé | 0/16 | 0,00% |
-| 250 | 515 | Tsugumi Project | Terminé | 0/16 | 0,00% |
-| 251 | 113 | DanMachi - Familia Chronicle | Terminé | 0/15 | 0,00% |
-| 252 | 412 | Schwarz Ragnarok | Terminé | 0/15 | 0,00% |
-| 253 | 590 | SAVE ME (Lico) | Terminé | 0/15 | 0,00% |
-| 254 | 425 | Shigahime | Terminé | 0/14 | 0,00% |
-| 255 | 636 | Parasites Amoureux | Terminé | 0/14 | 0,00% |
-| 256 | 642 | Scumbag Loser | Terminé | 0/14 | 0,00% |
-| 257 | 144 | Endroll Back | Terminé | 0/13 | 0,00% |
-| 258 | 150 | Fairy Tail Zero | Terminé | 0/13 | 0,00% |
-| 259 | 311 | Loin de Moi, Près de Toi | Terminé | 0/13 | 0,00% |
-| 260 | 10 | 300 jours avec Toi | Terminé | 0/12 | 0,00% |
-| 261 | 243 | High School D×D | Terminé | 0/12 | 0,00% |
-| 262 | 247 | Killing me/Killing you | Terminé | 0/12 | 0,00% |
-| 263 | 386 | Rascal Does Not Dream of Little Devil Kohai | Terminé | 0/12 | 0,00% |
-| 264 | 547 | You are so cute | Terminé | 0/12 | 0,00% |
-| 265 | 183 | Grimoire of Zero | Terminé | 0/11 | 0,00% |
-| 266 | 352 | No Game No Life | Terminé | 0/11 | 0,00% |
-| 267 | 369 | Pandémonium : Bons baisers du Pandémonium ! | Terminé | 0/11 | 0,00% |
-| 268 | 387 | Rascal Does Not Dream of Logical Witch | Terminé | 0/11 | 0,00% |
-| 269 | 388 | Re:Zero - 1er arc : Une journée à la capitale | Terminé | 0/11 | 0,00% |
-| 270 | 484 | A Crazy Elf and a Serious Orc | Terminé | 0/11 | 0,00% |
-| 271 | 110 | Céleste Harmonie | Terminé | 0/10 | 0,00% |
-| 272 | 222 | Je veux manger ton Pancréas | Terminé | 0/10 | 0,00% |
-| 273 | 267 | L'Attaque des Titans - Lost Girl | Terminé | 0/10 | 0,00% |
-| 274 | 328 | Miurizuma | Terminé | 0/10 | 0,00% |
-| 275 | 359 | Odàn : Brèves du pays d'Ymyl | Terminé | 0/10 | 0,00% |
-| 276 | 377 | Polaris Will Never Be Gone | Terminé | 0/10 | 0,00% |
+| 248 | 377 | Polaris Will Never Be Gone | Terminé | 0/17 | 0,00% |
+| 249 | 287 | Le Péché Originel de Takopi | Terminé | 0/16 | 0,00% |
+| 250 | 319 | Magnum Opus | Terminé | 0/16 | 0,00% |
+| 251 | 515 | Tsugumi Project | Terminé | 0/16 | 0,00% |
+| 252 | 113 | DanMachi - Familia Chronicle | Terminé | 0/15 | 0,00% |
+| 253 | 412 | Schwarz Ragnarok | Terminé | 0/15 | 0,00% |
+| 254 | 590 | SAVE ME (Lico) | Terminé | 0/15 | 0,00% |
+| 255 | 425 | Shigahime | Terminé | 0/14 | 0,00% |
+| 256 | 636 | Parasites Amoureux | Terminé | 0/14 | 0,00% |
+| 257 | 642 | Scumbag Loser | Terminé | 0/14 | 0,00% |
+| 258 | 144 | Endroll Back | Terminé | 0/13 | 0,00% |
+| 259 | 150 | Fairy Tail Zero | Terminé | 0/13 | 0,00% |
+| 260 | 311 | Loin de Moi, Près de Toi | Terminé | 0/13 | 0,00% |
+| 261 | 10 | 300 jours avec Toi | Terminé | 0/12 | 0,00% |
+| 262 | 243 | High School D×D | Terminé | 0/12 | 0,00% |
+| 263 | 247 | Killing me/Killing you | Terminé | 0/12 | 0,00% |
+| 264 | 386 | Rascal Does Not Dream of Little Devil Kohai | Terminé | 0/12 | 0,00% |
+| 265 | 547 | You are so cute | Terminé | 0/12 | 0,00% |
+| 266 | 183 | Grimoire of Zero | Terminé | 0/11 | 0,00% |
+| 267 | 352 | No Game No Life | Terminé | 0/11 | 0,00% |
+| 268 | 369 | Pandémonium : Bons baisers du Pandémonium ! | Terminé | 0/11 | 0,00% |
+| 269 | 387 | Rascal Does Not Dream of Logical Witch | Terminé | 0/11 | 0,00% |
+| 270 | 388 | Re:Zero - 1er arc : Une journée à la capitale | Terminé | 0/11 | 0,00% |
+| 271 | 484 | A Crazy Elf and a Serious Orc | Terminé | 0/11 | 0,00% |
+| 272 | 110 | Céleste Harmonie | Terminé | 0/10 | 0,00% |
+| 273 | 222 | Je veux manger ton Pancréas | Terminé | 0/10 | 0,00% |
+| 274 | 267 | L'Attaque des Titans - Lost Girl | Terminé | 0/10 | 0,00% |
+| 275 | 328 | Miurizuma | Terminé | 0/10 | 0,00% |
+| 276 | 359 | Odàn : Brèves du pays d'Ymyl | Terminé | 0/10 | 0,00% |
 | 277 | 464 | Sword Art Online - Progressive Arc 4 : Golden Rule Canon | Terminé | 0/10 | 0,00% |
 | 278 | 567 | Histoires de cauchemar 2020 | Terminé | 0/10 | 0,00% |
 | 279 | 582 | No More Princes | Terminé | 0/10 | 0,00% |
