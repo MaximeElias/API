@@ -10,17 +10,17 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-20 02:07 UTC**
+- Généré le : **2026-12-20 02:08 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `a678041a73cadc10a958e14a8ef7958b65b6392e`
-- Taille : `7605666` octets
+- SHA1 git blob : `0840c53b98bc1a0c4967dd7f2b624a79fe39b981`
+- Taille : `7607907` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 56 | 10967 | 28224 | 38,86% |
+| Terminé / Abandonné | 399 | 56 | 10967 | 28241 | 38,83% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -238,53 +238,53 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 207 | 313 | Love Mix-Up | Terminé | 0/35 | 0,00% |
 | 208 | 597 | Tu as Déjà vu un Fantôme ? | Terminé | 0/34 | 0,00% |
 | 209 | 264 | L'Anneau de Gygès | Terminé | 0/31 | 0,00% |
-| 210 | 561 | Disconnected from reality | Terminé | 0/31 | 0,00% |
-| 211 | 632 | Ma petite sœur est un chaton | Terminé | 0/30 | 0,00% |
-| 212 | 198 | Highschool of the Dead | Abandonné | 0/29 | 0,00% |
-| 213 | 529 | Valkyrie Apocalypse - La Légende de Lü Bu | Terminé | 0/29 | 0,00% |
-| 214 | 584 | Pourquoi m'a-t-il Tuée ? | Terminé | 0/29 | 0,00% |
-| 215 | 120 | Gosick | Terminé | 0/28 | 0,00% |
-| 216 | 203 | How to Make Delicious Coffee | Terminé | 0/28 | 0,00% |
-| 217 | 502 | The Testament of Sister New Devil - Storm! | Terminé | 0/28 | 0,00% |
-| 218 | 631 | Manhole | Terminé | 0/28 | 0,00% |
-| 219 | 295 | Les Cartographes | Terminé | 0/26 | 0,00% |
-| 220 | 651 | Jujutsu Kaisen Modulo | Terminé | 0/25 | 0,00% |
-| 221 | 549 | Zombie From Now On !! | Terminé | 0/24 | 0,00% |
-| 222 | 634 | Noise | Terminé | 0/23 | 0,00% |
-| 223 | 87 | Bungô Stray Dogs - BEAST | Terminé | 0/22 | 0,00% |
-| 224 | 366 | Orange | Terminé | 0/22 | 0,00% |
-| 225 | 637 | Prophecy | Terminé | 0/22 | 0,00% |
-| 226 | 148 | Fairy Girls | Terminé | 0/21 | 0,00% |
-| 227 | 331 | Mon destin... entre les mains des femmes | Terminé | 0/21 | 0,00% |
-| 228 | 385 | Rascal Does Not Dream of Bunny Girl Senpai | Terminé | 0/21 | 0,00% |
-| 229 | 595 | Tes Yeux sont aussi Jolis que le Ciel | Terminé | 0/21 | 0,00% |
-| 230 | 638 | Prophecy - The Copycat | Terminé | 0/21 | 0,00% |
-| 231 | 36 | Another | Terminé | 0/20 | 0,00% |
-| 232 | 64 | Black Bullet | Terminé | 0/20 | 0,00% |
-| 233 | 99 | Circée | Terminé | 0/20 | 0,00% |
-| 234 | 128 | Doubt | Terminé | 0/20 | 0,00% |
-| 235 | 288 | Le Quotidien d'une Épée Maudite | Terminé | 0/20 | 0,00% |
-| 236 | 343 | My Magical Girlfriend | Terminé | 0/20 | 0,00% |
-| 237 | 382 | Q [kou] | Terminé | 0/20 | 0,00% |
-| 238 | 389 | Re:Zero - 2e arc : Une semaine au manoir | Terminé | 0/20 | 0,00% |
-| 239 | 493 | The Reincarnated Swordmaster | Terminé | 0/20 | 0,00% |
-| 240 | 55 | B-Side | Terminé | 0/19 | 0,00% |
-| 241 | 68 | Black Torch | Terminé | 0/19 | 0,00% |
-| 242 | 186 | Gyo | Terminé | 0/19 | 0,00% |
-| 243 | 45 | Assassin's Creed - Blade of Shao Jun | Terminé | 0/18 | 0,00% |
-| 244 | 142 | Eirth, apprenti du Roi Démon ! | Terminé | 0/18 | 0,00% |
-| 245 | 326 | Mist Gear Blast | Terminé | 0/18 | 0,00% |
-| 246 | 350 | NieR:Automata Opération Pearl Harbor | Terminé | 0/18 | 0,00% |
-| 247 | 364 | Oneira | Terminé | 0/18 | 0,00% |
-| 248 | 489 | The Most Heretical Last Boss Queen | Abandonné | 0/18 | 0,00% |
-| 249 | 377 | Polaris Will Never Be Gone | Terminé | 0/17 | 0,00% |
-| 250 | 287 | Le Péché Originel de Takopi | Terminé | 0/16 | 0,00% |
-| 251 | 319 | Magnum Opus | Terminé | 0/16 | 0,00% |
-| 252 | 515 | Tsugumi Project | Terminé | 0/16 | 0,00% |
-| 253 | 113 | DanMachi - Familia Chronicle | Terminé | 0/15 | 0,00% |
-| 254 | 412 | Schwarz Ragnarok | Terminé | 0/15 | 0,00% |
-| 255 | 590 | SAVE ME (Lico) | Terminé | 0/15 | 0,00% |
-| 256 | 425 | Shigahime | Terminé | 0/14 | 0,00% |
+| 210 | 425 | Shigahime | Terminé | 0/31 | 0,00% |
+| 211 | 561 | Disconnected from reality | Terminé | 0/31 | 0,00% |
+| 212 | 632 | Ma petite sœur est un chaton | Terminé | 0/30 | 0,00% |
+| 213 | 198 | Highschool of the Dead | Abandonné | 0/29 | 0,00% |
+| 214 | 529 | Valkyrie Apocalypse - La Légende de Lü Bu | Terminé | 0/29 | 0,00% |
+| 215 | 584 | Pourquoi m'a-t-il Tuée ? | Terminé | 0/29 | 0,00% |
+| 216 | 120 | Gosick | Terminé | 0/28 | 0,00% |
+| 217 | 203 | How to Make Delicious Coffee | Terminé | 0/28 | 0,00% |
+| 218 | 502 | The Testament of Sister New Devil - Storm! | Terminé | 0/28 | 0,00% |
+| 219 | 631 | Manhole | Terminé | 0/28 | 0,00% |
+| 220 | 295 | Les Cartographes | Terminé | 0/26 | 0,00% |
+| 221 | 651 | Jujutsu Kaisen Modulo | Terminé | 0/25 | 0,00% |
+| 222 | 549 | Zombie From Now On !! | Terminé | 0/24 | 0,00% |
+| 223 | 634 | Noise | Terminé | 0/23 | 0,00% |
+| 224 | 87 | Bungô Stray Dogs - BEAST | Terminé | 0/22 | 0,00% |
+| 225 | 366 | Orange | Terminé | 0/22 | 0,00% |
+| 226 | 637 | Prophecy | Terminé | 0/22 | 0,00% |
+| 227 | 148 | Fairy Girls | Terminé | 0/21 | 0,00% |
+| 228 | 331 | Mon destin... entre les mains des femmes | Terminé | 0/21 | 0,00% |
+| 229 | 385 | Rascal Does Not Dream of Bunny Girl Senpai | Terminé | 0/21 | 0,00% |
+| 230 | 595 | Tes Yeux sont aussi Jolis que le Ciel | Terminé | 0/21 | 0,00% |
+| 231 | 638 | Prophecy - The Copycat | Terminé | 0/21 | 0,00% |
+| 232 | 36 | Another | Terminé | 0/20 | 0,00% |
+| 233 | 64 | Black Bullet | Terminé | 0/20 | 0,00% |
+| 234 | 99 | Circée | Terminé | 0/20 | 0,00% |
+| 235 | 128 | Doubt | Terminé | 0/20 | 0,00% |
+| 236 | 288 | Le Quotidien d'une Épée Maudite | Terminé | 0/20 | 0,00% |
+| 237 | 343 | My Magical Girlfriend | Terminé | 0/20 | 0,00% |
+| 238 | 382 | Q [kou] | Terminé | 0/20 | 0,00% |
+| 239 | 389 | Re:Zero - 2e arc : Une semaine au manoir | Terminé | 0/20 | 0,00% |
+| 240 | 493 | The Reincarnated Swordmaster | Terminé | 0/20 | 0,00% |
+| 241 | 55 | B-Side | Terminé | 0/19 | 0,00% |
+| 242 | 68 | Black Torch | Terminé | 0/19 | 0,00% |
+| 243 | 186 | Gyo | Terminé | 0/19 | 0,00% |
+| 244 | 45 | Assassin's Creed - Blade of Shao Jun | Terminé | 0/18 | 0,00% |
+| 245 | 142 | Eirth, apprenti du Roi Démon ! | Terminé | 0/18 | 0,00% |
+| 246 | 326 | Mist Gear Blast | Terminé | 0/18 | 0,00% |
+| 247 | 350 | NieR:Automata Opération Pearl Harbor | Terminé | 0/18 | 0,00% |
+| 248 | 364 | Oneira | Terminé | 0/18 | 0,00% |
+| 249 | 489 | The Most Heretical Last Boss Queen | Abandonné | 0/18 | 0,00% |
+| 250 | 377 | Polaris Will Never Be Gone | Terminé | 0/17 | 0,00% |
+| 251 | 287 | Le Péché Originel de Takopi | Terminé | 0/16 | 0,00% |
+| 252 | 319 | Magnum Opus | Terminé | 0/16 | 0,00% |
+| 253 | 515 | Tsugumi Project | Terminé | 0/16 | 0,00% |
+| 254 | 113 | DanMachi - Familia Chronicle | Terminé | 0/15 | 0,00% |
+| 255 | 412 | Schwarz Ragnarok | Terminé | 0/15 | 0,00% |
+| 256 | 590 | SAVE ME (Lico) | Terminé | 0/15 | 0,00% |
 | 257 | 636 | Parasites Amoureux | Terminé | 0/14 | 0,00% |
 | 258 | 642 | Scumbag Loser | Terminé | 0/14 | 0,00% |
 | 259 | 144 | Endroll Back | Terminé | 0/13 | 0,00% |
