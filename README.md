@@ -12,15 +12,15 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 - Généré le : **2026-12-20 02:05 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `fdc4d69806075777b29fe90a1d1a9cb13f0459b2`
-- Taille : `7514763` octets
+- SHA1 git blob : `ad15183e8609803775cd0b76675cdffd2e7fad02`
+- Taille : `7569381` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 57 | 10967 | 27533 | 39,83% |
+| Terminé / Abandonné | 399 | 56 | 10967 | 27947 | 39,24% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -37,59 +37,59 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 6 | 65 | Black Clover | Terminé | 392/392 | 100,00% |
 | 7 | 417 | Seven Deadly Sins | Terminé | 346/346 | 100,00% |
 | 8 | 158 | Food Wars ! | Terminé | 315/315 | 100,00% |
-| 9 | 217 | Initial D | Terminé | 305/305 | 100,00% |
-| 10 | 154 | Fire Force | Terminé | 302/302 | 100,00% |
-| 11 | 421 | Shaman King | Terminé | 285/285 | 100,00% |
-| 12 | 512 | Tokyo Revengers | Terminé | 278/278 | 100,00% |
-| 13 | 314 | Love × Dilemma | Terminé | 276/276 | 100,00% |
-| 14 | 263 | Kuroko's Basket | Terminé | 275/275 | 100,00% |
-| 15 | 226 | Jujutsu Kaisen | Terminé | 271/271 | 100,00% |
-| 16 | 522 | Undead Unluck | Terminé | 239/239 | 100,00% |
-| 17 | 96 | Chainsaw Man | Terminé | 232/232 | 100,00% |
-| 18 | 129 | Dr. STONE | Terminé | 232/232 | 100,00% |
-| 19 | 532 | Vinland Saga | Terminé | 220/220 | 100,00% |
-| 20 | 325 | Mission: Yozakura Family | Terminé | 213/213 | 100,00% |
-| 21 | 127 | Demon Slayer | Terminé | 205/205 | 100,00% |
-| 22 | 8 | 2.5 Dimensional Seduction | Terminé | 201/201 | 100,00% |
-| 23 | 37 | Ao Ashi | Terminé | 199/199 | 100,00% |
-| 24 | 491 | The Promised Neverland | Terminé | 181/181 | 100,00% |
-| 25 | 49 | Assassination Classroom | Terminé | 180/180 | 100,00% |
-| 26 | 511 | Tokyo Ghoul:re | Terminé | 179/179 | 100,00% |
-| 27 | 17 | A Certain Scientific Railgun | Terminé | 170/170 | 100,00% |
-| 28 | 260 | Dorohedoro | Terminé | 167/167 | 100,00% |
-| 29 | 188 | Jagaaan | Terminé | 163/163 | 100,00% |
-| 30 | 321 | Mashle | Terminé | 162/162 | 100,00% |
-| 31 | 42 | Arrête de me chauffer, Nagatoro | Terminé | 154/154 | 100,00% |
-| 32 | 510 | Tokyo Ghoul | Terminé | 143/143 | 100,00% |
-| 33 | 436 | Friends Games | Terminé | 127/127 | 100,00% |
-| 34 | 482 | My Hero Academia - Vigilante | Terminé | 126/126 | 100,00% |
-| 35 | 422 | The Quintessential Quintuplets | Terminé | 122/122 | 100,00% |
-| 36 | 11 | 365 Days to the Wedding | Terminé | 110/110 | 100,00% |
-| 37 | 124 | Death Note | Terminé | 108/108 | 100,00% |
-| 38 | 251 | Komi cherche ses mots | Terminé | 99/99 | 100,00% |
-| 39 | 485 | The Legendary Hero is Dead! | Terminé | 74/74 | 100,00% |
-| 40 | 12 | 5 minutes forward | Terminé | 66/66 | 100,00% |
-| 41 | 21 | A Silent Voice | Terminé | 61/61 | 100,00% |
-| 42 | 52 | Ayakashi Triangle | Terminé | 61/61 | 100,00% |
-| 43 | 2 | +Anima | Terminé | 56/56 | 100,00% |
-| 44 | 453 | Sweetness & Lightning | Terminé | 56/56 | 100,00% |
-| 45 | 6 | 100 jours avant ta mort | Terminé | 44/44 | 100,00% |
-| 46 | 469 | The Alexis Empire Chronicle | Terminé | 34/34 | 100,00% |
-| 47 | 537 | Wild Strawberry | Terminé | 34/34 | 100,00% |
-| 48 | 657 | PEEP | Terminé | 30/30 | 100,00% |
-| 49 | 32 | All You Need is Kill | Terminé | 17/17 | 100,00% |
-| 50 | 473 | The Dark Saint | Terminé | 17/17 | 100,00% |
-| 51 | 15 | 86 -Eighty six- | Abandonné | 16/16 | 100,00% |
-| 52 | 375 | Poison City | Terminé | 16/16 | 100,00% |
-| 53 | 466 | Sword Art Online : Alicization Lycoris | Terminé | 16/16 | 100,00% |
-| 54 | 39 | Arcanum | Terminé | 11/11 | 100,00% |
-| 55 | 435 | Betrayal Games | Terminé | 7/7 | 100,00% |
-| 56 | 7 | 17-21 | Terminé | 4/4 | 100,00% |
-| 57 | 9 | 22-26 | Terminé | 4/4 | 100,00% |
-| 58 | 616 | 6000 | Terminé | 21/22 | 95,45% |
-| 59 | 520 | UQ Holder! | Terminé | 171/192 | 89,06% |
-| 60 | 83 | Boy's Abyss | Terminé | 140/183 | 76,50% |
-| 61 | 38 | Apparently, Disillusioned Adventurers Will Save the World | Terminé | 30/40 | 75,00% |
+| 9 | 154 | Fire Force | Terminé | 302/302 | 100,00% |
+| 10 | 421 | Shaman King | Terminé | 285/285 | 100,00% |
+| 11 | 512 | Tokyo Revengers | Terminé | 278/278 | 100,00% |
+| 12 | 314 | Love × Dilemma | Terminé | 276/276 | 100,00% |
+| 13 | 263 | Kuroko's Basket | Terminé | 275/275 | 100,00% |
+| 14 | 226 | Jujutsu Kaisen | Terminé | 271/271 | 100,00% |
+| 15 | 522 | Undead Unluck | Terminé | 239/239 | 100,00% |
+| 16 | 96 | Chainsaw Man | Terminé | 232/232 | 100,00% |
+| 17 | 129 | Dr. STONE | Terminé | 232/232 | 100,00% |
+| 18 | 532 | Vinland Saga | Terminé | 220/220 | 100,00% |
+| 19 | 325 | Mission: Yozakura Family | Terminé | 213/213 | 100,00% |
+| 20 | 127 | Demon Slayer | Terminé | 205/205 | 100,00% |
+| 21 | 8 | 2.5 Dimensional Seduction | Terminé | 201/201 | 100,00% |
+| 22 | 37 | Ao Ashi | Terminé | 199/199 | 100,00% |
+| 23 | 491 | The Promised Neverland | Terminé | 181/181 | 100,00% |
+| 24 | 49 | Assassination Classroom | Terminé | 180/180 | 100,00% |
+| 25 | 511 | Tokyo Ghoul:re | Terminé | 179/179 | 100,00% |
+| 26 | 17 | A Certain Scientific Railgun | Terminé | 170/170 | 100,00% |
+| 27 | 260 | Dorohedoro | Terminé | 167/167 | 100,00% |
+| 28 | 188 | Jagaaan | Terminé | 163/163 | 100,00% |
+| 29 | 321 | Mashle | Terminé | 162/162 | 100,00% |
+| 30 | 42 | Arrête de me chauffer, Nagatoro | Terminé | 154/154 | 100,00% |
+| 31 | 510 | Tokyo Ghoul | Terminé | 143/143 | 100,00% |
+| 32 | 436 | Friends Games | Terminé | 127/127 | 100,00% |
+| 33 | 482 | My Hero Academia - Vigilante | Terminé | 126/126 | 100,00% |
+| 34 | 422 | The Quintessential Quintuplets | Terminé | 122/122 | 100,00% |
+| 35 | 11 | 365 Days to the Wedding | Terminé | 110/110 | 100,00% |
+| 36 | 124 | Death Note | Terminé | 108/108 | 100,00% |
+| 37 | 251 | Komi cherche ses mots | Terminé | 99/99 | 100,00% |
+| 38 | 485 | The Legendary Hero is Dead! | Terminé | 74/74 | 100,00% |
+| 39 | 12 | 5 minutes forward | Terminé | 66/66 | 100,00% |
+| 40 | 21 | A Silent Voice | Terminé | 61/61 | 100,00% |
+| 41 | 52 | Ayakashi Triangle | Terminé | 61/61 | 100,00% |
+| 42 | 2 | +Anima | Terminé | 56/56 | 100,00% |
+| 43 | 453 | Sweetness & Lightning | Terminé | 56/56 | 100,00% |
+| 44 | 6 | 100 jours avant ta mort | Terminé | 44/44 | 100,00% |
+| 45 | 469 | The Alexis Empire Chronicle | Terminé | 34/34 | 100,00% |
+| 46 | 537 | Wild Strawberry | Terminé | 34/34 | 100,00% |
+| 47 | 657 | PEEP | Terminé | 30/30 | 100,00% |
+| 48 | 32 | All You Need is Kill | Terminé | 17/17 | 100,00% |
+| 49 | 473 | The Dark Saint | Terminé | 17/17 | 100,00% |
+| 50 | 15 | 86 -Eighty six- | Abandonné | 16/16 | 100,00% |
+| 51 | 375 | Poison City | Terminé | 16/16 | 100,00% |
+| 52 | 466 | Sword Art Online : Alicization Lycoris | Terminé | 16/16 | 100,00% |
+| 53 | 39 | Arcanum | Terminé | 11/11 | 100,00% |
+| 54 | 435 | Betrayal Games | Terminé | 7/7 | 100,00% |
+| 55 | 7 | 17-21 | Terminé | 4/4 | 100,00% |
+| 56 | 9 | 22-26 | Terminé | 4/4 | 100,00% |
+| 57 | 616 | 6000 | Terminé | 21/22 | 95,45% |
+| 58 | 520 | UQ Holder! | Terminé | 171/192 | 89,06% |
+| 59 | 83 | Boy's Abyss | Terminé | 140/183 | 76,50% |
+| 60 | 38 | Apparently, Disillusioned Adventurers Will Save the World | Terminé | 30/40 | 75,00% |
+| 61 | 217 | Initial D | Terminé | 305/719 | 42,42% |
 | 62 | 429 | Solo Leveling | Terminé | 54/200 | 27,00% |
 | 63 | 5 | 008 : Apprenti Espion | Terminé | 55/297 | 18,52% |
 | 64 | 138 | Dungeon Reset | Terminé | 2/266 | 0,75% |
