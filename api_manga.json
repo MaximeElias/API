@@ -141241,7 +141241,36 @@
             },
             {
                 "number": 3,
-                "chapters": []
+                "chapters": [
+                    {
+                        "number": 11,
+                        "name": "Chapitre 11"
+                    },
+                    {
+                        "number": 12,
+                        "name": "Chapitre 12"
+                    },
+                    {
+                        "number": 13,
+                        "name": "Chapitre 13"
+                    },
+                    {
+                        "number": 14,
+                        "name": "Chapitre 14"
+                    },
+                    {
+                        "number": 15,
+                        "name": "Chapitre 15"
+                    },
+                    {
+                        "number": 16,
+                        "name": "Chapitre 16"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Chapitre 17"
+                    }
+                ]
             }
         ]
     },
