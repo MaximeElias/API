@@ -76705,7 +76705,16 @@
             },
             {
                 "number": 3,
-                "chapters": []
+                "chapters": [
+                    {
+                        "number": 10,
+                        "name": "Chapitre 10"
+                    },
+                    {
+                        "number": 11,
+                        "name": "Chapitre 11"
+                    }
+                ]
             },
             {
                 "number": 4,
