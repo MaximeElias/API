@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-20 01:44 UTC**
+- Généré le : **2026-12-20 01:50 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `7b72bbf5105b0127a795fa7c1e0df03a001f387b`
-- Taille : `7505200` octets
+- SHA1 git blob : `f6bb29db28e23a160c7cc7f22dfa7715dc9777a7`
+- Taille : `7500814` octets
 - Entrées : **662**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 263 | 32 | 7173 | 22736 | 31,55% |
+| En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -569,48 +569,48 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 134 | 530 | Villageois LV999 | En cours | 0/48 | 0,00% |
 | 135 | 658 | My Crush's Crush | En cours | 0/47 | 0,00% |
 | 136 | 239 | Kamisama School | En cours | 0/46 | 0,00% |
-| 137 | 35 | Ane Naru Mono | En cours | 0/45 | 0,00% |
-| 138 | 465 | Sword Art Online - Re:Aincrad | En cours | 0/43 | 0,00% |
-| 139 | 358 | Ocean Rush | En cours | 0/42 | 0,00% |
-| 140 | 81 | Boruto - Two Blue Vortex | En cours | 0/40 | 0,00% |
-| 141 | 78 | Bofuri : Je suis pas venue ici pour souffrir alors j'ai tout mis en défense | En cours | 0/38 | 0,00% |
-| 142 | 308 | Leçons de vie avec Grand Frère Uramichi | En cours | 0/36 | 0,00% |
-| 143 | 67 | Black Shadow | En cours | 0/35 | 0,00% |
-| 144 | 219 | Interspecies Reviewers | En cours | 0/35 | 0,00% |
-| 145 | 543 | World End Harem - Fantasy | En cours | 0/34 | 0,00% |
-| 146 | 286 | Le Palais des Assassins | En cours | 0/33 | 0,00% |
-| 147 | 143 | Elden Ring - Le Chemin vers l'Arbre-Monde | En cours | 0/31 | 0,00% |
-| 148 | 501 | The Summer Hikaru Died | En cours | 0/31 | 0,00% |
-| 149 | 95 | Centuria | En cours | 0/30 | 0,00% |
-| 150 | 394 | Reincarnated as a Sword | En cours | 0/27 | 0,00% |
-| 151 | 402 | Roll Over and Die | En cours | 0/27 | 0,00% |
-| 152 | 618 | Battle Game in 5 Seconds | En cours | 0/27 | 0,00% |
-| 153 | 84 | Bravest Journey | En cours | 0/26 | 0,00% |
-| 154 | 460 | Sword Art Online - Arc 7 - Unital Ring | En cours | 0/26 | 0,00% |
-| 155 | 660 | Did You Think You Could Live Normally Even in a World With a 1:5 Male-to-Female Ratio?: When Deeply Intense Feelings of the Girls are Toyed With by an Oblivious Boy | En cours | 0/26 | 0,00% |
-| 156 | 309 | Lili-Men | En cours | 0/25 | 0,00% |
-| 157 | 392 | Reborn to Master the Blade | En cours | 0/25 | 0,00% |
-| 158 | 426 | Skeleton Knight in Another World | En cours | 0/25 | 0,00% |
-| 159 | 504 | The Unwanted Undead Adventurer | En cours | 0/25 | 0,00% |
-| 160 | 408 | SIDH | En cours | 0/24 | 0,00% |
-| 161 | 509 | Tokyo Aliens | En cours | 0/23 | 0,00% |
-| 162 | 221 | Je suis un Assassin (et je surpasse le héros) | En cours | 0/22 | 0,00% |
-| 163 | 608 | La Fiancée du Maître des Portails | En cours | 0/19 | 0,00% |
-| 164 | 654 | Mitame to Urahara | En cours | 0/18 | 0,00% |
-| 165 | 481 | The Godslaying Demon King | En cours | 0/17 | 0,00% |
-| 166 | 181 | Great Kaiju Gaea-Tima | En cours | 0/16 | 0,00% |
-| 167 | 663 | I Reincarnated as the Childhood Friend of the Final Boss Villainess Who Falls into Darkness. If I Die, It's a Guaranteed Bad End, so I Became the Strongest, but Hasn't She Already Fallen into Darkness (and Turned Yandere)? | En cours | 0/16 | 0,00% |
-| 168 | 289 | Le Royaume d'Orcsen | En cours | 0/15 | 0,00% |
-| 169 | 292 | Les 7 chevaliers du royaume des marronniers | En cours | 0/15 | 0,00% |
-| 170 | 299 | Les Nations du Soleil Sanglant | En cours | 0/15 | 0,00% |
-| 171 | 434 | Space Punch | En cours | 0/15 | 0,00% |
-| 172 | 43 | Ashes | En cours | 0/13 | 0,00% |
-| 173 | 400 | Ripper | En cours | 0/13 | 0,00% |
-| 174 | 662 | No Taste for Gyaru and Vegetables | En cours | 0/13 | 0,00% |
-| 175 | 373 | Phantom Busters | En cours | 0/12 | 0,00% |
-| 176 | 401 | Roasted | En cours | 0/12 | 0,00% |
-| 177 | 424 | Shelter of Love | En cours | 0/12 | 0,00% |
-| 178 | 611 | Le Yakuza des bains publics (et moi) | En cours | 0/12 | 0,00% |
+| 137 | 465 | Sword Art Online - Re:Aincrad | En cours | 0/43 | 0,00% |
+| 138 | 358 | Ocean Rush | En cours | 0/42 | 0,00% |
+| 139 | 81 | Boruto - Two Blue Vortex | En cours | 0/40 | 0,00% |
+| 140 | 78 | Bofuri : Je suis pas venue ici pour souffrir alors j'ai tout mis en défense | En cours | 0/38 | 0,00% |
+| 141 | 308 | Leçons de vie avec Grand Frère Uramichi | En cours | 0/36 | 0,00% |
+| 142 | 67 | Black Shadow | En cours | 0/35 | 0,00% |
+| 143 | 219 | Interspecies Reviewers | En cours | 0/35 | 0,00% |
+| 144 | 543 | World End Harem - Fantasy | En cours | 0/34 | 0,00% |
+| 145 | 286 | Le Palais des Assassins | En cours | 0/33 | 0,00% |
+| 146 | 143 | Elden Ring - Le Chemin vers l'Arbre-Monde | En cours | 0/31 | 0,00% |
+| 147 | 501 | The Summer Hikaru Died | En cours | 0/31 | 0,00% |
+| 148 | 95 | Centuria | En cours | 0/30 | 0,00% |
+| 149 | 394 | Reincarnated as a Sword | En cours | 0/27 | 0,00% |
+| 150 | 402 | Roll Over and Die | En cours | 0/27 | 0,00% |
+| 151 | 618 | Battle Game in 5 Seconds | En cours | 0/27 | 0,00% |
+| 152 | 84 | Bravest Journey | En cours | 0/26 | 0,00% |
+| 153 | 460 | Sword Art Online - Arc 7 - Unital Ring | En cours | 0/26 | 0,00% |
+| 154 | 660 | Did You Think You Could Live Normally Even in a World With a 1:5 Male-to-Female Ratio?: When Deeply Intense Feelings of the Girls are Toyed With by an Oblivious Boy | En cours | 0/26 | 0,00% |
+| 155 | 309 | Lili-Men | En cours | 0/25 | 0,00% |
+| 156 | 392 | Reborn to Master the Blade | En cours | 0/25 | 0,00% |
+| 157 | 426 | Skeleton Knight in Another World | En cours | 0/25 | 0,00% |
+| 158 | 504 | The Unwanted Undead Adventurer | En cours | 0/25 | 0,00% |
+| 159 | 408 | SIDH | En cours | 0/24 | 0,00% |
+| 160 | 509 | Tokyo Aliens | En cours | 0/23 | 0,00% |
+| 161 | 221 | Je suis un Assassin (et je surpasse le héros) | En cours | 0/22 | 0,00% |
+| 162 | 608 | La Fiancée du Maître des Portails | En cours | 0/19 | 0,00% |
+| 163 | 654 | Mitame to Urahara | En cours | 0/18 | 0,00% |
+| 164 | 481 | The Godslaying Demon King | En cours | 0/17 | 0,00% |
+| 165 | 181 | Great Kaiju Gaea-Tima | En cours | 0/16 | 0,00% |
+| 166 | 663 | I Reincarnated as the Childhood Friend of the Final Boss Villainess Who Falls into Darkness. If I Die, It's a Guaranteed Bad End, so I Became the Strongest, but Hasn't She Already Fallen into Darkness (and Turned Yandere)? | En cours | 0/16 | 0,00% |
+| 167 | 289 | Le Royaume d'Orcsen | En cours | 0/15 | 0,00% |
+| 168 | 292 | Les 7 chevaliers du royaume des marronniers | En cours | 0/15 | 0,00% |
+| 169 | 299 | Les Nations du Soleil Sanglant | En cours | 0/15 | 0,00% |
+| 170 | 434 | Space Punch | En cours | 0/15 | 0,00% |
+| 171 | 43 | Ashes | En cours | 0/13 | 0,00% |
+| 172 | 400 | Ripper | En cours | 0/13 | 0,00% |
+| 173 | 662 | No Taste for Gyaru and Vegetables | En cours | 0/13 | 0,00% |
+| 174 | 373 | Phantom Busters | En cours | 0/12 | 0,00% |
+| 175 | 401 | Roasted | En cours | 0/12 | 0,00% |
+| 176 | 424 | Shelter of Love | En cours | 0/12 | 0,00% |
+| 177 | 611 | Le Yakuza des bains publics (et moi) | En cours | 0/12 | 0,00% |
+| 178 | 35 | Ane Naru Mono | En cours | 0/11 | 0,00% |
 | 179 | 160 | Forlorn Hope | En cours | 0/11 | 0,00% |
 | 180 | 274 | La Gardienne des concubines | En cours | 0/11 | 0,00% |
 | 181 | 404 | Run to Heaven | En cours | 0/11 | 0,00% |
