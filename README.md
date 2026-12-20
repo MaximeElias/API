@@ -10,17 +10,17 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-20 01:50 UTC**
+- Généré le : **2026-12-20 02:03 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `f6bb29db28e23a160c7cc7f22dfa7715dc9777a7`
-- Taille : `7500814` octets
+- SHA1 git blob : `0feba6f9106650fb0a7e4ca81b20eb319c6e7b17`
+- Taille : `7500941` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
+| Terminé / Abandonné | 399 | 58 | 10967 | 27429 | 39,98% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -346,15 +346,15 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 315 | 205 | Héroïques Short Stories | Terminé | 0/3 | 0,00% |
 | 316 | 305 | The Isolated Zone | Terminé | 0/3 | 0,00% |
 | 317 | 627 | Hell's Kitchen | Terminé | 0/3 | 0,00% |
-| 318 | 13 | 5 minutes avant le dernier train | Terminé | 0/1 | 0,00% |
-| 319 | 27 | Adieu Eri | Terminé | 0/1 | 0,00% |
-| 320 | 30 | Akira | Terminé | 0/1 | 0,00% |
-| 321 | 31 | Alice au pays des ordures | Terminé | 0/1 | 0,00% |
-| 322 | 53 | Azalea et les Anneaux de Dyson | Terminé | 0/1 | 0,00% |
-| 323 | 54 | Azhel Project | Abandonné | 0/1 | 0,00% |
-| 324 | 59 | Be Eternal | Abandonné | 0/1 | 0,00% |
-| 325 | 66 | Black Pearl | Abandonné | 0/1 | 0,00% |
-| 326 | 74 | Céline, une vie parisienne | Terminé | 0/1 | 0,00% |
+| 318 | 74 | Céline, une vie parisienne | Terminé | 0/2 | 0,00% |
+| 319 | 13 | 5 minutes avant le dernier train | Terminé | 0/1 | 0,00% |
+| 320 | 27 | Adieu Eri | Terminé | 0/1 | 0,00% |
+| 321 | 30 | Akira | Terminé | 0/1 | 0,00% |
+| 322 | 31 | Alice au pays des ordures | Terminé | 0/1 | 0,00% |
+| 323 | 53 | Azalea et les Anneaux de Dyson | Terminé | 0/1 | 0,00% |
+| 324 | 54 | Azhel Project | Abandonné | 0/1 | 0,00% |
+| 325 | 59 | Be Eternal | Abandonné | 0/1 | 0,00% |
+| 326 | 66 | Black Pearl | Abandonné | 0/1 | 0,00% |
 | 327 | 88 | Bungô Stray Dogs - Dazai, Chûya, 15 ans | Terminé | 0/1 | 0,00% |
 | 328 | 94 | Cautious Hero | Terminé | 0/1 | 0,00% |
 | 329 | 99 | Circée | Terminé | 0/1 | 0,00% |
