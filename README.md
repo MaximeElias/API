@@ -10,17 +10,17 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-20 02:06 UTC**
+- Généré le : **2026-12-20 02:07 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `ef9a2522c637079393adf1748f615f253b5d0e6d`
-- Taille : `7584358` octets
+- SHA1 git blob : `3f2c98933f71392377733716d5bfa89d200d4c91`
+- Taille : `7595653` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 56 | 10967 | 28062 | 39,08% |
+| Terminé / Abandonné | 399 | 56 | 10967 | 28147 | 38,96% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -96,35 +96,35 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 65 | 477 | The Gamer | Terminé | 0/511 | 0,00% |
 | 66 | 571 | I Woke Up as the Ugly Duckling | Terminé | 0/283 | 0,00% |
 | 67 | 514 | True Beauty | Terminé | 0/261 | 0,00% |
-| 68 | 270 | L'expert de la Tour Tutoriel | Terminé | 0/223 | 0,00% |
-| 69 | 474 | The Druid of Seoul station | Terminé | 0/207 | 0,00% |
-| 70 | 215 | Infection | Terminé | 0/204 | 0,00% |
-| 71 | 58 | Bakemonogatari | Terminé | 0/193 | 0,00% |
-| 72 | 91 | Cage of Eden | Terminé | 0/185 | 0,00% |
-| 73 | 140 | Edens Zero | Terminé | 0/185 | 0,00% |
-| 74 | 310 | Limit Breaker | Terminé | 0/185 | 0,00% |
-| 75 | 136 | Dreaming Freedom | Terminé | 0/184 | 0,00% |
-| 76 | 486 | Reincarnation of the Unrivaled Spear Knight | Terminé | 0/181 | 0,00% |
-| 77 | 51 | Auto Hunting With My Clones | Terminé | 0/176 | 0,00% |
-| 78 | 255 | JoJo's Bizarre Adventure - Part 4 - Diamond is Unbreakable | Terminé | 0/174 | 0,00% |
-| 79 | 448 | Sun-Ken Rock | Terminé | 0/172 | 0,00% |
-| 80 | 550 | Übel Blatt | Terminé | 0/168 | 0,00% |
-| 81 | 174 | Oshi no Ko | Terminé | 0/166 | 0,00% |
-| 82 | 233 | Vengeance des Ex | Terminé | 0/165 | 0,00% |
-| 83 | 577 | Mon Chevalier Dragon | Terminé | 0/163 | 0,00% |
-| 84 | 257 | JoJo's Bizarre Adventure - Part 6 - Stone Ocean | Terminé | 0/158 | 0,00% |
-| 85 | 558 | Comment j'ai survécu au manoir Wynknight | Terminé | 0/158 | 0,00% |
-| 86 | 102 | Claymore | Terminé | 0/155 | 0,00% |
-| 87 | 225 | JoJo's Bizarre Adventure - Part 3 - Stardust Crusaders | Terminé | 0/152 | 0,00% |
-| 88 | 46 | Assassin's Creed - Forgotten Temple | Terminé | 0/151 | 0,00% |
-| 89 | 449 | Superhuman Battlefield | Terminé | 0/151 | 0,00% |
-| 90 | 585 | Questions d'Âge | Terminé | 0/151 | 0,00% |
-| 91 | 268 | L'Enfant des Ténèbres | Terminé | 0/150 | 0,00% |
-| 92 | 79 | Bonne nuit Punpun | Terminé | 0/147 | 0,00% |
-| 93 | 163 | From Pawn to King | Terminé | 0/146 | 0,00% |
-| 94 | 648 | Le Roi des Sorciers | Terminé | 0/143 | 0,00% |
-| 95 | 451 | Sweet Home | Terminé | 0/141 | 0,00% |
-| 96 | 407 | SHY | Terminé | 0/140 | 0,00% |
+| 68 | 407 | SHY | Terminé | 0/225 | 0,00% |
+| 69 | 270 | L'expert de la Tour Tutoriel | Terminé | 0/223 | 0,00% |
+| 70 | 474 | The Druid of Seoul station | Terminé | 0/207 | 0,00% |
+| 71 | 215 | Infection | Terminé | 0/204 | 0,00% |
+| 72 | 58 | Bakemonogatari | Terminé | 0/193 | 0,00% |
+| 73 | 91 | Cage of Eden | Terminé | 0/185 | 0,00% |
+| 74 | 140 | Edens Zero | Terminé | 0/185 | 0,00% |
+| 75 | 310 | Limit Breaker | Terminé | 0/185 | 0,00% |
+| 76 | 136 | Dreaming Freedom | Terminé | 0/184 | 0,00% |
+| 77 | 486 | Reincarnation of the Unrivaled Spear Knight | Terminé | 0/181 | 0,00% |
+| 78 | 51 | Auto Hunting With My Clones | Terminé | 0/176 | 0,00% |
+| 79 | 255 | JoJo's Bizarre Adventure - Part 4 - Diamond is Unbreakable | Terminé | 0/174 | 0,00% |
+| 80 | 448 | Sun-Ken Rock | Terminé | 0/172 | 0,00% |
+| 81 | 550 | Übel Blatt | Terminé | 0/168 | 0,00% |
+| 82 | 174 | Oshi no Ko | Terminé | 0/166 | 0,00% |
+| 83 | 233 | Vengeance des Ex | Terminé | 0/165 | 0,00% |
+| 84 | 577 | Mon Chevalier Dragon | Terminé | 0/163 | 0,00% |
+| 85 | 257 | JoJo's Bizarre Adventure - Part 6 - Stone Ocean | Terminé | 0/158 | 0,00% |
+| 86 | 558 | Comment j'ai survécu au manoir Wynknight | Terminé | 0/158 | 0,00% |
+| 87 | 102 | Claymore | Terminé | 0/155 | 0,00% |
+| 88 | 225 | JoJo's Bizarre Adventure - Part 3 - Stardust Crusaders | Terminé | 0/152 | 0,00% |
+| 89 | 46 | Assassin's Creed - Forgotten Temple | Terminé | 0/151 | 0,00% |
+| 90 | 449 | Superhuman Battlefield | Terminé | 0/151 | 0,00% |
+| 91 | 585 | Questions d'Âge | Terminé | 0/151 | 0,00% |
+| 92 | 268 | L'Enfant des Ténèbres | Terminé | 0/150 | 0,00% |
+| 93 | 79 | Bonne nuit Punpun | Terminé | 0/147 | 0,00% |
+| 94 | 163 | From Pawn to King | Terminé | 0/146 | 0,00% |
+| 95 | 648 | Le Roi des Sorciers | Terminé | 0/143 | 0,00% |
+| 96 | 451 | Sweet Home | Terminé | 0/141 | 0,00% |
 | 97 | 265 | L'Attaque des Titans | Terminé | 0/139 | 0,00% |
 | 98 | 562 | Dites-moi, Princesse ! | Terminé | 0/135 | 0,00% |
 | 99 | 380 | Pseudo Harem | Terminé | 0/130 | 0,00% |
