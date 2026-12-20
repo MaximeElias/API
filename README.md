@@ -12,15 +12,15 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 - Généré le : **2026-12-20 02:03 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `0feba6f9106650fb0a7e4ca81b20eb319c6e7b17`
-- Taille : `7500941` octets
+- SHA1 git blob : `583eda6bbd155ac21f4183a79b82740ac5ae0a7e`
+- Taille : `7501440` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 58 | 10967 | 27429 | 39,98% |
+| Terminé / Abandonné | 399 | 58 | 10967 | 27432 | 39,98% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -129,9 +129,9 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 98 | 562 | Dites-moi, Princesse ! | Terminé | 0/135 | 0,00% |
 | 99 | 92 | Call of the Night | Terminé | 0/129 | 0,00% |
 | 100 | 230 | Kaiju n°8 | Terminé | 0/129 | 0,00% |
-| 101 | 193 | Hell's Paradise | Terminé | 0/127 | 0,00% |
-| 102 | 583 | Oubliez-moi ! | Terminé | 0/126 | 0,00% |
-| 103 | 75 | Horimiya | Terminé | 0/124 | 0,00% |
+| 101 | 75 | Horimiya | Terminé | 0/127 | 0,00% |
+| 102 | 193 | Hell's Paradise | Terminé | 0/127 | 0,00% |
+| 103 | 583 | Oubliez-moi ! | Terminé | 0/126 | 0,00% |
 | 104 | 560 | Diable n°4 | Terminé | 0/120 | 0,00% |
 | 105 | 307 | Leviathan Deep Water | Terminé | 0/115 | 0,00% |
 | 106 | 419 | Sexy Cosplay Doll | Terminé | 0/115 | 0,00% |
