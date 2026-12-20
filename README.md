@@ -12,15 +12,15 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 - Généré le : **2026-12-20 02:03 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `583eda6bbd155ac21f4183a79b82740ac5ae0a7e`
-- Taille : `7501440` octets
+- SHA1 git blob : `4235581f76c23707f5021eaf94187893240b3ae1`
+- Taille : `7507137` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 58 | 10967 | 27432 | 39,98% |
+| Terminé / Abandonné | 399 | 57 | 10967 | 27475 | 39,92% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -61,34 +61,34 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 30 | 321 | Mashle | Terminé | 162/162 | 100,00% |
 | 31 | 42 | Arrête de me chauffer, Nagatoro | Terminé | 154/154 | 100,00% |
 | 32 | 510 | Tokyo Ghoul | Terminé | 143/143 | 100,00% |
-| 33 | 83 | Boy's Abyss | Terminé | 140/140 | 100,00% |
-| 34 | 436 | Friends Games | Terminé | 127/127 | 100,00% |
-| 35 | 482 | My Hero Academia - Vigilante | Terminé | 126/126 | 100,00% |
-| 36 | 422 | The Quintessential Quintuplets | Terminé | 122/122 | 100,00% |
-| 37 | 11 | 365 Days to the Wedding | Terminé | 110/110 | 100,00% |
-| 38 | 124 | Death Note | Terminé | 108/108 | 100,00% |
-| 39 | 251 | Komi cherche ses mots | Terminé | 99/99 | 100,00% |
-| 40 | 485 | The Legendary Hero is Dead! | Terminé | 74/74 | 100,00% |
-| 41 | 12 | 5 minutes forward | Terminé | 66/66 | 100,00% |
-| 42 | 21 | A Silent Voice | Terminé | 61/61 | 100,00% |
-| 43 | 52 | Ayakashi Triangle | Terminé | 61/61 | 100,00% |
-| 44 | 2 | +Anima | Terminé | 56/56 | 100,00% |
-| 45 | 453 | Sweetness & Lightning | Terminé | 56/56 | 100,00% |
-| 46 | 6 | 100 jours avant ta mort | Terminé | 44/44 | 100,00% |
-| 47 | 469 | The Alexis Empire Chronicle | Terminé | 34/34 | 100,00% |
-| 48 | 537 | Wild Strawberry | Terminé | 34/34 | 100,00% |
-| 49 | 657 | PEEP | Terminé | 30/30 | 100,00% |
-| 50 | 32 | All You Need is Kill | Terminé | 17/17 | 100,00% |
-| 51 | 473 | The Dark Saint | Terminé | 17/17 | 100,00% |
-| 52 | 15 | 86 -Eighty six- | Abandonné | 16/16 | 100,00% |
-| 53 | 375 | Poison City | Terminé | 16/16 | 100,00% |
-| 54 | 466 | Sword Art Online : Alicization Lycoris | Terminé | 16/16 | 100,00% |
-| 55 | 39 | Arcanum | Terminé | 11/11 | 100,00% |
-| 56 | 435 | Betrayal Games | Terminé | 7/7 | 100,00% |
-| 57 | 7 | 17-21 | Terminé | 4/4 | 100,00% |
-| 58 | 9 | 22-26 | Terminé | 4/4 | 100,00% |
-| 59 | 616 | 6000 | Terminé | 21/22 | 95,45% |
-| 60 | 520 | UQ Holder! | Terminé | 171/192 | 89,06% |
+| 33 | 436 | Friends Games | Terminé | 127/127 | 100,00% |
+| 34 | 482 | My Hero Academia - Vigilante | Terminé | 126/126 | 100,00% |
+| 35 | 422 | The Quintessential Quintuplets | Terminé | 122/122 | 100,00% |
+| 36 | 11 | 365 Days to the Wedding | Terminé | 110/110 | 100,00% |
+| 37 | 124 | Death Note | Terminé | 108/108 | 100,00% |
+| 38 | 251 | Komi cherche ses mots | Terminé | 99/99 | 100,00% |
+| 39 | 485 | The Legendary Hero is Dead! | Terminé | 74/74 | 100,00% |
+| 40 | 12 | 5 minutes forward | Terminé | 66/66 | 100,00% |
+| 41 | 21 | A Silent Voice | Terminé | 61/61 | 100,00% |
+| 42 | 52 | Ayakashi Triangle | Terminé | 61/61 | 100,00% |
+| 43 | 2 | +Anima | Terminé | 56/56 | 100,00% |
+| 44 | 453 | Sweetness & Lightning | Terminé | 56/56 | 100,00% |
+| 45 | 6 | 100 jours avant ta mort | Terminé | 44/44 | 100,00% |
+| 46 | 469 | The Alexis Empire Chronicle | Terminé | 34/34 | 100,00% |
+| 47 | 537 | Wild Strawberry | Terminé | 34/34 | 100,00% |
+| 48 | 657 | PEEP | Terminé | 30/30 | 100,00% |
+| 49 | 32 | All You Need is Kill | Terminé | 17/17 | 100,00% |
+| 50 | 473 | The Dark Saint | Terminé | 17/17 | 100,00% |
+| 51 | 15 | 86 -Eighty six- | Abandonné | 16/16 | 100,00% |
+| 52 | 375 | Poison City | Terminé | 16/16 | 100,00% |
+| 53 | 466 | Sword Art Online : Alicization Lycoris | Terminé | 16/16 | 100,00% |
+| 54 | 39 | Arcanum | Terminé | 11/11 | 100,00% |
+| 55 | 435 | Betrayal Games | Terminé | 7/7 | 100,00% |
+| 56 | 7 | 17-21 | Terminé | 4/4 | 100,00% |
+| 57 | 9 | 22-26 | Terminé | 4/4 | 100,00% |
+| 58 | 616 | 6000 | Terminé | 21/22 | 95,45% |
+| 59 | 520 | UQ Holder! | Terminé | 171/192 | 89,06% |
+| 60 | 83 | Boy's Abyss | Terminé | 140/183 | 76,50% |
 | 61 | 38 | Apparently, Disillusioned Adventurers Will Save the World | Terminé | 30/40 | 75,00% |
 | 62 | 429 | Solo Leveling | Terminé | 54/200 | 27,00% |
 | 63 | 5 | 008 : Apprenti Espion | Terminé | 55/297 | 18,52% |
