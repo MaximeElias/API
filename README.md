@@ -10,17 +10,17 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-20 02:04 UTC**
+- Généré le : **2026-12-20 02:05 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `a0eb2d088e1e760610f177160fc61860c4eac0bd`
-- Taille : `7514489` octets
+- SHA1 git blob : `fdc4d69806075777b29fe90a1d1a9cb13f0459b2`
+- Taille : `7514763` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 57 | 10967 | 27531 | 39,84% |
+| Terminé / Abandonné | 399 | 57 | 10967 | 27533 | 39,83% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -292,23 +292,23 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 261 | 247 | Killing me/Killing you | Terminé | 0/12 | 0,00% |
 | 262 | 386 | Rascal Does Not Dream of Little Devil Kohai | Terminé | 0/12 | 0,00% |
 | 263 | 547 | You are so cute | Terminé | 0/12 | 0,00% |
-| 264 | 352 | No Game No Life | Terminé | 0/11 | 0,00% |
-| 265 | 369 | Pandémonium : Bons baisers du Pandémonium ! | Terminé | 0/11 | 0,00% |
-| 266 | 387 | Rascal Does Not Dream of Logical Witch | Terminé | 0/11 | 0,00% |
-| 267 | 388 | Re:Zero - 1er arc : Une journée à la capitale | Terminé | 0/11 | 0,00% |
-| 268 | 484 | A Crazy Elf and a Serious Orc | Terminé | 0/11 | 0,00% |
-| 269 | 110 | Céleste Harmonie | Terminé | 0/10 | 0,00% |
-| 270 | 222 | Je veux manger ton Pancréas | Terminé | 0/10 | 0,00% |
-| 271 | 267 | L'Attaque des Titans - Lost Girl | Terminé | 0/10 | 0,00% |
-| 272 | 328 | Miurizuma | Terminé | 0/10 | 0,00% |
-| 273 | 359 | Odàn : Brèves du pays d'Ymyl | Terminé | 0/10 | 0,00% |
-| 274 | 377 | Polaris Will Never Be Gone | Terminé | 0/10 | 0,00% |
-| 275 | 464 | Sword Art Online - Progressive Arc 4 : Golden Rule Canon | Terminé | 0/10 | 0,00% |
-| 276 | 567 | Histoires de cauchemar 2020 | Terminé | 0/10 | 0,00% |
-| 277 | 582 | No More Princes | Terminé | 0/10 | 0,00% |
-| 278 | 16 | 9 Lives Man – Un amour à sens unique | Terminé | 0/9 | 0,00% |
-| 279 | 44 | Asmudov | Terminé | 0/9 | 0,00% |
-| 280 | 183 | Grimoire of Zero | Terminé | 0/9 | 0,00% |
+| 264 | 183 | Grimoire of Zero | Terminé | 0/11 | 0,00% |
+| 265 | 352 | No Game No Life | Terminé | 0/11 | 0,00% |
+| 266 | 369 | Pandémonium : Bons baisers du Pandémonium ! | Terminé | 0/11 | 0,00% |
+| 267 | 387 | Rascal Does Not Dream of Logical Witch | Terminé | 0/11 | 0,00% |
+| 268 | 388 | Re:Zero - 1er arc : Une journée à la capitale | Terminé | 0/11 | 0,00% |
+| 269 | 484 | A Crazy Elf and a Serious Orc | Terminé | 0/11 | 0,00% |
+| 270 | 110 | Céleste Harmonie | Terminé | 0/10 | 0,00% |
+| 271 | 222 | Je veux manger ton Pancréas | Terminé | 0/10 | 0,00% |
+| 272 | 267 | L'Attaque des Titans - Lost Girl | Terminé | 0/10 | 0,00% |
+| 273 | 328 | Miurizuma | Terminé | 0/10 | 0,00% |
+| 274 | 359 | Odàn : Brèves du pays d'Ymyl | Terminé | 0/10 | 0,00% |
+| 275 | 377 | Polaris Will Never Be Gone | Terminé | 0/10 | 0,00% |
+| 276 | 464 | Sword Art Online - Progressive Arc 4 : Golden Rule Canon | Terminé | 0/10 | 0,00% |
+| 277 | 567 | Histoires de cauchemar 2020 | Terminé | 0/10 | 0,00% |
+| 278 | 582 | No More Princes | Terminé | 0/10 | 0,00% |
+| 279 | 16 | 9 Lives Man – Un amour à sens unique | Terminé | 0/9 | 0,00% |
+| 280 | 44 | Asmudov | Terminé | 0/9 | 0,00% |
 | 281 | 293 | Les Amis du Soir | Terminé | 0/9 | 0,00% |
 | 282 | 548 | Your Name | Terminé | 0/9 | 0,00% |
 | 283 | 57 | Badducks | Terminé | 0/8 | 0,00% |
