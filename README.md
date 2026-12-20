@@ -12,15 +12,15 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 - Généré le : **2026-12-20 02:06 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `263d2c7758cdace10da57edeaf0aa1721517cbc7`
-- Taille : `7576379` octets
+- SHA1 git blob : `f16056f3388ba8ef2f7783292690b90f6ae272cb`
+- Taille : `7584229` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 56 | 10967 | 28001 | 39,17% |
+| Terminé / Abandonné | 399 | 56 | 10967 | 28061 | 39,08% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -127,62 +127,62 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 96 | 407 | SHY | Terminé | 0/140 | 0,00% |
 | 97 | 265 | L'Attaque des Titans | Terminé | 0/139 | 0,00% |
 | 98 | 562 | Dites-moi, Princesse ! | Terminé | 0/135 | 0,00% |
-| 99 | 92 | Call of the Night | Terminé | 0/129 | 0,00% |
-| 100 | 230 | Kaiju n°8 | Terminé | 0/129 | 0,00% |
-| 101 | 75 | Horimiya | Terminé | 0/127 | 0,00% |
-| 102 | 193 | Hell's Paradise | Terminé | 0/127 | 0,00% |
-| 103 | 583 | Oubliez-moi ! | Terminé | 0/126 | 0,00% |
-| 104 | 560 | Diable n°4 | Terminé | 0/120 | 0,00% |
-| 105 | 307 | Leviathan Deep Water | Terminé | 0/115 | 0,00% |
-| 106 | 419 | Sexy Cosplay Doll | Terminé | 0/115 | 0,00% |
-| 107 | 498 | The Runway | Terminé | 0/112 | 0,00% |
-| 108 | 238 | A tender Heart - Comment je suis devenue la servante du Duc | Terminé | 0/111 | 0,00% |
-| 109 | 641 | Saint Seiya - Les Chevaliers du Zodiaque | Terminé | 0/110 | 0,00% |
-| 110 | 164 | Fullmetal Alchemist | Terminé | 0/108 | 0,00% |
-| 111 | 569 | Ichinichi Gotoni Dere ga Fueteku Tsuntsuntsuntsuntsundere-chan | Terminé | 0/106 | 0,00% |
-| 112 | 572 | J'ai élevé une bête | Terminé | 0/106 | 0,00% |
-| 113 | 121 | Dead Life | Terminé | 0/104 | 0,00% |
-| 114 | 361 | Ombre et Lumière | Terminé | 0/104 | 0,00% |
-| 115 | 598 | Une Nuit avec l'Empereur | Terminé | 0/102 | 0,00% |
-| 116 | 56 | Bad Ending Maker | Terminé | 0/101 | 0,00% |
-| 117 | 579 | My Cute Beast | Terminé | 0/101 | 0,00% |
-| 118 | 563 | Doux comme un agneau | Terminé | 0/100 | 0,00% |
-| 119 | 578 | Mon Dangereux Ange Gardien | Terminé | 0/100 | 0,00% |
-| 120 | 171 | Gloutons et Dragons | Terminé | 0/97 | 0,00% |
-| 121 | 348 | Neon Genesis Evangelion | Terminé | 0/96 | 0,00% |
-| 122 | 478 | BJ. Alex | Terminé | 0/96 | 0,00% |
-| 123 | 258 | JoJo's Bizarre Adventure - Part 7 - Steel Ball Run | Terminé | 0/95 | 0,00% |
-| 124 | 586 | Rewriting My Dark Past | Terminé | 0/95 | 0,00% |
-| 125 | 90 | Bâtard | Terminé | 0/93 | 0,00% |
-| 126 | 234 | What Do You Want to Be, Prince ? | Terminé | 0/93 | 0,00% |
-| 127 | 235 | Adorablement Chien | Terminé | 0/92 | 0,00% |
-| 128 | 535 | White Blood | Terminé | 0/92 | 0,00% |
-| 129 | 104 | Corpse Knight Gunther | Terminé | 0/91 | 0,00% |
-| 130 | 175 | Kaguya-sama - Love is War | Terminé | 0/91 | 0,00% |
-| 131 | 568 | Honey Blood | Terminé | 0/91 | 0,00% |
-| 132 | 376 | Pokémon la Grande Aventure | Terminé | 0/90 | 0,00% |
-| 133 | 450 | Surinvoqué & Surpuissant | Terminé | 0/90 | 0,00% |
-| 134 | 554 | Bienvenue dans le jardin de Sylvie | Terminé | 0/90 | 0,00% |
-| 135 | 566 | Ghost teller | Terminé | 0/90 | 0,00% |
-| 136 | 646 | Sovereign of Judgement | Terminé | 0/88 | 0,00% |
-| 137 | 589 | Sacrifiée | Terminé | 0/87 | 0,00% |
-| 138 | 367 | Otaku Otaku | Terminé | 0/86 | 0,00% |
-| 139 | 71 | Blood Lad | Terminé | 0/85 | 0,00% |
-| 140 | 541 | World End Harem | Terminé | 0/85 | 0,00% |
-| 141 | 556 | Cairo | Terminé | 0/85 | 0,00% |
-| 142 | 587 | RSVP, Prince ! | Terminé | 0/85 | 0,00% |
-| 143 | 345 | Nana | Abandonné | 0/84 | 0,00% |
-| 144 | 155 | Fire Punch | Terminé | 0/83 | 0,00% |
-| 145 | 594 | Teleport in a Heartbeat | Terminé | 0/81 | 0,00% |
-| 146 | 80 | Boruto - Naruto Next Generations | Terminé | 0/80 | 0,00% |
-| 147 | 162 | Freaking Romance | Terminé | 0/79 | 0,00% |
-| 148 | 393 | Red Eyes Sword - Akame Ga Kill ! | Terminé | 0/78 | 0,00% |
-| 149 | 581 | Nice To Meet You | Terminé | 0/78 | 0,00% |
-| 150 | 409 | Sa Majesté l'Idol | Terminé | 0/75 | 0,00% |
-| 151 | 591 | Seule toi me Vois | Terminé | 0/73 | 0,00% |
-| 152 | 117 | Dark Moon: The Blood Altar | Terminé | 0/71 | 0,00% |
-| 153 | 240 | Kill Blue | Terminé | 0/70 | 0,00% |
-| 154 | 380 | Pseudo Harem | Terminé | 0/70 | 0,00% |
+| 99 | 380 | Pseudo Harem | Terminé | 0/130 | 0,00% |
+| 100 | 92 | Call of the Night | Terminé | 0/129 | 0,00% |
+| 101 | 230 | Kaiju n°8 | Terminé | 0/129 | 0,00% |
+| 102 | 75 | Horimiya | Terminé | 0/127 | 0,00% |
+| 103 | 193 | Hell's Paradise | Terminé | 0/127 | 0,00% |
+| 104 | 583 | Oubliez-moi ! | Terminé | 0/126 | 0,00% |
+| 105 | 560 | Diable n°4 | Terminé | 0/120 | 0,00% |
+| 106 | 307 | Leviathan Deep Water | Terminé | 0/115 | 0,00% |
+| 107 | 419 | Sexy Cosplay Doll | Terminé | 0/115 | 0,00% |
+| 108 | 498 | The Runway | Terminé | 0/112 | 0,00% |
+| 109 | 238 | A tender Heart - Comment je suis devenue la servante du Duc | Terminé | 0/111 | 0,00% |
+| 110 | 641 | Saint Seiya - Les Chevaliers du Zodiaque | Terminé | 0/110 | 0,00% |
+| 111 | 164 | Fullmetal Alchemist | Terminé | 0/108 | 0,00% |
+| 112 | 569 | Ichinichi Gotoni Dere ga Fueteku Tsuntsuntsuntsuntsundere-chan | Terminé | 0/106 | 0,00% |
+| 113 | 572 | J'ai élevé une bête | Terminé | 0/106 | 0,00% |
+| 114 | 121 | Dead Life | Terminé | 0/104 | 0,00% |
+| 115 | 361 | Ombre et Lumière | Terminé | 0/104 | 0,00% |
+| 116 | 598 | Une Nuit avec l'Empereur | Terminé | 0/102 | 0,00% |
+| 117 | 56 | Bad Ending Maker | Terminé | 0/101 | 0,00% |
+| 118 | 579 | My Cute Beast | Terminé | 0/101 | 0,00% |
+| 119 | 563 | Doux comme un agneau | Terminé | 0/100 | 0,00% |
+| 120 | 578 | Mon Dangereux Ange Gardien | Terminé | 0/100 | 0,00% |
+| 121 | 171 | Gloutons et Dragons | Terminé | 0/97 | 0,00% |
+| 122 | 348 | Neon Genesis Evangelion | Terminé | 0/96 | 0,00% |
+| 123 | 478 | BJ. Alex | Terminé | 0/96 | 0,00% |
+| 124 | 258 | JoJo's Bizarre Adventure - Part 7 - Steel Ball Run | Terminé | 0/95 | 0,00% |
+| 125 | 586 | Rewriting My Dark Past | Terminé | 0/95 | 0,00% |
+| 126 | 90 | Bâtard | Terminé | 0/93 | 0,00% |
+| 127 | 234 | What Do You Want to Be, Prince ? | Terminé | 0/93 | 0,00% |
+| 128 | 235 | Adorablement Chien | Terminé | 0/92 | 0,00% |
+| 129 | 535 | White Blood | Terminé | 0/92 | 0,00% |
+| 130 | 104 | Corpse Knight Gunther | Terminé | 0/91 | 0,00% |
+| 131 | 175 | Kaguya-sama - Love is War | Terminé | 0/91 | 0,00% |
+| 132 | 568 | Honey Blood | Terminé | 0/91 | 0,00% |
+| 133 | 376 | Pokémon la Grande Aventure | Terminé | 0/90 | 0,00% |
+| 134 | 450 | Surinvoqué & Surpuissant | Terminé | 0/90 | 0,00% |
+| 135 | 554 | Bienvenue dans le jardin de Sylvie | Terminé | 0/90 | 0,00% |
+| 136 | 566 | Ghost teller | Terminé | 0/90 | 0,00% |
+| 137 | 646 | Sovereign of Judgement | Terminé | 0/88 | 0,00% |
+| 138 | 589 | Sacrifiée | Terminé | 0/87 | 0,00% |
+| 139 | 367 | Otaku Otaku | Terminé | 0/86 | 0,00% |
+| 140 | 71 | Blood Lad | Terminé | 0/85 | 0,00% |
+| 141 | 541 | World End Harem | Terminé | 0/85 | 0,00% |
+| 142 | 556 | Cairo | Terminé | 0/85 | 0,00% |
+| 143 | 587 | RSVP, Prince ! | Terminé | 0/85 | 0,00% |
+| 144 | 345 | Nana | Abandonné | 0/84 | 0,00% |
+| 145 | 155 | Fire Punch | Terminé | 0/83 | 0,00% |
+| 146 | 594 | Teleport in a Heartbeat | Terminé | 0/81 | 0,00% |
+| 147 | 80 | Boruto - Naruto Next Generations | Terminé | 0/80 | 0,00% |
+| 148 | 162 | Freaking Romance | Terminé | 0/79 | 0,00% |
+| 149 | 393 | Red Eyes Sword - Akame Ga Kill ! | Terminé | 0/78 | 0,00% |
+| 150 | 581 | Nice To Meet You | Terminé | 0/78 | 0,00% |
+| 151 | 409 | Sa Majesté l'Idol | Terminé | 0/75 | 0,00% |
+| 152 | 591 | Seule toi me Vois | Terminé | 0/73 | 0,00% |
+| 153 | 117 | Dark Moon: The Blood Altar | Terminé | 0/71 | 0,00% |
+| 154 | 240 | Kill Blue | Terminé | 0/70 | 0,00% |
 | 155 | 500 | The Star Seekers | Terminé | 0/70 | 0,00% |
 | 156 | 224 | JoJo's Bizarre Adventure - Part 2 - Battle Tendency | Terminé | 0/69 | 0,00% |
 | 157 | 599 | Une Seconde Chance | Terminé | 0/69 | 0,00% |
