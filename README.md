@@ -12,15 +12,15 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 - Généré le : **2026-12-20 02:09 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `a673aef31be5bc37087707c699270d483be381e2`
-- Taille : `7613875` octets
+- SHA1 git blob : `5c2a477a4b83565f03c3582e6e4431713ae78370`
+- Taille : `7614002` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 56 | 10967 | 28287 | 38,77% |
+| Terminé / Abandonné | 399 | 56 | 10967 | 28288 | 38,77% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -355,77 +355,77 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 324 | 468 | Sword Art Online Alternative - Gun Gale Online | Terminé | 0/3 | 0,00% |
 | 325 | 627 | Hell's Kitchen | Terminé | 0/3 | 0,00% |
 | 326 | 74 | Céline, une vie parisienne | Terminé | 0/2 | 0,00% |
-| 327 | 13 | 5 minutes avant le dernier train | Terminé | 0/1 | 0,00% |
-| 328 | 27 | Adieu Eri | Terminé | 0/1 | 0,00% |
-| 329 | 30 | Akira | Terminé | 0/1 | 0,00% |
-| 330 | 31 | Alice au pays des ordures | Terminé | 0/1 | 0,00% |
-| 331 | 53 | Azalea et les Anneaux de Dyson | Terminé | 0/1 | 0,00% |
-| 332 | 54 | Azhel Project | Abandonné | 0/1 | 0,00% |
-| 333 | 59 | Be Eternal | Abandonné | 0/1 | 0,00% |
-| 334 | 66 | Black Pearl | Abandonné | 0/1 | 0,00% |
-| 335 | 88 | Bungô Stray Dogs - Dazai, Chûya, 15 ans | Terminé | 0/1 | 0,00% |
-| 336 | 94 | Cautious Hero | Terminé | 0/1 | 0,00% |
-| 337 | 100 | Citrus | Terminé | 0/1 | 0,00% |
-| 338 | 106 | Crescent Moon, Dance With the Monster | Terminé | 0/1 | 0,00% |
-| 339 | 107 | Crispy 2052 | Terminé | 0/1 | 0,00% |
-| 340 | 109 | Cyclic | Terminé | 0/1 | 0,00% |
-| 341 | 133 | Dragon Ball Super - Broly | Terminé | 0/1 | 0,00% |
-| 342 | 145 | Enfant des Abysses | Terminé | 0/1 | 0,00% |
-| 343 | 152 | Fatale Fiancée | Terminé | 0/1 | 0,00% |
-| 344 | 153 | Fate/Zero | Terminé | 0/1 | 0,00% |
-| 345 | 159 | Fork in the road | Terminé | 0/1 | 0,00% |
-| 346 | 182 | Grigio e Gatto | Terminé | 0/1 | 0,00% |
-| 347 | 196 | Higanjima | Terminé | 0/1 | 0,00% |
-| 348 | 200 | Honetsugi, marchand d'os | Terminé | 0/1 | 0,00% |
-| 349 | 204 | Héléna & Mr. Wolf | Terminé | 0/1 | 0,00% |
-| 350 | 211 | Ifrit, les mers de sable | Terminé | 0/1 | 0,00% |
-| 351 | 212 | Immortalité et Châtiment | Terminé | 0/1 | 0,00% |
-| 352 | 216 | Influenceurs | Abandonné | 0/1 | 0,00% |
-| 353 | 242 | Kill la Kill | Terminé | 0/1 | 0,00% |
-| 354 | 250 | Bokutachi no Remake | Terminé | 0/1 | 0,00% |
-| 355 | 254 | Rosario + Vampire Saison II | Terminé | 0/1 | 0,00% |
-| 356 | 256 | JoJo's Bizarre Adventure - Part 5 - Golden Wind | Terminé | 0/1 | 0,00% |
-| 357 | 271 | La 13e Piste | Terminé | 0/1 | 0,00% |
-| 358 | 278 | La Sainte Déchu et son Fervant Protecteur | Terminé | 0/1 | 0,00% |
-| 359 | 281 | La naissance d'une chevaleresse | Terminé | 0/1 | 0,00% |
-| 360 | 283 | Le Fauve des nuées - Le Gardien des temps anciens | Terminé | 0/1 | 0,00% |
-| 361 | 312 | Look Back | Terminé | 0/1 | 0,00% |
-| 362 | 315 | Légères sur le dancefloor | Terminé | 0/1 | 0,00% |
-| 363 | 323 | Migi et Dali | Terminé | 0/1 | 0,00% |
-| 364 | 327 | Mitsy et les cristaux du mon Fuji | Terminé | 0/1 | 0,00% |
-| 365 | 330 | Mon Voisin Totoro | Terminé | 0/1 | 0,00% |
-| 366 | 335 | My Dear Detective | Terminé | 0/1 | 0,00% |
-| 367 | 337 | My Hero Academia - Anime Comics 1 - Two Heroes | Terminé | 0/1 | 0,00% |
-| 368 | 338 | My Hero Academia - Anime Comics 2 - Heroes Rising | Terminé | 0/1 | 0,00% |
-| 369 | 339 | My Hero Academia - Anime Comics 3 - World Heroes Mission | Terminé | 0/1 | 0,00% |
-| 370 | 340 | My Hero Academia - Anime Comics 4 - You're Next | Terminé | 0/1 | 0,00% |
-| 371 | 374 | Pilgrim | Terminé | 0/1 | 0,00% |
-| 372 | 378 | Princesse Kilala | Terminé | 0/1 | 0,00% |
-| 373 | 383 | Que reste-t-il de nos rêves ? | Terminé | 0/1 | 0,00% |
-| 374 | 397 | Resident Evil - Marhawa Desire | Terminé | 0/1 | 0,00% |
-| 375 | 406 | Récit des 12 Légende - Mémoire de Tamat | Terminé | 0/1 | 0,00% |
-| 376 | 415 | Section 9 | Abandonné | 0/1 | 0,00% |
-| 377 | 418 | Seven Deadly Sins - Seven Days | Terminé | 0/1 | 0,00% |
-| 378 | 420 | Shadow of the Ring | Terminé | 0/1 | 0,00% |
-| 379 | 454 | Sword Art Online - Arc 1 - Aincrad | Terminé | 0/1 | 0,00% |
-| 380 | 455 | Sword Art Online - Arc 2 - Fairy Dance | Terminé | 0/1 | 0,00% |
-| 381 | 456 | Sword Art Online - Arc 3 - Phantom Bullet | Terminé | 0/1 | 0,00% |
-| 382 | 457 | Sword Art Online - Arc 4 - Calibur | Terminé | 0/1 | 0,00% |
-| 383 | 458 | Sword Art Online - Arc 5 - Mother's Rosario | Terminé | 0/1 | 0,00% |
-| 384 | 459 | Sword Art Online - Arc 6 - Project Alicization | Terminé | 0/1 | 0,00% |
-| 385 | 462 | Sword Art Online - Progressive Arc 2 : Transient Barcarolle | Terminé | 0/1 | 0,00% |
-| 386 | 463 | Sword Art Online - Progressive Arc 3 : Scherzo of Deep Night | Terminé | 0/1 | 0,00% |
-| 387 | 488 | The Lion in Manga Library | Terminé | 0/1 | 0,00% |
-| 388 | 497 | The Rising of Shield Hero - Artbook | Terminé | 0/1 | 0,00% |
-| 389 | 499 | The Stairway : Les Marches du Paradis | Terminé | 0/1 | 0,00% |
-| 390 | 517 | Tu n'as pas changé, Umino Senpai | Terminé | 0/1 | 0,00% |
-| 391 | 521 | Un été vers l'inconnu avec toi | Terminé | 0/1 | 0,00% |
-| 392 | 546 | Ying Yang Théorie | Terminé | 0/1 | 0,00% |
-| 393 | 573 | Warcraft - Le Puits Solaire | Terminé | 0/1 | 0,00% |
-| 394 | 617 | BB. Hell | Terminé | 0/1 | 0,00% |
-| 395 | 619 | Birdcage Castle | Terminé | 0/1 | 0,00% |
-| 396 | 624 | Conductor | Terminé | 0/1 | 0,00% |
-| 397 | 625 | Duds Hunt | Terminé | 0/1 | 0,00% |
+| 327 | 625 | Duds Hunt | Terminé | 0/2 | 0,00% |
+| 328 | 13 | 5 minutes avant le dernier train | Terminé | 0/1 | 0,00% |
+| 329 | 27 | Adieu Eri | Terminé | 0/1 | 0,00% |
+| 330 | 30 | Akira | Terminé | 0/1 | 0,00% |
+| 331 | 31 | Alice au pays des ordures | Terminé | 0/1 | 0,00% |
+| 332 | 53 | Azalea et les Anneaux de Dyson | Terminé | 0/1 | 0,00% |
+| 333 | 54 | Azhel Project | Abandonné | 0/1 | 0,00% |
+| 334 | 59 | Be Eternal | Abandonné | 0/1 | 0,00% |
+| 335 | 66 | Black Pearl | Abandonné | 0/1 | 0,00% |
+| 336 | 88 | Bungô Stray Dogs - Dazai, Chûya, 15 ans | Terminé | 0/1 | 0,00% |
+| 337 | 94 | Cautious Hero | Terminé | 0/1 | 0,00% |
+| 338 | 100 | Citrus | Terminé | 0/1 | 0,00% |
+| 339 | 106 | Crescent Moon, Dance With the Monster | Terminé | 0/1 | 0,00% |
+| 340 | 107 | Crispy 2052 | Terminé | 0/1 | 0,00% |
+| 341 | 109 | Cyclic | Terminé | 0/1 | 0,00% |
+| 342 | 133 | Dragon Ball Super - Broly | Terminé | 0/1 | 0,00% |
+| 343 | 145 | Enfant des Abysses | Terminé | 0/1 | 0,00% |
+| 344 | 152 | Fatale Fiancée | Terminé | 0/1 | 0,00% |
+| 345 | 153 | Fate/Zero | Terminé | 0/1 | 0,00% |
+| 346 | 159 | Fork in the road | Terminé | 0/1 | 0,00% |
+| 347 | 182 | Grigio e Gatto | Terminé | 0/1 | 0,00% |
+| 348 | 196 | Higanjima | Terminé | 0/1 | 0,00% |
+| 349 | 200 | Honetsugi, marchand d'os | Terminé | 0/1 | 0,00% |
+| 350 | 204 | Héléna & Mr. Wolf | Terminé | 0/1 | 0,00% |
+| 351 | 211 | Ifrit, les mers de sable | Terminé | 0/1 | 0,00% |
+| 352 | 212 | Immortalité et Châtiment | Terminé | 0/1 | 0,00% |
+| 353 | 216 | Influenceurs | Abandonné | 0/1 | 0,00% |
+| 354 | 242 | Kill la Kill | Terminé | 0/1 | 0,00% |
+| 355 | 250 | Bokutachi no Remake | Terminé | 0/1 | 0,00% |
+| 356 | 254 | Rosario + Vampire Saison II | Terminé | 0/1 | 0,00% |
+| 357 | 256 | JoJo's Bizarre Adventure - Part 5 - Golden Wind | Terminé | 0/1 | 0,00% |
+| 358 | 271 | La 13e Piste | Terminé | 0/1 | 0,00% |
+| 359 | 278 | La Sainte Déchu et son Fervant Protecteur | Terminé | 0/1 | 0,00% |
+| 360 | 281 | La naissance d'une chevaleresse | Terminé | 0/1 | 0,00% |
+| 361 | 283 | Le Fauve des nuées - Le Gardien des temps anciens | Terminé | 0/1 | 0,00% |
+| 362 | 312 | Look Back | Terminé | 0/1 | 0,00% |
+| 363 | 315 | Légères sur le dancefloor | Terminé | 0/1 | 0,00% |
+| 364 | 323 | Migi et Dali | Terminé | 0/1 | 0,00% |
+| 365 | 327 | Mitsy et les cristaux du mon Fuji | Terminé | 0/1 | 0,00% |
+| 366 | 330 | Mon Voisin Totoro | Terminé | 0/1 | 0,00% |
+| 367 | 335 | My Dear Detective | Terminé | 0/1 | 0,00% |
+| 368 | 337 | My Hero Academia - Anime Comics 1 - Two Heroes | Terminé | 0/1 | 0,00% |
+| 369 | 338 | My Hero Academia - Anime Comics 2 - Heroes Rising | Terminé | 0/1 | 0,00% |
+| 370 | 339 | My Hero Academia - Anime Comics 3 - World Heroes Mission | Terminé | 0/1 | 0,00% |
+| 371 | 340 | My Hero Academia - Anime Comics 4 - You're Next | Terminé | 0/1 | 0,00% |
+| 372 | 374 | Pilgrim | Terminé | 0/1 | 0,00% |
+| 373 | 378 | Princesse Kilala | Terminé | 0/1 | 0,00% |
+| 374 | 383 | Que reste-t-il de nos rêves ? | Terminé | 0/1 | 0,00% |
+| 375 | 397 | Resident Evil - Marhawa Desire | Terminé | 0/1 | 0,00% |
+| 376 | 406 | Récit des 12 Légende - Mémoire de Tamat | Terminé | 0/1 | 0,00% |
+| 377 | 415 | Section 9 | Abandonné | 0/1 | 0,00% |
+| 378 | 418 | Seven Deadly Sins - Seven Days | Terminé | 0/1 | 0,00% |
+| 379 | 420 | Shadow of the Ring | Terminé | 0/1 | 0,00% |
+| 380 | 454 | Sword Art Online - Arc 1 - Aincrad | Terminé | 0/1 | 0,00% |
+| 381 | 455 | Sword Art Online - Arc 2 - Fairy Dance | Terminé | 0/1 | 0,00% |
+| 382 | 456 | Sword Art Online - Arc 3 - Phantom Bullet | Terminé | 0/1 | 0,00% |
+| 383 | 457 | Sword Art Online - Arc 4 - Calibur | Terminé | 0/1 | 0,00% |
+| 384 | 458 | Sword Art Online - Arc 5 - Mother's Rosario | Terminé | 0/1 | 0,00% |
+| 385 | 459 | Sword Art Online - Arc 6 - Project Alicization | Terminé | 0/1 | 0,00% |
+| 386 | 462 | Sword Art Online - Progressive Arc 2 : Transient Barcarolle | Terminé | 0/1 | 0,00% |
+| 387 | 463 | Sword Art Online - Progressive Arc 3 : Scherzo of Deep Night | Terminé | 0/1 | 0,00% |
+| 388 | 488 | The Lion in Manga Library | Terminé | 0/1 | 0,00% |
+| 389 | 497 | The Rising of Shield Hero - Artbook | Terminé | 0/1 | 0,00% |
+| 390 | 499 | The Stairway : Les Marches du Paradis | Terminé | 0/1 | 0,00% |
+| 391 | 517 | Tu n'as pas changé, Umino Senpai | Terminé | 0/1 | 0,00% |
+| 392 | 521 | Un été vers l'inconnu avec toi | Terminé | 0/1 | 0,00% |
+| 393 | 546 | Ying Yang Théorie | Terminé | 0/1 | 0,00% |
+| 394 | 573 | Warcraft - Le Puits Solaire | Terminé | 0/1 | 0,00% |
+| 395 | 617 | BB. Hell | Terminé | 0/1 | 0,00% |
+| 396 | 619 | Birdcage Castle | Terminé | 0/1 | 0,00% |
+| 397 | 624 | Conductor | Terminé | 0/1 | 0,00% |
 | 398 | 630 | Jusqu'à ce que je te tue | Terminé | 0/1 | 0,00% |
 | 399 | 633 | Meurtres dans le Décagone | Terminé | 0/1 | 0,00% |
 
