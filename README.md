@@ -12,15 +12,15 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 - Généré le : **2026-12-20 02:04 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `dee1b00378de038942bb4c03aed9e7830cdb48f5`
-- Taille : `7510958` octets
+- SHA1 git blob : `a0eb2d088e1e760610f177160fc61860c4eac0bd`
+- Taille : `7514489` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 57 | 10967 | 27504 | 39,87% |
+| Terminé / Abandonné | 399 | 57 | 10967 | 27531 | 39,84% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -217,60 +217,60 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 186 | 542 | World End Harem - After World | Terminé | 0/47 | 0,00% |
 | 187 | 580 | My Ghost | Terminé | 0/47 | 0,00% |
 | 188 | 643 | Scum's Wish | Terminé | 0/47 | 0,00% |
-| 189 | 564 | Erreur de destinataire | Terminé | 0/45 | 0,00% |
-| 190 | 565 | Étreinte nocturne | Terminé | 0/45 | 0,00% |
-| 191 | 137 | Du Mouvement de la Terre | Terminé | 0/44 | 0,00% |
-| 192 | 223 | JoJo's Bizarre Adventure - Part 1 - Phantom Blood | Terminé | 0/44 | 0,00% |
-| 193 | 180 | Chocola & Vanilla | Terminé | 0/43 | 0,00% |
-| 194 | 26 | Accel World | Terminé | 0/42 | 0,00% |
-| 195 | 602 | Vous Prendrez Bien une Tasse de Thé ? | Terminé | 0/42 | 0,00% |
-| 196 | 600 | Une Vie de Bureau Parfumée | Terminé | 0/41 | 0,00% |
-| 197 | 244 | Rosario + Vampire | Terminé | 0/40 | 0,00% |
-| 198 | 245 | The Testament of Sister New Devil | Terminé | 0/40 | 0,00% |
-| 199 | 570 | Invitation of the Mystic Messenger | Terminé | 0/40 | 0,00% |
-| 200 | 89 | Burn the House Down | Terminé | 0/39 | 0,00% |
-| 201 | 114 | DanMachi - La Légende des Famillias | Terminé | 0/37 | 0,00% |
-| 202 | 168 | Girlfriend Girlfriend | Terminé | 0/36 | 0,00% |
-| 203 | 431 | Somali et l'esprit de la forêt | Abandonné | 0/36 | 0,00% |
-| 204 | 313 | Love Mix-Up | Terminé | 0/35 | 0,00% |
-| 205 | 597 | Tu as Déjà vu un Fantôme ? | Terminé | 0/34 | 0,00% |
-| 206 | 264 | L'Anneau de Gygès | Terminé | 0/31 | 0,00% |
-| 207 | 561 | Disconnected from reality | Terminé | 0/31 | 0,00% |
-| 208 | 632 | Ma petite sœur est un chaton | Terminé | 0/30 | 0,00% |
-| 209 | 198 | Highschool of the Dead | Abandonné | 0/29 | 0,00% |
-| 210 | 529 | Valkyrie Apocalypse - La Légende de Lü Bu | Terminé | 0/29 | 0,00% |
-| 211 | 584 | Pourquoi m'a-t-il Tuée ? | Terminé | 0/29 | 0,00% |
-| 212 | 120 | Gosick | Terminé | 0/28 | 0,00% |
-| 213 | 203 | How to Make Delicious Coffee | Terminé | 0/28 | 0,00% |
-| 214 | 502 | The Testament of Sister New Devil - Storm! | Terminé | 0/28 | 0,00% |
-| 215 | 631 | Manhole | Terminé | 0/28 | 0,00% |
-| 216 | 295 | Les Cartographes | Terminé | 0/26 | 0,00% |
-| 217 | 651 | Jujutsu Kaisen Modulo | Terminé | 0/25 | 0,00% |
-| 218 | 549 | Zombie From Now On !! | Terminé | 0/24 | 0,00% |
-| 219 | 634 | Noise | Terminé | 0/23 | 0,00% |
-| 220 | 87 | Bungô Stray Dogs - BEAST | Terminé | 0/22 | 0,00% |
-| 221 | 366 | Orange | Terminé | 0/22 | 0,00% |
-| 222 | 637 | Prophecy | Terminé | 0/22 | 0,00% |
-| 223 | 148 | Fairy Girls | Terminé | 0/21 | 0,00% |
-| 224 | 331 | Mon destin... entre les mains des femmes | Terminé | 0/21 | 0,00% |
-| 225 | 595 | Tes Yeux sont aussi Jolis que le Ciel | Terminé | 0/21 | 0,00% |
-| 226 | 638 | Prophecy - The Copycat | Terminé | 0/21 | 0,00% |
-| 227 | 36 | Another | Terminé | 0/20 | 0,00% |
-| 228 | 64 | Black Bullet | Terminé | 0/20 | 0,00% |
-| 229 | 99 | Circée | Terminé | 0/20 | 0,00% |
-| 230 | 128 | Doubt | Terminé | 0/20 | 0,00% |
-| 231 | 288 | Le Quotidien d'une Épée Maudite | Terminé | 0/20 | 0,00% |
-| 232 | 343 | My Magical Girlfriend | Terminé | 0/20 | 0,00% |
-| 233 | 382 | Q [kou] | Terminé | 0/20 | 0,00% |
-| 234 | 385 | Rascal Does Not Dream of Bunny Girl Senpai | Terminé | 0/20 | 0,00% |
-| 235 | 389 | Re:Zero - 2e arc : Une semaine au manoir | Terminé | 0/20 | 0,00% |
-| 236 | 493 | The Reincarnated Swordmaster | Terminé | 0/20 | 0,00% |
-| 237 | 55 | B-Side | Terminé | 0/19 | 0,00% |
-| 238 | 68 | Black Torch | Terminé | 0/19 | 0,00% |
-| 239 | 186 | Gyo | Terminé | 0/19 | 0,00% |
-| 240 | 45 | Assassin's Creed - Blade of Shao Jun | Terminé | 0/18 | 0,00% |
-| 241 | 142 | Eirth, apprenti du Roi Démon ! | Terminé | 0/18 | 0,00% |
-| 242 | 146 | Erio and The Electric Doll | Terminé | 0/18 | 0,00% |
+| 189 | 146 | Erio and The Electric Doll | Terminé | 0/45 | 0,00% |
+| 190 | 564 | Erreur de destinataire | Terminé | 0/45 | 0,00% |
+| 191 | 565 | Étreinte nocturne | Terminé | 0/45 | 0,00% |
+| 192 | 137 | Du Mouvement de la Terre | Terminé | 0/44 | 0,00% |
+| 193 | 223 | JoJo's Bizarre Adventure - Part 1 - Phantom Blood | Terminé | 0/44 | 0,00% |
+| 194 | 180 | Chocola & Vanilla | Terminé | 0/43 | 0,00% |
+| 195 | 26 | Accel World | Terminé | 0/42 | 0,00% |
+| 196 | 602 | Vous Prendrez Bien une Tasse de Thé ? | Terminé | 0/42 | 0,00% |
+| 197 | 600 | Une Vie de Bureau Parfumée | Terminé | 0/41 | 0,00% |
+| 198 | 244 | Rosario + Vampire | Terminé | 0/40 | 0,00% |
+| 199 | 245 | The Testament of Sister New Devil | Terminé | 0/40 | 0,00% |
+| 200 | 570 | Invitation of the Mystic Messenger | Terminé | 0/40 | 0,00% |
+| 201 | 89 | Burn the House Down | Terminé | 0/39 | 0,00% |
+| 202 | 114 | DanMachi - La Légende des Famillias | Terminé | 0/37 | 0,00% |
+| 203 | 168 | Girlfriend Girlfriend | Terminé | 0/36 | 0,00% |
+| 204 | 431 | Somali et l'esprit de la forêt | Abandonné | 0/36 | 0,00% |
+| 205 | 313 | Love Mix-Up | Terminé | 0/35 | 0,00% |
+| 206 | 597 | Tu as Déjà vu un Fantôme ? | Terminé | 0/34 | 0,00% |
+| 207 | 264 | L'Anneau de Gygès | Terminé | 0/31 | 0,00% |
+| 208 | 561 | Disconnected from reality | Terminé | 0/31 | 0,00% |
+| 209 | 632 | Ma petite sœur est un chaton | Terminé | 0/30 | 0,00% |
+| 210 | 198 | Highschool of the Dead | Abandonné | 0/29 | 0,00% |
+| 211 | 529 | Valkyrie Apocalypse - La Légende de Lü Bu | Terminé | 0/29 | 0,00% |
+| 212 | 584 | Pourquoi m'a-t-il Tuée ? | Terminé | 0/29 | 0,00% |
+| 213 | 120 | Gosick | Terminé | 0/28 | 0,00% |
+| 214 | 203 | How to Make Delicious Coffee | Terminé | 0/28 | 0,00% |
+| 215 | 502 | The Testament of Sister New Devil - Storm! | Terminé | 0/28 | 0,00% |
+| 216 | 631 | Manhole | Terminé | 0/28 | 0,00% |
+| 217 | 295 | Les Cartographes | Terminé | 0/26 | 0,00% |
+| 218 | 651 | Jujutsu Kaisen Modulo | Terminé | 0/25 | 0,00% |
+| 219 | 549 | Zombie From Now On !! | Terminé | 0/24 | 0,00% |
+| 220 | 634 | Noise | Terminé | 0/23 | 0,00% |
+| 221 | 87 | Bungô Stray Dogs - BEAST | Terminé | 0/22 | 0,00% |
+| 222 | 366 | Orange | Terminé | 0/22 | 0,00% |
+| 223 | 637 | Prophecy | Terminé | 0/22 | 0,00% |
+| 224 | 148 | Fairy Girls | Terminé | 0/21 | 0,00% |
+| 225 | 331 | Mon destin... entre les mains des femmes | Terminé | 0/21 | 0,00% |
+| 226 | 595 | Tes Yeux sont aussi Jolis que le Ciel | Terminé | 0/21 | 0,00% |
+| 227 | 638 | Prophecy - The Copycat | Terminé | 0/21 | 0,00% |
+| 228 | 36 | Another | Terminé | 0/20 | 0,00% |
+| 229 | 64 | Black Bullet | Terminé | 0/20 | 0,00% |
+| 230 | 99 | Circée | Terminé | 0/20 | 0,00% |
+| 231 | 128 | Doubt | Terminé | 0/20 | 0,00% |
+| 232 | 288 | Le Quotidien d'une Épée Maudite | Terminé | 0/20 | 0,00% |
+| 233 | 343 | My Magical Girlfriend | Terminé | 0/20 | 0,00% |
+| 234 | 382 | Q [kou] | Terminé | 0/20 | 0,00% |
+| 235 | 385 | Rascal Does Not Dream of Bunny Girl Senpai | Terminé | 0/20 | 0,00% |
+| 236 | 389 | Re:Zero - 2e arc : Une semaine au manoir | Terminé | 0/20 | 0,00% |
+| 237 | 493 | The Reincarnated Swordmaster | Terminé | 0/20 | 0,00% |
+| 238 | 55 | B-Side | Terminé | 0/19 | 0,00% |
+| 239 | 68 | Black Torch | Terminé | 0/19 | 0,00% |
+| 240 | 186 | Gyo | Terminé | 0/19 | 0,00% |
+| 241 | 45 | Assassin's Creed - Blade of Shao Jun | Terminé | 0/18 | 0,00% |
+| 242 | 142 | Eirth, apprenti du Roi Démon ! | Terminé | 0/18 | 0,00% |
 | 243 | 326 | Mist Gear Blast | Terminé | 0/18 | 0,00% |
 | 244 | 350 | NieR:Automata Opération Pearl Harbor | Terminé | 0/18 | 0,00% |
 | 245 | 364 | Oneira | Terminé | 0/18 | 0,00% |
