@@ -12,15 +12,15 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 - Généré le : **2026-12-20 02:06 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `f16056f3388ba8ef2f7783292690b90f6ae272cb`
-- Taille : `7584229` octets
+- SHA1 git blob : `ef9a2522c637079393adf1748f615f253b5d0e6d`
+- Taille : `7584358` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 56 | 10967 | 28061 | 39,08% |
+| Terminé / Abandonné | 399 | 56 | 10967 | 28062 | 39,08% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -255,16 +255,16 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 224 | 637 | Prophecy | Terminé | 0/22 | 0,00% |
 | 225 | 148 | Fairy Girls | Terminé | 0/21 | 0,00% |
 | 226 | 331 | Mon destin... entre les mains des femmes | Terminé | 0/21 | 0,00% |
-| 227 | 595 | Tes Yeux sont aussi Jolis que le Ciel | Terminé | 0/21 | 0,00% |
-| 228 | 638 | Prophecy - The Copycat | Terminé | 0/21 | 0,00% |
-| 229 | 36 | Another | Terminé | 0/20 | 0,00% |
-| 230 | 64 | Black Bullet | Terminé | 0/20 | 0,00% |
-| 231 | 99 | Circée | Terminé | 0/20 | 0,00% |
-| 232 | 128 | Doubt | Terminé | 0/20 | 0,00% |
-| 233 | 288 | Le Quotidien d'une Épée Maudite | Terminé | 0/20 | 0,00% |
-| 234 | 343 | My Magical Girlfriend | Terminé | 0/20 | 0,00% |
-| 235 | 382 | Q [kou] | Terminé | 0/20 | 0,00% |
-| 236 | 385 | Rascal Does Not Dream of Bunny Girl Senpai | Terminé | 0/20 | 0,00% |
+| 227 | 385 | Rascal Does Not Dream of Bunny Girl Senpai | Terminé | 0/21 | 0,00% |
+| 228 | 595 | Tes Yeux sont aussi Jolis que le Ciel | Terminé | 0/21 | 0,00% |
+| 229 | 638 | Prophecy - The Copycat | Terminé | 0/21 | 0,00% |
+| 230 | 36 | Another | Terminé | 0/20 | 0,00% |
+| 231 | 64 | Black Bullet | Terminé | 0/20 | 0,00% |
+| 232 | 99 | Circée | Terminé | 0/20 | 0,00% |
+| 233 | 128 | Doubt | Terminé | 0/20 | 0,00% |
+| 234 | 288 | Le Quotidien d'une Épée Maudite | Terminé | 0/20 | 0,00% |
+| 235 | 343 | My Magical Girlfriend | Terminé | 0/20 | 0,00% |
+| 236 | 382 | Q [kou] | Terminé | 0/20 | 0,00% |
 | 237 | 389 | Re:Zero - 2e arc : Une semaine au manoir | Terminé | 0/20 | 0,00% |
 | 238 | 493 | The Reincarnated Swordmaster | Terminé | 0/20 | 0,00% |
 | 239 | 55 | B-Side | Terminé | 0/19 | 0,00% |
