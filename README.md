@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-20 01:22 UTC**
+- Généré le : **2026-12-20 01:23 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `7b12a1860b0e13796cda3348f6a7faa1b456295a`
-- Taille : `7481666` octets
+- SHA1 git blob : `8387263fa80235e8ab118ad2eab754cd609b2af3`
+- Taille : `7481793` octets
 - Entrées : **662**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 263 | 32 | 7173 | 22560 | 31,80% |
+| En cours | 263 | 32 | 7173 | 22561 | 31,79% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -473,8 +473,8 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 38 | 24 | AR/MS!! (Augmented Reality/Multiple Survive) | En cours | 10/14 | 71,43% |
 | 39 | 60 | Berserk | En cours | 256/386 | 66,32% |
 | 40 | 207 | I'm Standing on a Million Lives | En cours | 29/49 | 59,18% |
-| 41 | 659 | Fun with Music | En cours | 4/7 | 57,14% |
-| 42 | 613 | Alya Sometimes Hides Her Feelings in Russian | En cours | 33/64 | 51,56% |
+| 41 | 613 | Alya Sometimes Hides Her Feelings in Russian | En cours | 33/64 | 51,56% |
+| 42 | 659 | Fun with Music | En cours | 4/8 | 50,00% |
 | 43 | 472 | The Bugle Call | En cours | 19/46 | 41,30% |
 | 44 | 187 | HUNTER × HUNTER | En cours | 63/400 | 15,75% |
 | 45 | 620 | Blue Box | En cours | 6/248 | 2,42% |
