@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-19 11:44 UTC**
+- Généré le : **2026-12-20 01:21 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `adb3b2119286b36ff2ff9413ff0a402808ef5fb0`
-- Taille : `7481275` octets
+- SHA1 git blob : `09e0b0717a35e777f707420f5f198b8cc1be4aff`
+- Taille : `7481406` octets
 - Entrées : **662**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 58 | 10967 | 27428 | 39,98% |
-| En cours | 263 | 33 | 7173 | 22557 | 31,80% |
+| En cours | 263 | 33 | 7173 | 22558 | 31,80% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -521,7 +521,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 86 | 647 | Forever Level One | En cours | 0/126 | 0,00% |
 | 87 | 177 | Toilet-Bound Hanako-kun | En cours | 0/122 | 0,00% |
 | 88 | 381 | Pumpkin Night | En cours | 0/122 | 0,00% |
-| 89 | 122 | DEAD Tube | En cours | 0/120 | 0,00% |
+| 89 | 122 | DEAD Tube | En cours | 0/121 | 0,00% |
 | 90 | 329 | Moi, quand je me reincarne en Slime | En cours | 0/120 | 0,00% |
 | 91 | 398 | Returned by the king | En cours | 0/117 | 0,00% |
 | 92 | 246 | Killer Peter | En cours | 0/116 | 0,00% |
