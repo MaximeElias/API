@@ -10,17 +10,17 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-20 02:09 UTC**
+- Généré le : **2026-12-20 02:10 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `5c2a477a4b83565f03c3582e6e4431713ae78370`
-- Taille : `7614002` octets
+- SHA1 git blob : `cbd7405372128ef23738e2cef9e303910e2505ad`
+- Taille : `7614131` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 56 | 10967 | 28288 | 38,77% |
+| Terminé / Abandonné | 399 | 56 | 10967 | 28289 | 38,77% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -209,7 +209,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 178 | 14 | 7FATES: CHAKHO | Terminé | 0/53 | 0,00% |
 | 179 | 390 | Re:Zero - 3e arc : Truth of Zero | Terminé | 0/53 | 0,00% |
 | 180 | 185 | GUNNM | Terminé | 0/52 | 0,00% |
-| 181 | 626 | Heart Gear | Terminé | 0/51 | 0,00% |
+| 181 | 626 | Heart Gear | Terminé | 0/52 | 0,00% |
 | 182 | 237 | Anoblie un Beau Matin | Terminé | 0/50 | 0,00% |
 | 183 | 553 | Bear Care | Terminé | 0/50 | 0,00% |
 | 184 | 557 | Cheffe, ne mets pas ce rouge à lèvres | Terminé | 0/50 | 0,00% |
