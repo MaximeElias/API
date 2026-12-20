@@ -12,15 +12,15 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 - Généré le : **2026-12-20 02:07 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `ede754b5e114de0e9bf580c1c756196e2cb1fee7`
-- Taille : `7604505` octets
+- SHA1 git blob : `a678041a73cadc10a958e14a8ef7958b65b6392e`
+- Taille : `7605666` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 56 | 10967 | 28215 | 38,87% |
+| Terminé / Abandonné | 399 | 56 | 10967 | 28224 | 38,86% |
 | En cours | 263 | 32 | 7173 | 22702 | 31,60% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -306,100 +306,100 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 275 | 267 | L'Attaque des Titans - Lost Girl | Terminé | 0/10 | 0,00% |
 | 276 | 328 | Miurizuma | Terminé | 0/10 | 0,00% |
 | 277 | 359 | Odàn : Brèves du pays d'Ymyl | Terminé | 0/10 | 0,00% |
-| 278 | 464 | Sword Art Online - Progressive Arc 4 : Golden Rule Canon | Terminé | 0/10 | 0,00% |
-| 279 | 567 | Histoires de cauchemar 2020 | Terminé | 0/10 | 0,00% |
-| 280 | 582 | No More Princes | Terminé | 0/10 | 0,00% |
-| 281 | 16 | 9 Lives Man – Un amour à sens unique | Terminé | 0/9 | 0,00% |
-| 282 | 44 | Asmudov | Terminé | 0/9 | 0,00% |
-| 283 | 293 | Les Amis du Soir | Terminé | 0/9 | 0,00% |
-| 284 | 548 | Your Name | Terminé | 0/9 | 0,00% |
-| 285 | 57 | Badducks | Terminé | 0/8 | 0,00% |
-| 286 | 82 | Bota Bota | Terminé | 0/8 | 0,00% |
-| 287 | 206 | I Want To Try It Again. | Terminé | 0/8 | 0,00% |
-| 288 | 266 | L'Attaque des Titans - Birth of Livaï | Terminé | 0/8 | 0,00% |
-| 289 | 403 | Rosetta | Terminé | 0/8 | 0,00% |
-| 290 | 539 | Witch and Hound | Terminé | 0/8 | 0,00% |
-| 291 | 161 | Fragment d'espoir | Terminé | 0/7 | 0,00% |
-| 292 | 167 | Gestalt | Terminé | 0/7 | 0,00% |
-| 293 | 302 | Les Survivants d'Ormélion | Terminé | 0/7 | 0,00% |
-| 294 | 346 | Neeting Life | Terminé | 0/7 | 0,00% |
-| 295 | 372 | Peach Boy Riverside | Terminé | 0/7 | 0,00% |
-| 296 | 653 | Lullaby of the Untamed | Terminé | 0/7 | 0,00% |
-| 297 | 103 | Comment en finir avec son ex | Terminé | 0/6 | 0,00% |
-| 298 | 125 | Death Note Short Stories | Terminé | 0/6 | 0,00% |
-| 299 | 269 | L'Indicible | Terminé | 0/6 | 0,00% |
-| 300 | 644 | Scum's Wish Décor | Terminé | 0/6 | 0,00% |
-| 301 | 48 | Assassin's Creed Valhalla | Terminé | 0/5 | 0,00% |
-| 302 | 98 | Chitose | Terminé | 0/5 | 0,00% |
-| 303 | 139 | Earth Expansion | Terminé | 0/5 | 0,00% |
-| 304 | 151 | Fall in love with spring | Terminé | 0/5 | 0,00% |
-| 305 | 275 | La Grossesse de M. Hiyama | Terminé | 0/5 | 0,00% |
-| 306 | 318 | Magister l'école à l'hôpital | Terminé | 0/5 | 0,00% |
-| 307 | 574 | Taro Miyao Adopte un Chat ?! | Terminé | 0/5 | 0,00% |
-| 308 | 639 | Rendez-vous sous la pluie | Terminé | 0/5 | 0,00% |
-| 309 | 640 | Reset | Terminé | 0/5 | 0,00% |
-| 310 | 50 | Au début de la fin du monde | Terminé | 0/4 | 0,00% |
-| 311 | 105 | Crazy Food Truck | Terminé | 0/4 | 0,00% |
-| 312 | 156 | Fleur de Jasmin Étoilé | Terminé | 0/4 | 0,00% |
-| 313 | 169 | Gizmo Riser | Terminé | 0/4 | 0,00% |
-| 314 | 199 | Himejima et moi | Terminé | 0/4 | 0,00% |
-| 315 | 227 | Jujutsu Kaisen - l'école d'exorcisme de Tokyo | Terminé | 0/4 | 0,00% |
-| 316 | 298 | Les Héritiers d'Agïone | Terminé | 0/4 | 0,00% |
-| 317 | 354 | Nos premiers pas | Terminé | 0/4 | 0,00% |
-| 318 | 205 | Héroïques Short Stories | Terminé | 0/3 | 0,00% |
-| 319 | 305 | The Isolated Zone | Terminé | 0/3 | 0,00% |
-| 320 | 627 | Hell's Kitchen | Terminé | 0/3 | 0,00% |
-| 321 | 74 | Céline, une vie parisienne | Terminé | 0/2 | 0,00% |
-| 322 | 13 | 5 minutes avant le dernier train | Terminé | 0/1 | 0,00% |
-| 323 | 27 | Adieu Eri | Terminé | 0/1 | 0,00% |
-| 324 | 30 | Akira | Terminé | 0/1 | 0,00% |
-| 325 | 31 | Alice au pays des ordures | Terminé | 0/1 | 0,00% |
-| 326 | 53 | Azalea et les Anneaux de Dyson | Terminé | 0/1 | 0,00% |
-| 327 | 54 | Azhel Project | Abandonné | 0/1 | 0,00% |
-| 328 | 59 | Be Eternal | Abandonné | 0/1 | 0,00% |
-| 329 | 66 | Black Pearl | Abandonné | 0/1 | 0,00% |
-| 330 | 88 | Bungô Stray Dogs - Dazai, Chûya, 15 ans | Terminé | 0/1 | 0,00% |
-| 331 | 94 | Cautious Hero | Terminé | 0/1 | 0,00% |
-| 332 | 100 | Citrus | Terminé | 0/1 | 0,00% |
-| 333 | 106 | Crescent Moon, Dance With the Monster | Terminé | 0/1 | 0,00% |
-| 334 | 107 | Crispy 2052 | Terminé | 0/1 | 0,00% |
-| 335 | 109 | Cyclic | Terminé | 0/1 | 0,00% |
-| 336 | 133 | Dragon Ball Super - Broly | Terminé | 0/1 | 0,00% |
-| 337 | 145 | Enfant des Abysses | Terminé | 0/1 | 0,00% |
-| 338 | 152 | Fatale Fiancée | Terminé | 0/1 | 0,00% |
-| 339 | 153 | Fate/Zero | Terminé | 0/1 | 0,00% |
-| 340 | 159 | Fork in the road | Terminé | 0/1 | 0,00% |
-| 341 | 182 | Grigio e Gatto | Terminé | 0/1 | 0,00% |
-| 342 | 196 | Higanjima | Terminé | 0/1 | 0,00% |
-| 343 | 200 | Honetsugi, marchand d'os | Terminé | 0/1 | 0,00% |
-| 344 | 204 | Héléna & Mr. Wolf | Terminé | 0/1 | 0,00% |
-| 345 | 211 | Ifrit, les mers de sable | Terminé | 0/1 | 0,00% |
-| 346 | 212 | Immortalité et Châtiment | Terminé | 0/1 | 0,00% |
-| 347 | 216 | Influenceurs | Abandonné | 0/1 | 0,00% |
-| 348 | 242 | Kill la Kill | Terminé | 0/1 | 0,00% |
-| 349 | 250 | Bokutachi no Remake | Terminé | 0/1 | 0,00% |
-| 350 | 254 | Rosario + Vampire Saison II | Terminé | 0/1 | 0,00% |
-| 351 | 256 | JoJo's Bizarre Adventure - Part 5 - Golden Wind | Terminé | 0/1 | 0,00% |
-| 352 | 271 | La 13e Piste | Terminé | 0/1 | 0,00% |
-| 353 | 278 | La Sainte Déchu et son Fervant Protecteur | Terminé | 0/1 | 0,00% |
-| 354 | 281 | La naissance d'une chevaleresse | Terminé | 0/1 | 0,00% |
-| 355 | 283 | Le Fauve des nuées - Le Gardien des temps anciens | Terminé | 0/1 | 0,00% |
-| 356 | 312 | Look Back | Terminé | 0/1 | 0,00% |
-| 357 | 315 | Légères sur le dancefloor | Terminé | 0/1 | 0,00% |
-| 358 | 323 | Migi et Dali | Terminé | 0/1 | 0,00% |
-| 359 | 327 | Mitsy et les cristaux du mon Fuji | Terminé | 0/1 | 0,00% |
-| 360 | 330 | Mon Voisin Totoro | Terminé | 0/1 | 0,00% |
-| 361 | 335 | My Dear Detective | Terminé | 0/1 | 0,00% |
-| 362 | 337 | My Hero Academia - Anime Comics 1 - Two Heroes | Terminé | 0/1 | 0,00% |
-| 363 | 338 | My Hero Academia - Anime Comics 2 - Heroes Rising | Terminé | 0/1 | 0,00% |
-| 364 | 339 | My Hero Academia - Anime Comics 3 - World Heroes Mission | Terminé | 0/1 | 0,00% |
-| 365 | 340 | My Hero Academia - Anime Comics 4 - You're Next | Terminé | 0/1 | 0,00% |
-| 366 | 374 | Pilgrim | Terminé | 0/1 | 0,00% |
-| 367 | 378 | Princesse Kilala | Terminé | 0/1 | 0,00% |
-| 368 | 383 | Que reste-t-il de nos rêves ? | Terminé | 0/1 | 0,00% |
-| 369 | 397 | Resident Evil - Marhawa Desire | Terminé | 0/1 | 0,00% |
-| 370 | 406 | Récit des 12 Légende - Mémoire de Tamat | Terminé | 0/1 | 0,00% |
-| 371 | 413 | Second summer, never see you again | Terminé | 0/1 | 0,00% |
+| 278 | 413 | Second summer, never see you again | Terminé | 0/10 | 0,00% |
+| 279 | 464 | Sword Art Online - Progressive Arc 4 : Golden Rule Canon | Terminé | 0/10 | 0,00% |
+| 280 | 567 | Histoires de cauchemar 2020 | Terminé | 0/10 | 0,00% |
+| 281 | 582 | No More Princes | Terminé | 0/10 | 0,00% |
+| 282 | 16 | 9 Lives Man – Un amour à sens unique | Terminé | 0/9 | 0,00% |
+| 283 | 44 | Asmudov | Terminé | 0/9 | 0,00% |
+| 284 | 293 | Les Amis du Soir | Terminé | 0/9 | 0,00% |
+| 285 | 548 | Your Name | Terminé | 0/9 | 0,00% |
+| 286 | 57 | Badducks | Terminé | 0/8 | 0,00% |
+| 287 | 82 | Bota Bota | Terminé | 0/8 | 0,00% |
+| 288 | 206 | I Want To Try It Again. | Terminé | 0/8 | 0,00% |
+| 289 | 266 | L'Attaque des Titans - Birth of Livaï | Terminé | 0/8 | 0,00% |
+| 290 | 403 | Rosetta | Terminé | 0/8 | 0,00% |
+| 291 | 539 | Witch and Hound | Terminé | 0/8 | 0,00% |
+| 292 | 161 | Fragment d'espoir | Terminé | 0/7 | 0,00% |
+| 293 | 167 | Gestalt | Terminé | 0/7 | 0,00% |
+| 294 | 302 | Les Survivants d'Ormélion | Terminé | 0/7 | 0,00% |
+| 295 | 346 | Neeting Life | Terminé | 0/7 | 0,00% |
+| 296 | 372 | Peach Boy Riverside | Terminé | 0/7 | 0,00% |
+| 297 | 653 | Lullaby of the Untamed | Terminé | 0/7 | 0,00% |
+| 298 | 103 | Comment en finir avec son ex | Terminé | 0/6 | 0,00% |
+| 299 | 125 | Death Note Short Stories | Terminé | 0/6 | 0,00% |
+| 300 | 269 | L'Indicible | Terminé | 0/6 | 0,00% |
+| 301 | 644 | Scum's Wish Décor | Terminé | 0/6 | 0,00% |
+| 302 | 48 | Assassin's Creed Valhalla | Terminé | 0/5 | 0,00% |
+| 303 | 98 | Chitose | Terminé | 0/5 | 0,00% |
+| 304 | 139 | Earth Expansion | Terminé | 0/5 | 0,00% |
+| 305 | 151 | Fall in love with spring | Terminé | 0/5 | 0,00% |
+| 306 | 275 | La Grossesse de M. Hiyama | Terminé | 0/5 | 0,00% |
+| 307 | 318 | Magister l'école à l'hôpital | Terminé | 0/5 | 0,00% |
+| 308 | 574 | Taro Miyao Adopte un Chat ?! | Terminé | 0/5 | 0,00% |
+| 309 | 639 | Rendez-vous sous la pluie | Terminé | 0/5 | 0,00% |
+| 310 | 640 | Reset | Terminé | 0/5 | 0,00% |
+| 311 | 50 | Au début de la fin du monde | Terminé | 0/4 | 0,00% |
+| 312 | 105 | Crazy Food Truck | Terminé | 0/4 | 0,00% |
+| 313 | 156 | Fleur de Jasmin Étoilé | Terminé | 0/4 | 0,00% |
+| 314 | 169 | Gizmo Riser | Terminé | 0/4 | 0,00% |
+| 315 | 199 | Himejima et moi | Terminé | 0/4 | 0,00% |
+| 316 | 227 | Jujutsu Kaisen - l'école d'exorcisme de Tokyo | Terminé | 0/4 | 0,00% |
+| 317 | 298 | Les Héritiers d'Agïone | Terminé | 0/4 | 0,00% |
+| 318 | 354 | Nos premiers pas | Terminé | 0/4 | 0,00% |
+| 319 | 205 | Héroïques Short Stories | Terminé | 0/3 | 0,00% |
+| 320 | 305 | The Isolated Zone | Terminé | 0/3 | 0,00% |
+| 321 | 627 | Hell's Kitchen | Terminé | 0/3 | 0,00% |
+| 322 | 74 | Céline, une vie parisienne | Terminé | 0/2 | 0,00% |
+| 323 | 13 | 5 minutes avant le dernier train | Terminé | 0/1 | 0,00% |
+| 324 | 27 | Adieu Eri | Terminé | 0/1 | 0,00% |
+| 325 | 30 | Akira | Terminé | 0/1 | 0,00% |
+| 326 | 31 | Alice au pays des ordures | Terminé | 0/1 | 0,00% |
+| 327 | 53 | Azalea et les Anneaux de Dyson | Terminé | 0/1 | 0,00% |
+| 328 | 54 | Azhel Project | Abandonné | 0/1 | 0,00% |
+| 329 | 59 | Be Eternal | Abandonné | 0/1 | 0,00% |
+| 330 | 66 | Black Pearl | Abandonné | 0/1 | 0,00% |
+| 331 | 88 | Bungô Stray Dogs - Dazai, Chûya, 15 ans | Terminé | 0/1 | 0,00% |
+| 332 | 94 | Cautious Hero | Terminé | 0/1 | 0,00% |
+| 333 | 100 | Citrus | Terminé | 0/1 | 0,00% |
+| 334 | 106 | Crescent Moon, Dance With the Monster | Terminé | 0/1 | 0,00% |
+| 335 | 107 | Crispy 2052 | Terminé | 0/1 | 0,00% |
+| 336 | 109 | Cyclic | Terminé | 0/1 | 0,00% |
+| 337 | 133 | Dragon Ball Super - Broly | Terminé | 0/1 | 0,00% |
+| 338 | 145 | Enfant des Abysses | Terminé | 0/1 | 0,00% |
+| 339 | 152 | Fatale Fiancée | Terminé | 0/1 | 0,00% |
+| 340 | 153 | Fate/Zero | Terminé | 0/1 | 0,00% |
+| 341 | 159 | Fork in the road | Terminé | 0/1 | 0,00% |
+| 342 | 182 | Grigio e Gatto | Terminé | 0/1 | 0,00% |
+| 343 | 196 | Higanjima | Terminé | 0/1 | 0,00% |
+| 344 | 200 | Honetsugi, marchand d'os | Terminé | 0/1 | 0,00% |
+| 345 | 204 | Héléna & Mr. Wolf | Terminé | 0/1 | 0,00% |
+| 346 | 211 | Ifrit, les mers de sable | Terminé | 0/1 | 0,00% |
+| 347 | 212 | Immortalité et Châtiment | Terminé | 0/1 | 0,00% |
+| 348 | 216 | Influenceurs | Abandonné | 0/1 | 0,00% |
+| 349 | 242 | Kill la Kill | Terminé | 0/1 | 0,00% |
+| 350 | 250 | Bokutachi no Remake | Terminé | 0/1 | 0,00% |
+| 351 | 254 | Rosario + Vampire Saison II | Terminé | 0/1 | 0,00% |
+| 352 | 256 | JoJo's Bizarre Adventure - Part 5 - Golden Wind | Terminé | 0/1 | 0,00% |
+| 353 | 271 | La 13e Piste | Terminé | 0/1 | 0,00% |
+| 354 | 278 | La Sainte Déchu et son Fervant Protecteur | Terminé | 0/1 | 0,00% |
+| 355 | 281 | La naissance d'une chevaleresse | Terminé | 0/1 | 0,00% |
+| 356 | 283 | Le Fauve des nuées - Le Gardien des temps anciens | Terminé | 0/1 | 0,00% |
+| 357 | 312 | Look Back | Terminé | 0/1 | 0,00% |
+| 358 | 315 | Légères sur le dancefloor | Terminé | 0/1 | 0,00% |
+| 359 | 323 | Migi et Dali | Terminé | 0/1 | 0,00% |
+| 360 | 327 | Mitsy et les cristaux du mon Fuji | Terminé | 0/1 | 0,00% |
+| 361 | 330 | Mon Voisin Totoro | Terminé | 0/1 | 0,00% |
+| 362 | 335 | My Dear Detective | Terminé | 0/1 | 0,00% |
+| 363 | 337 | My Hero Academia - Anime Comics 1 - Two Heroes | Terminé | 0/1 | 0,00% |
+| 364 | 338 | My Hero Academia - Anime Comics 2 - Heroes Rising | Terminé | 0/1 | 0,00% |
+| 365 | 339 | My Hero Academia - Anime Comics 3 - World Heroes Mission | Terminé | 0/1 | 0,00% |
+| 366 | 340 | My Hero Academia - Anime Comics 4 - You're Next | Terminé | 0/1 | 0,00% |
+| 367 | 374 | Pilgrim | Terminé | 0/1 | 0,00% |
+| 368 | 378 | Princesse Kilala | Terminé | 0/1 | 0,00% |
+| 369 | 383 | Que reste-t-il de nos rêves ? | Terminé | 0/1 | 0,00% |
+| 370 | 397 | Resident Evil - Marhawa Desire | Terminé | 0/1 | 0,00% |
+| 371 | 406 | Récit des 12 Légende - Mémoire de Tamat | Terminé | 0/1 | 0,00% |
 | 372 | 415 | Section 9 | Abandonné | 0/1 | 0,00% |
 | 373 | 418 | Seven Deadly Sins - Seven Days | Terminé | 0/1 | 0,00% |
 | 374 | 420 | Shadow of the Ring | Terminé | 0/1 | 0,00% |
