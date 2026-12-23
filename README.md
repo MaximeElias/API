@@ -12,8 +12,8 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 - Généré le : **2026-12-23 17:29 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `e9ffbf91c01a5eaeebc9bf9b6fe0b38e2594118d`
-- Taille : `7619798` octets
+- SHA1 git blob : `d3c9f74b85e3269e52a986c788e153f2ce69c8d4`
+- Taille : `7619929` octets
 - Entrées : **662**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 56 | 10967 | 28323 | 38,72% |
-| En cours | 263 | 32 | 7173 | 22711 | 31,58% |
+| En cours | 263 | 32 | 7173 | 22712 | 31,58% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -508,7 +508,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 73 | 342 | My Lovely Bodyguard | En cours | 0/165 | 0,00% |
 | 74 | 506 | The World After the Fall | En cours | 0/164 | 0,00% |
 | 75 | 544 | World's Strongest Troll | En cours | 0/160 | 0,00% |
-| 76 | 384 | Radiant | En cours | 0/154 | 0,00% |
+| 76 | 384 | Radiant | En cours | 0/155 | 0,00% |
 | 77 | 108 | Cursed Princess Club | En cours | 0/152 | 0,00% |
 | 78 | 232 | Une Romance Fantastique Typique | En cours | 0/152 | 0,00% |
 | 79 | 615 | The Brave Wish Revenging | En cours | 0/146 | 0,00% |
