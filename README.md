@@ -12,8 +12,8 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 - Généré le : **2026-12-23 17:29 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `d3c9f74b85e3269e52a986c788e153f2ce69c8d4`
-- Taille : `7619929` octets
+- SHA1 git blob : `2c1870a53462f5e249f87ae05d36bc1cd79801d1`
+- Taille : `7620058` octets
 - Entrées : **662**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 56 | 10967 | 28323 | 38,72% |
-| En cours | 263 | 32 | 7173 | 22712 | 31,58% |
+| En cours | 263 | 32 | 7173 | 22713 | 31,58% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -546,9 +546,9 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 111 | 519 | Tôgen Anki - La Légende du Sang Maudit | En cours | 0/87 | 0,00% |
 | 112 | 229 | Kagurabachi | En cours | 0/85 | 0,00% |
 | 113 | 317 | Magical Girl Holy Shit | En cours | 0/85 | 0,00% |
-| 114 | 40 | Archdemon's Dilemma | En cours | 0/76 | 0,00% |
-| 115 | 622 | Choujin X | En cours | 0/76 | 0,00% |
-| 116 | 655 | Three Sisters in Love with You | En cours | 0/76 | 0,00% |
+| 114 | 655 | Three Sisters in Love with You | En cours | 0/77 | 0,00% |
+| 115 | 40 | Archdemon's Dilemma | En cours | 0/76 | 0,00% |
+| 116 | 622 | Choujin X | En cours | 0/76 | 0,00% |
 | 117 | 61 | Berserk of Gluttony | En cours | 0/75 | 0,00% |
 | 118 | 433 | Sounds of Life | En cours | 0/74 | 0,00% |
 | 119 | 540 | Witches' War | En cours | 0/73 | 0,00% |
