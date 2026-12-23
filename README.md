@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-23 17:44 UTC**
+- Généré le : **2026-12-23 18:00 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `7f93328b13a0450b8bc2cff907a31773f8a2052f`
-- Taille : `7623778` octets
+- SHA1 git blob : `756a3d68a2c55168e0fa68294e375fec23edb1ad`
+- Taille : `7624040` octets
 - Entrées : **662**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 56 | 10967 | 28327 | 38,72% |
-| En cours | 263 | 32 | 7173 | 22735 | 31,55% |
+| En cours | 263 | 32 | 7173 | 22737 | 31,55% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -511,7 +511,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 76 | 384 | Radiant | En cours | 0/155 | 0,00% |
 | 77 | 108 | Cursed Princess Club | En cours | 0/152 | 0,00% |
 | 78 | 232 | Une Romance Fantastique Typique | En cours | 0/152 | 0,00% |
-| 79 | 615 | The Brave Wish Revenging | En cours | 0/146 | 0,00% |
+| 79 | 615 | The Brave Wish Revenging | En cours | 0/148 | 0,00% |
 | 80 | 262 | Konosuba : Sois Béni Monde Merveilleux ! | En cours | 0/142 | 0,00% |
 | 81 | 291 | Les 100 petites amies qui t'aiiiment à en mourir | En cours | 0/140 | 0,00% |
 | 82 | 475 | The Dungeon Cleaning Life of a Once Genius Hunter | En cours | 0/140 | 0,00% |
