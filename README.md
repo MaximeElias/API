@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-23 18:06 UTC**
+- Généré le : **2026-12-23 18:42 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `3a35f86214f53c6681eba1239ce218bb834bf8f7`
-- Taille : `7672342` octets
+- SHA1 git blob : `ad7e8398f06faa23c52dca7563aedbe51b013b90`
+- Taille : `7672600` octets
 - Entrées : **663**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 56 | 10967 | 28327 | 38,72% |
-| En cours | 264 | 31 | 7173 | 23081 | 31,08% |
+| En cours | 264 | 31 | 7173 | 23083 | 31,07% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -466,8 +466,8 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 31 | 604 | Undark | En cours | 5/5 | 100,00% |
 | 32 | 652 | Farming Life in Another World | En cours | 325/326 | 99,69% |
 | 33 | 661 | Elles + moi sous le même toit | En cours | 79/80 | 98,75% |
-| 34 | 442 | Unnamed Memory | En cours | 56/58 | 96,55% |
-| 35 | 656 | Made in Abyss | En cours | 71/74 | 95,95% |
+| 34 | 656 | Made in Abyss | En cours | 71/74 | 95,95% |
+| 35 | 442 | Unnamed Memory | En cours | 56/60 | 93,33% |
 | 36 | 614 | Now That We Draw | En cours | 62/67 | 92,54% |
 | 37 | 1 | #DRCL Midnight Children | En cours | 49/62 | 79,03% |
 | 38 | 24 | AR/MS!! (Augmented Reality/Multiple Survive) | En cours | 10/14 | 71,43% |
