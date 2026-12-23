@@ -10,17 +10,17 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-23 17:30 UTC**
+- Généré le : **2026-12-23 17:38 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `3f3dc0829c77cd180974dad538be7962092de808`
-- Taille : `7620187` octets
+- SHA1 git blob : `f43d3d71f3d80fcf1dc753d6dde507d1f97373ed`
+- Taille : `7620809` octets
 - Entrées : **662**
 
 ## Résumé
 
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
-| Terminé / Abandonné | 399 | 56 | 10967 | 28323 | 38,72% |
+| Terminé / Abandonné | 399 | 56 | 10967 | 28327 | 38,72% |
 | En cours | 263 | 32 | 7173 | 22714 | 31,58% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
@@ -181,13 +181,13 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 150 | 581 | Nice To Meet You | Terminé | 0/78 | 0,00% |
 | 151 | 409 | Sa Majesté l'Idol | Terminé | 0/75 | 0,00% |
 | 152 | 591 | Seule toi me Vois | Terminé | 0/73 | 0,00% |
-| 153 | 117 | Dark Moon: The Blood Altar | Terminé | 0/71 | 0,00% |
-| 154 | 240 | Kill Blue | Terminé | 0/70 | 0,00% |
-| 155 | 500 | The Star Seekers | Terminé | 0/70 | 0,00% |
-| 156 | 224 | JoJo's Bizarre Adventure - Part 2 - Battle Tendency | Terminé | 0/69 | 0,00% |
-| 157 | 410 | Sacrificial Vote | Terminé | 0/69 | 0,00% |
-| 158 | 599 | Une Seconde Chance | Terminé | 0/69 | 0,00% |
-| 159 | 101 | Classroom of the Elite | Terminé | 0/68 | 0,00% |
+| 153 | 101 | Classroom of the Elite | Terminé | 0/72 | 0,00% |
+| 154 | 117 | Dark Moon: The Blood Altar | Terminé | 0/71 | 0,00% |
+| 155 | 240 | Kill Blue | Terminé | 0/70 | 0,00% |
+| 156 | 500 | The Star Seekers | Terminé | 0/70 | 0,00% |
+| 157 | 224 | JoJo's Bizarre Adventure - Part 2 - Battle Tendency | Terminé | 0/69 | 0,00% |
+| 158 | 410 | Sacrificial Vote | Terminé | 0/69 | 0,00% |
+| 159 | 599 | Une Seconde Chance | Terminé | 0/69 | 0,00% |
 | 160 | 593 | Straight F Witch | Terminé | 0/67 | 0,00% |
 | 161 | 316 | Ma Sorcière à moi | Terminé | 0/64 | 0,00% |
 | 162 | 601 | Vilaine Fiancée du Prince | Terminé | 0/64 | 0,00% |
