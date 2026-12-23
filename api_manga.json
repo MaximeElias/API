@@ -116045,7 +116045,50 @@
             },
             {
                 "number": 6,
-                "chapters": []
+                "chapters": [
+                    {
+                        "number": 16,
+                        "name": "Chapitre 16"
+                    },
+                    {
+                        "number": 17,
+                        "name": "Chapitre 17"
+                    },
+                    {
+                        "number": 18,
+                        "name": "Chapitre 18"
+                    }
+                ]
+            },
+            {
+                "number": 7,
+                "chapters": [
+                    {
+                        "number": 19,
+                        "name": "Chapitre 19"
+                    },
+                    {
+                        "number": 20,
+                        "name": "Chapitre 20"
+                    },
+                    {
+                        "number": 21,
+                        "name": "Chapitre 21"
+                    }
+                ]
+            },
+            {
+                "number": 8,
+                "chapters": [
+                    {
+                        "number": 22,
+                        "name": "Chapitre 22"
+                    },
+                    {
+                        "number": 23,
+                        "name": "Chapitre 23"
+                    }
+                ]
             }
         ]
     },
