@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-20 02:10 UTC**
+- Généré le : **2026-12-23 17:29 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `0b3ebb492f27f2a05317fbb3fdb8486c2e452387`
-- Taille : `7618621` octets
+- SHA1 git blob : `e9ffbf91c01a5eaeebc9bf9b6fe0b38e2594118d`
+- Taille : `7619798` octets
 - Entrées : **662**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 56 | 10967 | 28323 | 38,72% |
-| En cours | 263 | 32 | 7173 | 22702 | 31,60% |
+| En cours | 263 | 32 | 7173 | 22711 | 31,58% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -615,60 +615,60 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 180 | 274 | La Gardienne des concubines | En cours | 0/11 | 0,00% |
 | 181 | 404 | Run to Heaven | En cours | 0/11 | 0,00% |
 | 182 | 135 | DreaMaker | En cours | 0/10 | 0,00% |
-| 183 | 344 | Mynoghra - Annonciateur de l'apocalypse | En cours | 0/10 | 0,00% |
-| 184 | 353 | No Game no Life - Saison 2 - Eastern Association | En cours | 0/10 | 0,00% |
-| 185 | 447 | Step by step Sara | En cours | 0/10 | 0,00% |
-| 186 | 533 | Wakfu - La Grande Vague | En cours | 0/10 | 0,00% |
-| 187 | 551 | Übel Blatt II - L'Ordre du Roi Défunt | En cours | 0/9 | 0,00% |
-| 188 | 47 | Assassin's Creed Shadows - Les légendes d'Iga | En cours | 0/8 | 0,00% |
-| 189 | 494 | The Reincarnation of The Strongest Exorcist in Another World | En cours | 0/8 | 0,00% |
-| 190 | 649 | I Couldn’t Draw It, so I Tried Doing It | En cours | 0/8 | 0,00% |
-| 191 | 166 | Gaia Heroes | En cours | 0/7 | 0,00% |
-| 192 | 303 | Les Torches d'Arkylon | En cours | 0/7 | 0,00% |
-| 193 | 603 | Agents of the Four Seasons - La danse du printemps | En cours | 0/7 | 0,00% |
-| 194 | 629 | Zange | En cours | 0/7 | 0,00% |
-| 195 | 130 | Dragon & Caméléon | En cours | 0/6 | 0,00% |
-| 196 | 279 | La Voleuse de Lumière | En cours | 0/6 | 0,00% |
-| 197 | 285 | Le Pacte millénaire | En cours | 0/6 | 0,00% |
-| 198 | 320 | Mangass | En cours | 0/6 | 0,00% |
-| 199 | 379 | Profession Héros | En cours | 0/6 | 0,00% |
-| 200 | 395 | Rent-a-(really-Shy)-Girlfriend | En cours | 0/6 | 0,00% |
-| 201 | 414 | Sans Fond | En cours | 0/6 | 0,00% |
-| 202 | 490 | The Most Notorious Talker | En cours | 0/6 | 0,00% |
-| 203 | 118 | Dark Souls Redemption | En cours | 0/5 | 0,00% |
-| 204 | 213 | In Her World | En cours | 0/5 | 0,00% |
-| 205 | 300 | Les Prisonniers du Rêve | En cours | 0/5 | 0,00% |
-| 206 | 480 | Zombie Hide Sex | En cours | 0/5 | 0,00% |
-| 207 | 487 | The Legende of Kameron | En cours | 0/5 | 0,00% |
-| 208 | 609 | Ma Vie Tranquille de Forgeron dans un Autre Monde | En cours | 0/5 | 0,00% |
-| 209 | 111 | DOGA of the Great Arch | En cours | 0/4 | 0,00% |
-| 210 | 190 | Harem in the Fantasy World Dungeon | En cours | 0/4 | 0,00% |
-| 211 | 220 | Iwamoto Senpai | En cours | 0/4 | 0,00% |
-| 212 | 231 | Kaijû Girl Carameliser | En cours | 0/4 | 0,00% |
-| 213 | 399 | Rigel Afterlife | En cours | 0/4 | 0,00% |
-| 214 | 432 | Soul's Control | En cours | 0/4 | 0,00% |
-| 215 | 441 | The Last Elf | En cours | 0/4 | 0,00% |
-| 216 | 528 | Valkyrie Apocalypse - L'Affaire Jack l'Éventreur | En cours | 0/4 | 0,00% |
-| 217 | 534 | Welcome to Japan! Elfe de mes rêves… | En cours | 0/3 | 0,00% |
-| 218 | 623 | Classroom for Heroes | En cours | 0/3 | 0,00% |
-| 219 | 272 | La Farouche Femme des neiges et la bague maudite | En cours | 0/2 | 0,00% |
-| 220 | 505 | The Villainess and the Demon Knight | En cours | 0/2 | 0,00% |
-| 221 | 29 | Akaru | En cours | 0/1 | 0,00% |
-| 222 | 33 | Allégoria | En cours | 0/1 | 0,00% |
-| 223 | 62 | Bienvenue sur Eflthernet | En cours | 0/1 | 0,00% |
-| 224 | 63 | Bienvenue sur Eflthernet Vice Side | En cours | 0/1 | 0,00% |
-| 225 | 73 | Les Carnets de l'Apothicaire : Enquêtes à la Cour | En cours | 0/1 | 0,00% |
-| 226 | 115 | DanMachi Arc II | En cours | 0/1 | 0,00% |
-| 227 | 134 | Dragon Hunt Tribe | En cours | 0/1 | 0,00% |
-| 228 | 141 | Egregor - Le Souffle de la Foi | En cours | 0/1 | 0,00% |
-| 229 | 184 | Guide | En cours | 0/1 | 0,00% |
-| 230 | 189 | Hacker | En cours | 0/1 | 0,00% |
-| 231 | 191 | Hell Awake | En cours | 0/1 | 0,00% |
-| 232 | 192 | Hell Mode | En cours | 0/1 | 0,00% |
-| 233 | 195 | Heureuse vengeance | En cours | 0/1 | 0,00% |
-| 234 | 201 | Hope You're Happy, Lemon! | En cours | 0/1 | 0,00% |
-| 235 | 202 | How NOT to Summon a Demon Lord | En cours | 0/1 | 0,00% |
-| 236 | 214 | In the Land of Leadale | En cours | 0/1 | 0,00% |
+| 183 | 214 | In the Land of Leadale | En cours | 0/10 | 0,00% |
+| 184 | 344 | Mynoghra - Annonciateur de l'apocalypse | En cours | 0/10 | 0,00% |
+| 185 | 353 | No Game no Life - Saison 2 - Eastern Association | En cours | 0/10 | 0,00% |
+| 186 | 447 | Step by step Sara | En cours | 0/10 | 0,00% |
+| 187 | 533 | Wakfu - La Grande Vague | En cours | 0/10 | 0,00% |
+| 188 | 551 | Übel Blatt II - L'Ordre du Roi Défunt | En cours | 0/9 | 0,00% |
+| 189 | 47 | Assassin's Creed Shadows - Les légendes d'Iga | En cours | 0/8 | 0,00% |
+| 190 | 494 | The Reincarnation of The Strongest Exorcist in Another World | En cours | 0/8 | 0,00% |
+| 191 | 649 | I Couldn’t Draw It, so I Tried Doing It | En cours | 0/8 | 0,00% |
+| 192 | 166 | Gaia Heroes | En cours | 0/7 | 0,00% |
+| 193 | 303 | Les Torches d'Arkylon | En cours | 0/7 | 0,00% |
+| 194 | 603 | Agents of the Four Seasons - La danse du printemps | En cours | 0/7 | 0,00% |
+| 195 | 629 | Zange | En cours | 0/7 | 0,00% |
+| 196 | 130 | Dragon & Caméléon | En cours | 0/6 | 0,00% |
+| 197 | 279 | La Voleuse de Lumière | En cours | 0/6 | 0,00% |
+| 198 | 285 | Le Pacte millénaire | En cours | 0/6 | 0,00% |
+| 199 | 320 | Mangass | En cours | 0/6 | 0,00% |
+| 200 | 379 | Profession Héros | En cours | 0/6 | 0,00% |
+| 201 | 395 | Rent-a-(really-Shy)-Girlfriend | En cours | 0/6 | 0,00% |
+| 202 | 414 | Sans Fond | En cours | 0/6 | 0,00% |
+| 203 | 490 | The Most Notorious Talker | En cours | 0/6 | 0,00% |
+| 204 | 118 | Dark Souls Redemption | En cours | 0/5 | 0,00% |
+| 205 | 213 | In Her World | En cours | 0/5 | 0,00% |
+| 206 | 300 | Les Prisonniers du Rêve | En cours | 0/5 | 0,00% |
+| 207 | 480 | Zombie Hide Sex | En cours | 0/5 | 0,00% |
+| 208 | 487 | The Legende of Kameron | En cours | 0/5 | 0,00% |
+| 209 | 609 | Ma Vie Tranquille de Forgeron dans un Autre Monde | En cours | 0/5 | 0,00% |
+| 210 | 111 | DOGA of the Great Arch | En cours | 0/4 | 0,00% |
+| 211 | 190 | Harem in the Fantasy World Dungeon | En cours | 0/4 | 0,00% |
+| 212 | 220 | Iwamoto Senpai | En cours | 0/4 | 0,00% |
+| 213 | 231 | Kaijû Girl Carameliser | En cours | 0/4 | 0,00% |
+| 214 | 399 | Rigel Afterlife | En cours | 0/4 | 0,00% |
+| 215 | 432 | Soul's Control | En cours | 0/4 | 0,00% |
+| 216 | 441 | The Last Elf | En cours | 0/4 | 0,00% |
+| 217 | 528 | Valkyrie Apocalypse - L'Affaire Jack l'Éventreur | En cours | 0/4 | 0,00% |
+| 218 | 534 | Welcome to Japan! Elfe de mes rêves… | En cours | 0/3 | 0,00% |
+| 219 | 623 | Classroom for Heroes | En cours | 0/3 | 0,00% |
+| 220 | 272 | La Farouche Femme des neiges et la bague maudite | En cours | 0/2 | 0,00% |
+| 221 | 505 | The Villainess and the Demon Knight | En cours | 0/2 | 0,00% |
+| 222 | 29 | Akaru | En cours | 0/1 | 0,00% |
+| 223 | 33 | Allégoria | En cours | 0/1 | 0,00% |
+| 224 | 62 | Bienvenue sur Eflthernet | En cours | 0/1 | 0,00% |
+| 225 | 63 | Bienvenue sur Eflthernet Vice Side | En cours | 0/1 | 0,00% |
+| 226 | 73 | Les Carnets de l'Apothicaire : Enquêtes à la Cour | En cours | 0/1 | 0,00% |
+| 227 | 115 | DanMachi Arc II | En cours | 0/1 | 0,00% |
+| 228 | 134 | Dragon Hunt Tribe | En cours | 0/1 | 0,00% |
+| 229 | 141 | Egregor - Le Souffle de la Foi | En cours | 0/1 | 0,00% |
+| 230 | 184 | Guide | En cours | 0/1 | 0,00% |
+| 231 | 189 | Hacker | En cours | 0/1 | 0,00% |
+| 232 | 191 | Hell Awake | En cours | 0/1 | 0,00% |
+| 233 | 192 | Hell Mode | En cours | 0/1 | 0,00% |
+| 234 | 195 | Heureuse vengeance | En cours | 0/1 | 0,00% |
+| 235 | 201 | Hope You're Happy, Lemon! | En cours | 0/1 | 0,00% |
+| 236 | 202 | How NOT to Summon a Demon Lord | En cours | 0/1 | 0,00% |
 | 237 | 218 | Insania | En cours | 0/1 | 0,00% |
 | 238 | 253 | Isekai Samurai | En cours | 0/1 | 0,00% |
 | 239 | 273 | La Fille du Feu | En cours | 0/1 | 0,00% |
