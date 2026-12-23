@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-23 17:38 UTC**
+- Généré le : **2026-12-23 17:44 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `f43d3d71f3d80fcf1dc753d6dde507d1f97373ed`
-- Taille : `7620809` octets
+- SHA1 git blob : `7f93328b13a0450b8bc2cff907a31773f8a2052f`
+- Taille : `7623778` octets
 - Entrées : **662**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 56 | 10967 | 28327 | 38,72% |
-| En cours | 263 | 32 | 7173 | 22714 | 31,58% |
+| En cours | 263 | 32 | 7173 | 22735 | 31,55% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -548,22 +548,22 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 113 | 317 | Magical Girl Holy Shit | En cours | 0/85 | 0,00% |
 | 114 | 655 | Three Sisters in Love with You | En cours | 0/77 | 0,00% |
 | 115 | 40 | Archdemon's Dilemma | En cours | 0/76 | 0,00% |
-| 116 | 622 | Choujin X | En cours | 0/76 | 0,00% |
-| 117 | 61 | Berserk of Gluttony | En cours | 0/75 | 0,00% |
-| 118 | 433 | Sounds of Life | En cours | 0/74 | 0,00% |
-| 119 | 540 | Witches' War | En cours | 0/73 | 0,00% |
-| 120 | 470 | The Apocalypse Death Knight Returns | En cours | 0/70 | 0,00% |
-| 121 | 85 | Bucket List of the Dead | En cours | 0/65 | 0,00% |
-| 122 | 241 | The Eminence in Shadow | En cours | 0/65 | 0,00% |
-| 123 | 430 | Solo Leveling : Ragnarok | En cours | 0/65 | 0,00% |
-| 124 | 333 | Monster Musume | En cours | 0/63 | 0,00% |
-| 125 | 261 | Trinity Seven | En cours | 0/62 | 0,00% |
-| 126 | 252 | Blue Period | En cours | 0/61 | 0,00% |
-| 127 | 147 | Everything is Fine | En cours | 0/60 | 0,00% |
-| 128 | 370 | Partners 2.0 | En cours | 0/59 | 0,00% |
-| 129 | 428 | So I'm a Spider, So What? | En cours | 0/58 | 0,00% |
-| 130 | 70 | Blitz | En cours | 0/57 | 0,00% |
-| 131 | 97 | Chillin' Life in a Different World | En cours | 0/55 | 0,00% |
+| 116 | 97 | Chillin' Life in a Different World | En cours | 0/76 | 0,00% |
+| 117 | 622 | Choujin X | En cours | 0/76 | 0,00% |
+| 118 | 61 | Berserk of Gluttony | En cours | 0/75 | 0,00% |
+| 119 | 433 | Sounds of Life | En cours | 0/74 | 0,00% |
+| 120 | 540 | Witches' War | En cours | 0/73 | 0,00% |
+| 121 | 470 | The Apocalypse Death Knight Returns | En cours | 0/70 | 0,00% |
+| 122 | 85 | Bucket List of the Dead | En cours | 0/65 | 0,00% |
+| 123 | 241 | The Eminence in Shadow | En cours | 0/65 | 0,00% |
+| 124 | 430 | Solo Leveling : Ragnarok | En cours | 0/65 | 0,00% |
+| 125 | 333 | Monster Musume | En cours | 0/63 | 0,00% |
+| 126 | 261 | Trinity Seven | En cours | 0/62 | 0,00% |
+| 127 | 252 | Blue Period | En cours | 0/61 | 0,00% |
+| 128 | 147 | Everything is Fine | En cours | 0/60 | 0,00% |
+| 129 | 370 | Partners 2.0 | En cours | 0/59 | 0,00% |
+| 130 | 428 | So I'm a Spider, So What? | En cours | 0/58 | 0,00% |
+| 131 | 70 | Blitz | En cours | 0/57 | 0,00% |
 | 132 | 476 | The Executioner | En cours | 0/51 | 0,00% |
 | 133 | 22 | A Warrior Exiled by the Hero and His Lover | En cours | 0/49 | 0,00% |
 | 134 | 530 | Villageois LV999 | En cours | 0/48 | 0,00% |
