@@ -10,10 +10,10 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 
 ## Métadonnées de génération
 
-- Généré le : **2026-12-23 18:42 UTC**
+- Généré le : **2026-12-23 18:56 UTC**
 - Source : fichier `api_manga.json` du dépôt API
-- SHA1 git blob : `ad7e8398f06faa23c52dca7563aedbe51b013b90`
-- Taille : `7672600` octets
+- SHA1 git blob : `bab5d9975bec68b4f3148d8bcb76769870a48a0e`
+- Taille : `7673858` octets
 - Entrées : **663**
 
 ## Résumé
@@ -21,7 +21,7 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | Groupe | Séries | 100 % | Chapitres nommés | Total chapitres | % global |
 |---|---:|---:|---:|---:|---:|
 | Terminé / Abandonné | 399 | 56 | 10967 | 28327 | 38,72% |
-| En cours | 264 | 31 | 7173 | 23083 | 31,07% |
+| En cours | 264 | 31 | 7173 | 23091 | 31,06% |
 
 > **Note id 32 — *All You Need is Kill*** : le chapitre 8 a un nom vide volontaire (décision enregistrée le 24/11/2026). Avec la règle actuelle, un nom vide est différent de `Chapitre N` et est donc compté comme nommé ; la série est considérée comme **100 % fonctionnelle**.
 
@@ -593,14 +593,14 @@ Ce README est généré automatiquement depuis `api_manga.json`.
 | 158 | 426 | Skeleton Knight in Another World | En cours | 0/25 | 0,00% |
 | 159 | 504 | The Unwanted Undead Adventurer | En cours | 0/25 | 0,00% |
 | 160 | 408 | SIDH | En cours | 0/24 | 0,00% |
-| 161 | 509 | Tokyo Aliens | En cours | 0/23 | 0,00% |
-| 162 | 221 | Je suis un Assassin (et je surpasse le héros) | En cours | 0/22 | 0,00% |
-| 163 | 608 | La Fiancée du Maître des Portails | En cours | 0/19 | 0,00% |
-| 164 | 654 | Mitame to Urahara | En cours | 0/18 | 0,00% |
-| 165 | 481 | The Godslaying Demon King | En cours | 0/17 | 0,00% |
-| 166 | 181 | Great Kaiju Gaea-Tima | En cours | 0/16 | 0,00% |
-| 167 | 663 | I Reincarnated as the Childhood Friend of the Final Boss Villainess Who Falls into Darkness. If I Die, It's a Guaranteed Bad End, so I Became the Strongest, but Hasn't She Already Fallen into Darkness (and Turned Yandere)? | En cours | 0/16 | 0,00% |
-| 168 | 289 | Le Royaume d'Orcsen | En cours | 0/15 | 0,00% |
+| 161 | 289 | Le Royaume d'Orcsen | En cours | 0/23 | 0,00% |
+| 162 | 509 | Tokyo Aliens | En cours | 0/23 | 0,00% |
+| 163 | 221 | Je suis un Assassin (et je surpasse le héros) | En cours | 0/22 | 0,00% |
+| 164 | 608 | La Fiancée du Maître des Portails | En cours | 0/19 | 0,00% |
+| 165 | 654 | Mitame to Urahara | En cours | 0/18 | 0,00% |
+| 166 | 481 | The Godslaying Demon King | En cours | 0/17 | 0,00% |
+| 167 | 181 | Great Kaiju Gaea-Tima | En cours | 0/16 | 0,00% |
+| 168 | 663 | I Reincarnated as the Childhood Friend of the Final Boss Villainess Who Falls into Darkness. If I Die, It's a Guaranteed Bad End, so I Became the Strongest, but Hasn't She Already Fallen into Darkness (and Turned Yandere)? | En cours | 0/16 | 0,00% |
 | 169 | 292 | Les 7 chevaliers du royaume des marronniers | En cours | 0/15 | 0,00% |
 | 170 | 299 | Les Nations du Soleil Sanglant | En cours | 0/15 | 0,00% |
 | 171 | 434 | Space Punch | En cours | 0/15 | 0,00% |
